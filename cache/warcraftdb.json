@@ -3649,6 +3649,121 @@
     "reqSkill": 85,
     "tooltipHtml": "<tt-title>Target Dummy</tt-title><tt-double-line><span>8 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer, Arclight Spanner</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4363\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4363\">Copper Modulator</a>, <a href=\"https://www.wowhead.com/forever/item=4359\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4359\">Handful of Copper Bolts</a> (2), <a href=\"https://www.wowhead.com/forever/item=2841\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2841\">Bronze Bar</a>, <a href=\"https://www.wowhead.com/forever/item=2592\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2592\">Wool Cloth</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Target Dummy</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Drops a target dummy on the ground that attracts nearby monsters to attack it.  Lasts for 15 seconds or until killed.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Engineering (85)</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">75</span></tt-line></div></div>"
   },
+  "3934": {
+    "spellId": 3934,
+    "name": "Flying Tiger Goggles",
+    "itemId": 4368,
+    "icon": 133149,
+    "quality": 2,
+    "tier": null,
+    "slot": "Head",
+    "subType": "Cloth",
+    "reagents": [
+      {
+        "itemId": 2318,
+        "name": "Light Leather",
+        "count": 6
+      },
+      {
+        "itemId": 818,
+        "name": "Tigerseye",
+        "count": 2
+      }
+    ],
+    "reagentsText": "Light Leather (6), Tigerseye (2)",
+    "reqSkill": 100,
+    "tooltipHtml": "<tt-title>Flying Tiger Goggles</tt-title><tt-double-line><span>12.5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Arclight Spanner</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2318\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2318\">Light Leather</a> (6), <a href=\"https://www.wowhead.com/forever/item=818\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:818\">Tigerseye</a> (2)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Flying Tiger Goggles</tt-title><tt-line data-line-type=\"captured-item-binding\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Binds when equipped</tt-inline-color></tt-line><tt-double-line><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Head</tt-inline-color></span><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Cloth</tt-inline-color></span></tt-double-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">27 Armor</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">+4 Stamina</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">+4 Spirit</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Engineering (100)</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#88aaff\" style=\"color:#88aaff\">You haven't collected this appearance</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">4</span><span class=\"price-copper\">8</span></tt-line></div></div>"
+  },
+  "3936": {
+    "spellId": 3936,
+    "name": "Deadly Blunderbuss",
+    "itemId": 4369,
+    "icon": 135616,
+    "quality": 2,
+    "tier": null,
+    "slot": "Ranged",
+    "subType": "Gun",
+    "reagents": [
+      {
+        "itemId": 4361,
+        "name": "Copper Tube",
+        "count": 2
+      },
+      {
+        "itemId": 4359,
+        "name": "Handful of Copper Bolts",
+        "count": 4
+      },
+      {
+        "itemId": 4399,
+        "name": "Wooden Stock",
+        "count": 1
+      },
+      {
+        "itemId": 2319,
+        "name": "Medium Leather",
+        "count": 2
+      }
+    ],
+    "reagentsText": "Copper Tube (2), Handful of Copper Bolts (4), Wooden Stock, Medium Leather (2)",
+    "reqSkill": 80,
+    "tooltipHtml": "<tt-title>Deadly Blunderbuss</tt-title><tt-double-line><span>25 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer, Arclight Spanner</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4361\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4361\">Copper Tube</a> (2), <a href=\"https://www.wowhead.com/forever/item=4359\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4359\">Handful of Copper Bolts</a> (4), <a href=\"https://www.wowhead.com/forever/item=4399\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4399\">Wooden Stock</a>, <a href=\"https://www.wowhead.com/forever/item=2319\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2319\">Medium Leather</a> (2)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Deadly Blunderbuss</tt-title><tt-line data-line-type=\"captured-item-binding\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Binds when equipped</tt-inline-color></tt-line><tt-double-line><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Ranged</tt-inline-color></span><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Gun</tt-inline-color></span></tt-double-line><tt-double-line><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">15 - 28 Damage</tt-inline-color></span><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Speed 2.60</tt-inline-color></span></tt-double-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">(8.3 damage per second)</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">+2 Agility</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 16</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#88aaff\" style=\"color:#88aaff\">You haven't collected this appearance</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">7</span><span class=\"price-copper\">90</span></tt-line></div></div>"
+  },
+  "3937": {
+    "spellId": 3937,
+    "name": "Large Copper Bomb",
+    "itemId": 4370,
+    "icon": 133709,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 2840,
+        "name": "Copper Bar",
+        "count": 3
+      },
+      {
+        "itemId": 4364,
+        "name": "Coarse Blasting Powder",
+        "count": 4
+      },
+      {
+        "itemId": 4404,
+        "name": "Silver Contact",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Copper Bar (3), Coarse Blasting Powder (4), Silver Contact",
+    "reqSkill": 105,
+    "tooltipHtml": "<tt-title>Large Copper Bomb</tt-title><tt-double-line><span>8 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2840\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2840\">Copper Bar</a> (3), <a href=\"https://www.wowhead.com/forever/item=4364\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4364\">Coarse Blasting Powder</a> (4), <a href=\"https://www.wowhead.com/forever/item=4404\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4404\">Silver Contact</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Large Copper Bomb</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Inflicts 43 to 57 Fire damage and stuns targets in a 5 yard radius for 1 sec. Any damage will break the effect.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Engineering (105)</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">1</span><span class=\"price-copper\">75</span></tt-line></div></div>"
+  },
+  "3938": {
+    "spellId": 3938,
+    "name": "Bronze Tube",
+    "itemId": 4371,
+    "icon": 133024,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 2841,
+        "name": "Bronze Bar",
+        "count": 2
+      },
+      {
+        "itemId": 2880,
+        "name": "Weak Flux",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Bronze Bar (2), Weak Flux",
+    "reqSkill": 75,
+    "tooltipHtml": "<tt-title>Bronze Tube</tt-title><tt-double-line><span>5.125 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2841\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2841\">Bronze Bar</a> (2), <a href=\"https://www.wowhead.com/forever/item=2880\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2880\">Weak Flux</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Bronze Tube</tt-title><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#66bbff\" style=\"color:#66bbff\">Crafting Reagent</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">2</span></tt-line></div></div>"
+  },
   "3973": {
     "spellId": 3973,
     "name": "Silver Contact",
@@ -5443,6 +5558,36 @@
     "reagentsText": "Deviate Fish, Mild Spices",
     "reqSkill": 1,
     "tooltipHtml": "<tt-title>Savory Deviate Delight</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Cooking</tt-line><tt-line data-line-type=\"required-focus\">Requires Cooking Fire</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=6522\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:6522\">Deviate Fish</a>, <a href=\"https://www.wowhead.com/forever/item=2678\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2678\">Mild Spices</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Savory Deviate Delight</tt-title><tt-line data-line-type=\"item-effect\"><a href=\"https://www.wowhead.com/forever/spell=8213\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"spell:8213\">Use: Eat me. (10 Sec Cooldown)</a></tt-line><tt-line data-line-type=\"stackable\">Max Stack: 20</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">5</span></tt-line></div></div>"
+  },
+  "8334": {
+    "spellId": 8334,
+    "name": "Practice Lock",
+    "itemId": 6712,
+    "icon": 132594,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 2841,
+        "name": "Bronze Bar",
+        "count": 1
+      },
+      {
+        "itemId": 4359,
+        "name": "Handful of Copper Bolts",
+        "count": 2
+      },
+      {
+        "itemId": 2880,
+        "name": "Weak Flux",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Bronze Bar, Handful of Copper Bolts (2), Weak Flux",
+    "reqSkill": 75,
+    "tooltipHtml": "<tt-title>Practice Lock</tt-title><tt-double-line><span>8 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2841\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2841\">Bronze Bar</a>, <a href=\"https://www.wowhead.com/forever/item=4359\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4359\">Handful of Copper Bolts</a> (2), <a href=\"https://www.wowhead.com/forever/item=2880\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2880\">Weak Flux</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Practice Lock</tt-title><tt-line data-line-type=\"captured-error-line\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Locked</tt-inline-color></tt-line><tt-line data-line-type=\"captured-error-line\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Pick Lock (1)</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">12</span></tt-line></div></div>"
   },
   "8465": {
     "spellId": 8465,
@@ -10684,6 +10829,31 @@
     "tooltipHtml": "<tt-title>Enchant Chest - Major Stamina</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Miscellaneous, Cloth, Leather, Mail, Plate</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Truesilver Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=16204\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16204\">Illusion Dust</a> (6), <a href=\"https://www.wowhead.com/forever/item=14343\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:14343\">Small Brilliant Shard</a></tt-indented-line>Permanently enchant a piece of chest armor to grant +10 Stamina.",
     "reqSkill": 275
   },
+  "20030": {
+    "spellId": 20030,
+    "name": "Enchant 2H Weapon - Superior Impact",
+    "itemId": null,
+    "icon": 135913,
+    "quality": null,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 14344,
+        "name": "Large Brilliant Shard",
+        "count": 4
+      },
+      {
+        "itemId": 16204,
+        "name": "Illusion Dust",
+        "count": 10
+      }
+    ],
+    "reagentsText": "Large Brilliant Shard (4), Illusion Dust (10)",
+    "reqSkill": 1,
+    "tooltipHtml": "<tt-title>Enchant 2H Weapon - Superior Impact</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Two-Handed Axes, Two-Handed Maces, Polearms, Two-Handed Swords, Staves</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Arcanite Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=14344\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:14344\">Large Brilliant Shard</a> (4), <a href=\"https://www.wowhead.com/forever/item=16204\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16204\">Illusion Dust</a> (10)</tt-indented-line>Permanently enchant a two-handed melee weapon to do +9 damage."
+  },
   "20031": {
     "spellId": 20031,
     "name": "Enchant Weapon - Superior Striking",
@@ -11359,6 +11529,71 @@
     "reqSkill": 1,
     "tooltipHtml": "<tt-title>Enchant 2H Weapon - Spellblasting</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Two-Handed Axes, Two-Handed Maces, Polearms, Two-Handed Swords, Staves</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Arcanite Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=20725\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:20725\">Nexus Crystal</a> (3), <a href=\"https://www.wowhead.com/forever/item=16204\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16204\">Illusion Dust</a> (24), <a href=\"https://www.wowhead.com/forever/item=12938\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:12938\">Blood of Heroes</a>, <a href=\"https://www.wowhead.com/forever/item=8831\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8831\">Purple Lotus</a> (6)</tt-indented-line>Permanently enchant a 2H Weapon to add 65 Spell Power."
   },
+  "1219587": {
+    "spellId": 1219587,
+    "name": "Enchant Cloak - Agility",
+    "itemId": null,
+    "icon": 135913,
+    "quality": null,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 16203,
+        "name": "Greater Eternal Essence",
+        "count": 3
+      },
+      {
+        "itemId": 16204,
+        "name": "Illusion Dust",
+        "count": 9
+      },
+      {
+        "itemId": 7078,
+        "name": "Essence of Fire",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Greater Eternal Essence (3), Illusion Dust (9), Essence of Fire",
+    "reqSkill": 1,
+    "tooltipHtml": "<tt-title>Enchant Cloak - Agility</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Arcanite Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=16203\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16203\">Greater Eternal Essence</a> (3), <a href=\"https://www.wowhead.com/forever/item=16204\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16204\">Illusion Dust</a> (9), <a href=\"https://www.wowhead.com/forever/item=7078\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7078\">Essence of Fire</a></tt-indented-line>Permanently enchant a Cloak to add 5 to agility."
+  },
+  "1220624": {
+    "spellId": 1220624,
+    "name": "Enchant Bracer - Greater Spellpower",
+    "itemId": null,
+    "icon": 135913,
+    "quality": null,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 16203,
+        "name": "Greater Eternal Essence",
+        "count": 3
+      },
+      {
+        "itemId": 16204,
+        "name": "Illusion Dust",
+        "count": 9
+      },
+      {
+        "itemId": 12808,
+        "name": "Essence of Undeath",
+        "count": 12
+      },
+      {
+        "itemId": 8831,
+        "name": "Purple Lotus",
+        "count": 2
+      }
+    ],
+    "reagentsText": "Greater Eternal Essence (3), Illusion Dust (9), Essence of Undeath (12), Purple Lotus (2)",
+    "reqSkill": 1,
+    "tooltipHtml": "<tt-title>Enchant Bracer - Greater Spellpower</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Arcanite Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=16203\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16203\">Greater Eternal Essence</a> (3), <a href=\"https://www.wowhead.com/forever/item=16204\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16204\">Illusion Dust</a> (9), <a href=\"https://www.wowhead.com/forever/item=12808\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:12808\">Essence of Undeath</a> (12), <a href=\"https://www.wowhead.com/forever/item=8831\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8831\">Purple Lotus</a> (2)</tt-indented-line>Permanently enchant Bracers to add 16 to spell power."
+  },
   "1229432": {
     "spellId": 1229432,
     "name": "Camp Tent",
@@ -11808,6 +12043,51 @@
     "reagentsText": "Illusion Dust (3), Greater Eternal Essence (3), Large Brilliant Shard",
     "reqSkill": 1,
     "tooltipHtml": "<tt-title>Enchant Bracer - Superior Agility</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Cloth, Leather, Mail, Plate</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Truesilver Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=16204\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16204\">Illusion Dust</a> (3), <a href=\"https://www.wowhead.com/forever/item=16203\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16203\">Greater Eternal Essence</a> (3), <a href=\"https://www.wowhead.com/forever/item=14344\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:14344\">Large Brilliant Shard</a></tt-indented-line>Permanently enchant bracers to give +9 Agility."
+  },
+  "1248636": {
+    "spellId": 1248636,
+    "name": "Enchant 2H Weapon - Mighty Healing Power",
+    "itemId": null,
+    "icon": 135913,
+    "quality": null,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 248819,
+        "name": "Fel Crystal",
+        "count": 4
+      },
+      {
+        "itemId": 16203,
+        "name": "Greater Eternal Essence",
+        "count": 6
+      },
+      {
+        "itemId": 249726,
+        "name": "Azerothium Bar",
+        "count": 4
+      },
+      {
+        "itemId": 249274,
+        "name": "Stranglevine",
+        "count": 4
+      },
+      {
+        "itemId": 20725,
+        "name": "Nexus Crystal",
+        "count": 4
+      },
+      {
+        "itemId": 248820,
+        "name": "Torbernite",
+        "count": 4
+      }
+    ],
+    "reagentsText": "Fel Crystal (4), Greater Eternal Essence (6), Azerothium Bar (4), Stranglevine (4), Nexus Crystal (4), Torbernite (4)",
+    "reqSkill": 1,
+    "tooltipHtml": "<tt-title>Enchant 2H Weapon - Mighty Healing Power</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Two-Handed Axes, Two-Handed Maces, Polearms, Two-Handed Swords, Staves</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Arcanite Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=248819\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:248819\">Fel Crystal</a> (4), <a href=\"https://www.wowhead.com/forever/item=16203\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16203\">Greater Eternal Essence</a> (6), <a href=\"https://www.wowhead.com/forever/item=249726\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:249726\">Azerothium Bar</a> (4), <a href=\"https://www.wowhead.com/forever/item=249274\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:249274\">Stranglevine</a> (4), <a href=\"https://www.wowhead.com/forever/item=20725\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:20725\">Nexus Crystal</a> (4), <a href=\"https://www.wowhead.com/forever/item=248820\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:248820\">Torbernite</a> (4)</tt-indented-line>Permanently enchant a two-handed melee weapon to increase healing by up to 100 and damage by up to 34."
   },
   "1248757": {
     "spellId": 1248757,
@@ -12463,6 +12743,31 @@
     "reagentsText": "Raptor Egg, Mild Spices (4)",
     "reqSkill": 1,
     "tooltipHtml": "<tt-title>Tasty Raptor Bites</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Cooking</tt-line><tt-line data-line-type=\"required-focus\">Requires Cooking Fire</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=3685\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3685\">Raptor Egg</a>, <a href=\"https://www.wowhead.com/forever/item=2678\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2678\">Mild Spices</a> (4)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Tasty Raptor Bites</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Restores 58 health over 18 sec.  Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 1 Intellect for 15 min. Additionally, experience gained from kills is increased by 5%. (1 |4Sec:Sec; Cooldown)</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">10</span></tt-line></div></div>"
+  },
+  "1250157": {
+    "spellId": 1250157,
+    "name": "Breakfast Omelette",
+    "itemId": 250080,
+    "icon": 651570,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 6889,
+        "name": "Small Egg",
+        "count": 1
+      },
+      {
+        "itemId": 2678,
+        "name": "Mild Spices",
+        "count": 4
+      }
+    ],
+    "reagentsText": "Small Egg, Mild Spices (4)",
+    "reqSkill": 25,
+    "tooltipHtml": "<tt-title>Breakfast Omelette</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Cooking</tt-line><tt-line data-line-type=\"required-focus\">Requires Cooking Fire</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=6889\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:6889\">Small Egg</a>, <a href=\"https://www.wowhead.com/forever/item=2678\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2678\">Mild Spices</a> (4)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Breakfast Omelette</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Restores 234 health over 21 sec.  Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 3 Stamina for 15 min. Additionally, experience gained from kills is increased by 5%. (1 |4Sec:Sec; Cooldown)</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 5</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">6</span></tt-line></div></div>"
   },
   "1251753": {
     "spellId": 1251753,
@@ -13598,6 +13903,56 @@
     "reagentsText": "Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (4), Cerulean Dye (4), Globe of Water (4)",
     "reqSkill": 250,
     "tooltipHtml": "<tt-title>Frothing Gloves</tt-title><tt-double-line><span>1 min cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Tailoring</tt-line><tt-line data-line-type=\"required-focus\">Requires Spinning Wheel</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=14048\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:14048\">Bolt of Runecloth</a> (8), <a href=\"https://www.wowhead.com/forever/item=8343\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8343\">Heavy Silken Thread</a> (4), <a href=\"https://www.wowhead.com/forever/item=249430\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:249430\">Magenta Dye</a> (4), <a href=\"https://www.wowhead.com/forever/item=249409\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:249409\">Cerulean Dye</a> (4), <a href=\"https://www.wowhead.com/forever/item=7079\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7079\">Globe of Water</a> (4)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"3\">Frothing Gloves</tt-title><tt-line data-line-type=\"item-level\">Item Level 55</tt-line><tt-line data-line-type=\"binding\">Binds when picked up</tt-line><tt-double-line><span>Hands</span><span>Cloth</span></tt-double-line><tt-line data-line-type=\"armor\">49 Armor</tt-line><tt-line data-line-type=\"item-stat\">+9 Stamina</tt-line><tt-line data-line-type=\"item-stat\">+10 Intellect</tt-line><tt-line data-line-type=\"item-stat\">+8 Spirit</tt-line><tt-line data-line-type=\"item-stat-secondary\">Equip: Increases frost damage done by up to 19.</tt-line><tt-line data-line-type=\"durability\">Durability 50 / 50</tt-line><tt-line data-line-type=\"required-level\">Requires Level 50</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">36</span><span class=\"price-copper\">6</span></tt-line></div></div>"
+  },
+  "1257495": {
+    "spellId": 1257495,
+    "name": "Bottomless Reagent Bag",
+    "itemId": 254139,
+    "icon": 133622,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 14048,
+        "name": "Bolt of Runecloth",
+        "count": 8
+      },
+      {
+        "itemId": 14342,
+        "name": "Mooncloth",
+        "count": 12
+      },
+      {
+        "itemId": 14344,
+        "name": "Large Brilliant Shard",
+        "count": 2
+      },
+      {
+        "itemId": 249427,
+        "name": "Pristine Leather",
+        "count": 5
+      },
+      {
+        "itemId": 14341,
+        "name": "Rune Thread",
+        "count": 2
+      },
+      {
+        "itemId": 249428,
+        "name": "Pristine Hide",
+        "count": 5
+      },
+      {
+        "itemId": 249429,
+        "name": "Pristine Scale",
+        "count": 5
+      }
+    ],
+    "reagentsText": "Bolt of Runecloth (8), Mooncloth (12), Large Brilliant Shard (2), Pristine Leather (5), Rune Thread (2), Pristine Hide (5), Pristine Scale (5)",
+    "reqSkill": 250,
+    "tooltipHtml": "<tt-title>Bottomless Reagent Bag</tt-title><tt-double-line><span>1 min cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Tailoring</tt-line><tt-line data-line-type=\"required-focus\">Requires Loom</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=14048\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:14048\">Bolt of Runecloth</a> (8), <a href=\"https://www.wowhead.com/forever/item=14342\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:14342\">Mooncloth</a> (12), <a href=\"https://www.wowhead.com/forever/item=14344\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:14344\">Large Brilliant Shard</a> (2), <a href=\"https://www.wowhead.com/forever/item=249427\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:249427\">Pristine Leather</a> (5), <a href=\"https://www.wowhead.com/forever/item=14341\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:14341\">Rune Thread</a> (2), <a href=\"https://www.wowhead.com/forever/item=249428\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:249428\">Pristine Hide</a> (5), <a href=\"https://www.wowhead.com/forever/item=249429\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:249429\">Pristine Scale</a> (5)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Bottomless Reagent Bag</tt-title><tt-line data-line-type=\"item-level\">Item Level 62</tt-line><tt-line data-line-type=\"binding\">Binds when equipped</tt-line><tt-line data-line-type=\"container\">20 Slot Reagent Bag</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">2</span></tt-line></div></div>"
   },
   "1259342": {
     "spellId": 1259342,
