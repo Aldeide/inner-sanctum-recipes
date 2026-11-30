@@ -1569,6 +1569,36 @@
     "reqSkill": 70,
     "tooltipHtml": "<tt-title>Lesser Mana Potion</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=785\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:785\">Mageroyal</a>, <a href=\"https://www.wowhead.com/forever/item=3820\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3820\">Stranglekelp</a>, <a href=\"https://www.wowhead.com/forever/item=3371\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3371\">Empty Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Lesser Mana Potion</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Restores 280 to 360 mana.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 14</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">30</span></tt-line></div></div>"
   },
+  "3175": {
+    "spellId": 3175,
+    "name": "Limited Invulnerability Potion",
+    "itemId": 3387,
+    "icon": 134842,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 8839,
+        "name": "Blindweed",
+        "count": 2
+      },
+      {
+        "itemId": 8845,
+        "name": "Ghost Mushroom",
+        "count": 1
+      },
+      {
+        "itemId": 8925,
+        "name": "Crystal Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Blindweed (2), Ghost Mushroom, Crystal Vial",
+    "reqSkill": 225,
+    "tooltipHtml": "<tt-title>Limited Invulnerability Potion</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=8839\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8839\">Blindweed</a> (2), <a href=\"https://www.wowhead.com/forever/item=8845\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8845\">Ghost Mushroom</a>, <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Limited Invulnerability Potion</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Imbiber is immune to physical attacks for the next 6 sec.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 45</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">30</span></tt-line></div></div>"
+  },
   "3177": {
     "spellId": 3177,
     "name": "Elixir of Lesser Defense",
@@ -3764,6 +3794,201 @@
     "reqSkill": 75,
     "tooltipHtml": "<tt-title>Bronze Tube</tt-title><tt-double-line><span>5.125 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2841\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2841\">Bronze Bar</a> (2), <a href=\"https://www.wowhead.com/forever/item=2880\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2880\">Weak Flux</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Bronze Tube</tt-title><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#66bbff\" style=\"color:#66bbff\">Crafting Reagent</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">2</span></tt-line></div></div>"
   },
+  "3941": {
+    "spellId": 3941,
+    "name": "Small Bronze Bomb",
+    "itemId": 4374,
+    "icon": 133717,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 4364,
+        "name": "Coarse Blasting Powder",
+        "count": 4
+      },
+      {
+        "itemId": 2841,
+        "name": "Bronze Bar",
+        "count": 2
+      },
+      {
+        "itemId": 4404,
+        "name": "Silver Contact",
+        "count": 1
+      },
+      {
+        "itemId": 2592,
+        "name": "Wool Cloth",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Coarse Blasting Powder (4), Bronze Bar (2), Silver Contact, Wool Cloth",
+    "reqSkill": 120,
+    "tooltipHtml": "<tt-title>Small Bronze Bomb</tt-title><tt-double-line><span>8 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4364\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4364\">Coarse Blasting Powder</a> (4), <a href=\"https://www.wowhead.com/forever/item=2841\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2841\">Bronze Bar</a> (2), <a href=\"https://www.wowhead.com/forever/item=4404\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4404\">Silver Contact</a>, <a href=\"https://www.wowhead.com/forever/item=2592\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2592\">Wool Cloth</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Small Bronze Bomb</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Inflicts 73 to 97 Fire damage and stuns targets in a 3 yard radius for 2 sec. Any damage will break the effect.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Engineering (120)</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">2</span></tt-line></div></div>"
+  },
+  "3942": {
+    "spellId": 3942,
+    "name": "Whirring Bronze Gizmo",
+    "itemId": 4375,
+    "icon": 132996,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 2841,
+        "name": "Bronze Bar",
+        "count": 2
+      },
+      {
+        "itemId": 2592,
+        "name": "Wool Cloth",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Bronze Bar (2), Wool Cloth",
+    "reqSkill": 75,
+    "tooltipHtml": "<tt-title>Whirring Bronze Gizmo</tt-title><tt-double-line><span>5.125 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer, Arclight Spanner</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2841\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2841\">Bronze Bar</a> (2), <a href=\"https://www.wowhead.com/forever/item=2592\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2592\">Wool Cloth</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Whirring Bronze Gizmo</tt-title><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#66bbff\" style=\"color:#66bbff\">Crafting Reagent</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">1</span><span class=\"price-copper\">15</span></tt-line></div></div>"
+  },
+  "3945": {
+    "spellId": 3945,
+    "name": "Heavy Blasting Powder",
+    "itemId": 4377,
+    "icon": 133853,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 2838,
+        "name": "Heavy Stone",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Heavy Stone",
+    "reqSkill": 1,
+    "tooltipHtml": "<tt-title>Heavy Blasting Powder</tt-title><tt-double-line><span>5.125 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2838\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2838\">Heavy Stone</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Heavy Blasting Powder</tt-title><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#66bbff\" style=\"color:#66bbff\">Crafting Reagent</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">1</span><span class=\"price-copper\">50</span></tt-line></div></div>"
+  },
+  "3946": {
+    "spellId": 3946,
+    "name": "Heavy Dynamite",
+    "itemId": 4378,
+    "icon": 133714,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 4377,
+        "name": "Heavy Blasting Powder",
+        "count": 2
+      },
+      {
+        "itemId": 2592,
+        "name": "Wool Cloth",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Heavy Blasting Powder (2), Wool Cloth",
+    "reqSkill": 125,
+    "tooltipHtml": "<tt-title>Heavy Dynamite</tt-title><tt-double-line><span>5.125 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4377\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4377\">Heavy Blasting Powder</a> (2), <a href=\"https://www.wowhead.com/forever/item=2592\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2592\">Wool Cloth</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Heavy Dynamite</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Inflicts 128 to 172 Fire damage in a 5 yard radius.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Engineering (125)</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">3</span><span class=\"price-copper\">50</span></tt-line></div></div>"
+  },
+  "3947": {
+    "spellId": 3947,
+    "name": "Crafted Solid Shot",
+    "itemId": 8069,
+    "icon": 132384,
+    "quality": 1,
+    "tier": null,
+    "slot": "Projectile",
+    "subType": "Bullet",
+    "reagents": [
+      {
+        "itemId": 4377,
+        "name": "Heavy Blasting Powder",
+        "count": 1
+      },
+      {
+        "itemId": 2841,
+        "name": "Bronze Bar",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Heavy Blasting Powder, Bronze Bar",
+    "reqSkill": 150,
+    "tooltipHtml": "<tt-title>Crafted Solid Shot</tt-title><tt-double-line><span>5.125 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4377\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4377\">Heavy Blasting Powder</a>, <a href=\"https://www.wowhead.com/forever/item=2841\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2841\">Bronze Bar</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Crafted Solid Shot</tt-title><tt-line data-line-type=\"item-level\">Item Level 35</tt-line><tt-double-line><span>Projectile</span><span>Bullet</span></tt-double-line><tt-line data-line-type=\"required-level\">Requires Level 30</tt-line><tt-line data-line-type=\"stackable\">Max Stack: 200</tt-line></div></div>"
+  },
+  "3949": {
+    "spellId": 3949,
+    "name": "Silver-plated Shotgun",
+    "itemId": 4379,
+    "icon": 135616,
+    "quality": 2,
+    "tier": null,
+    "slot": "Ranged",
+    "subType": "Gun",
+    "reagents": [
+      {
+        "itemId": 4371,
+        "name": "Bronze Tube",
+        "count": 2
+      },
+      {
+        "itemId": 4375,
+        "name": "Whirring Bronze Gizmo",
+        "count": 2
+      },
+      {
+        "itemId": 4400,
+        "name": "Heavy Stock",
+        "count": 1
+      },
+      {
+        "itemId": 2842,
+        "name": "Silver Bar",
+        "count": 3
+      }
+    ],
+    "reagentsText": "Bronze Tube (2), Whirring Bronze Gizmo (2), Heavy Stock, Silver Bar (3)",
+    "reqSkill": 105,
+    "tooltipHtml": "<tt-title>Silver-plated Shotgun</tt-title><tt-double-line><span>25 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4371\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4371\">Bronze Tube</a> (2), <a href=\"https://www.wowhead.com/forever/item=4375\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4375\">Whirring Bronze Gizmo</a> (2), <a href=\"https://www.wowhead.com/forever/item=4400\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4400\">Heavy Stock</a>, <a href=\"https://www.wowhead.com/forever/item=2842\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2842\">Silver Bar</a> (3)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Silver-plated Shotgun</tt-title><tt-line data-line-type=\"captured-item-binding\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Binds when equipped</tt-inline-color></tt-line><tt-double-line><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Ranged</tt-inline-color></span><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Gun</tt-inline-color></span></tt-double-line><tt-double-line><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">19 - 37 Damage</tt-inline-color></span><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Speed 2.70</tt-inline-color></span></tt-double-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">(10.4 damage per second)</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">+3 Stamina</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 21</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#88aaff\" style=\"color:#88aaff\">You haven't collected this appearance</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">23</span><span class=\"price-copper\">57</span></tt-line></div></div>"
+  },
+  "3950": {
+    "spellId": 3950,
+    "name": "Big Bronze Bomb",
+    "itemId": 4380,
+    "icon": 133713,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 4377,
+        "name": "Heavy Blasting Powder",
+        "count": 2
+      },
+      {
+        "itemId": 2841,
+        "name": "Bronze Bar",
+        "count": 3
+      },
+      {
+        "itemId": 4404,
+        "name": "Silver Contact",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Heavy Blasting Powder (2), Bronze Bar (3), Silver Contact",
+    "reqSkill": 140,
+    "tooltipHtml": "<tt-title>Big Bronze Bomb</tt-title><tt-double-line><span>8 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer, Arclight Spanner</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4377\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4377\">Heavy Blasting Powder</a> (2), <a href=\"https://www.wowhead.com/forever/item=2841\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2841\">Bronze Bar</a> (3), <a href=\"https://www.wowhead.com/forever/item=4404\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4404\">Silver Contact</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Big Bronze Bomb</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Inflicts 85 to 115 Fire damage and stuns targets in a 5 yard radius for 2 sec. Any damage will break the effect.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Engineering (140)</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">5</span></tt-line></div></div>"
+  },
   "3973": {
     "spellId": 3973,
     "name": "Silver Contact",
@@ -3813,6 +4038,31 @@
     "reagentsText": "Copper Tube, Malachite, Handful of Copper Bolts",
     "reqSkill": 25,
     "tooltipHtml": "<tt-title>Crude Scope</tt-title><tt-double-line><span>8 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Arclight Spanner</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4361\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4361\">Copper Tube</a>, <a href=\"https://www.wowhead.com/forever/item=774\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:774\">Malachite</a>, <a href=\"https://www.wowhead.com/forever/item=4359\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4359\">Handful of Copper Bolts</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Crude Scope</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Attaches a permanent scope to a bow or gun that increases its damage by 1.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 5</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">1</span><span class=\"price-copper\">25</span></tt-line></div></div>"
+  },
+  "3978": {
+    "spellId": 3978,
+    "name": "Standard Scope",
+    "itemId": 4406,
+    "icon": 134441,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 4371,
+        "name": "Bronze Tube",
+        "count": 1
+      },
+      {
+        "itemId": 1206,
+        "name": "Moss Agate",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Bronze Tube, Moss Agate",
+    "reqSkill": 50,
+    "tooltipHtml": "<tt-title>Standard Scope</tt-title><tt-double-line><span>8 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Arclight Spanner</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4371\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4371\">Bronze Tube</a>, <a href=\"https://www.wowhead.com/forever/item=1206\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:1206\">Moss Agate</a></tt-indented-line>An improved scope that increases the damage done with your bow or gun.<tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Standard Scope</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Attaches a permanent scope to a bow or gun that increases its damage by 2. (1 |4Sec:Sec; Cooldown)</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 10</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">6</span></tt-line></div></div>"
   },
   "4094": {
     "spellId": 4094,
@@ -3913,6 +4163,41 @@
     "reagentsText": "Stag Meat, Mild Spices (4)",
     "reqSkill": 75,
     "tooltipHtml": "<tt-title>Lean Venison</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Cooking</tt-line><tt-line data-line-type=\"required-focus\">Requires Cooking Fire</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=5471\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:5471\">Stag Meat</a>, <a href=\"https://www.wowhead.com/forever/item=2678\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2678\">Mild Spices</a> (4)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Lean Venison</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Restores 530 health over 24 sec.  Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 5 Strength for 15 min. Additionally, experience gained from kills is increased by 5%. (1 |4Sec:Sec; Cooldown)</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 15</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">95</span></tt-line></div></div>"
+  },
+  "6458": {
+    "spellId": 6458,
+    "name": "Ornate Spyglass",
+    "itemId": 5507,
+    "icon": 134440,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 4371,
+        "name": "Bronze Tube",
+        "count": 2
+      },
+      {
+        "itemId": 4375,
+        "name": "Whirring Bronze Gizmo",
+        "count": 2
+      },
+      {
+        "itemId": 4363,
+        "name": "Copper Modulator",
+        "count": 1
+      },
+      {
+        "itemId": 1206,
+        "name": "Moss Agate",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Bronze Tube (2), Whirring Bronze Gizmo (2), Copper Modulator, Moss Agate",
+    "reqSkill": 75,
+    "tooltipHtml": "<tt-title>Ornate Spyglass</tt-title><tt-double-line><span>12.5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4371\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4371\">Bronze Tube</a> (2), <a href=\"https://www.wowhead.com/forever/item=4375\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4375\">Whirring Bronze Gizmo</a> (2), <a href=\"https://www.wowhead.com/forever/item=4363\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4363\">Copper Modulator</a>, <a href=\"https://www.wowhead.com/forever/item=1206\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:1206\">Moss Agate</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Ornate Spyglass</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Allows you to look far into the distance.</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">6</span></tt-line></div></div>"
   },
   "6499": {
     "spellId": 6499,
@@ -4353,6 +4638,66 @@
     "reagentsText": "Steel Bar (5), Heavy Grinding Stone (2)",
     "reqSkill": 160,
     "tooltipHtml": "<tt-title>Golden Scale Bracers</tt-title><tt-double-line><span>25 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Blacksmithing</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=3859\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3859\">Steel Bar</a> (5), <a href=\"https://www.wowhead.com/forever/item=3486\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3486\">Heavy Grinding Stone</a> (2)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Golden Scale Bracers</tt-title><tt-line data-line-type=\"item-level\">Item Level 37</tt-line><tt-line data-line-type=\"binding\">Binds when equipped</tt-line><tt-double-line><span>Wrist</span><span>Mail</span></tt-double-line><tt-line data-line-type=\"armor\">96 Armor</tt-line><tt-line data-line-type=\"item-stat\">+6 Strength</tt-line><tt-line data-line-type=\"item-stat\">+5 Stamina</tt-line><tt-line data-line-type=\"durability\">Durability 40 / 40</tt-line><tt-line data-line-type=\"required-level\">Requires Level 32</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">13</span><span class=\"price-copper\">15</span></tt-line></div></div>"
+  },
+  "7256": {
+    "spellId": 7256,
+    "name": "Shadow Protection Potion",
+    "itemId": 6048,
+    "icon": 134824,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 3369,
+        "name": "Grave Moss",
+        "count": 1
+      },
+      {
+        "itemId": 3356,
+        "name": "Kingsblood",
+        "count": 1
+      },
+      {
+        "itemId": 3372,
+        "name": "Leaded Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Grave Moss, Kingsblood, Leaded Vial",
+    "reqSkill": 85,
+    "tooltipHtml": "<tt-title>Shadow Protection Potion</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=3369\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3369\">Grave Moss</a>, <a href=\"https://www.wowhead.com/forever/item=3356\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3356\">Kingsblood</a>, <a href=\"https://www.wowhead.com/forever/item=3372\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3372\">Leaded Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Shadow Protection Potion</tt-title><tt-line data-line-type=\"item-effect\"><a href=\"https://www.wowhead.com/forever/spell=7242\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"spell:7242\">Use: Absorbs 675 to 1125 shadow damage.  Lasts 2 min.</a></tt-line><tt-line data-line-type=\"required-level\">Requires Level 17</tt-line><tt-line data-line-type=\"stackable\">Max Stack: 5</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">1</span></tt-line></div></div>"
+  },
+  "7257": {
+    "spellId": 7257,
+    "name": "Fire Protection Potion",
+    "itemId": 6049,
+    "icon": 134787,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 4402,
+        "name": "Small Flame Sac",
+        "count": 1
+      },
+      {
+        "itemId": 6371,
+        "name": "Fire Oil",
+        "count": 1
+      },
+      {
+        "itemId": 3372,
+        "name": "Leaded Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Small Flame Sac, Fire Oil, Leaded Vial",
+    "reqSkill": 115,
+    "tooltipHtml": "<tt-title>Fire Protection Potion</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4402\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4402\">Small Flame Sac</a>, <a href=\"https://www.wowhead.com/forever/item=6371\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:6371\">Fire Oil</a>, <a href=\"https://www.wowhead.com/forever/item=3372\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3372\">Leaded Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Fire Protection Potion</tt-title><tt-line data-line-type=\"item-effect\"><a href=\"https://www.wowhead.com/forever/spell=7233\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"spell:7233\">Use: Absorbs 975 to 1625 fire damage.  Lasts 2 min.</a></tt-line><tt-line data-line-type=\"required-level\">Requires Level 23</tt-line><tt-line data-line-type=\"stackable\">Max Stack: 5</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">1</span><span class=\"price-copper\">70</span></tt-line></div></div>"
   },
   "7259": {
     "spellId": 7259,
@@ -6988,6 +7333,36 @@
     "reagentsText": "Blindweed, Goldthorn, Crystal Vial",
     "reqSkill": 185,
     "tooltipHtml": "<tt-title>Arcane Elixir</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=8839\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8839\">Blindweed</a>, <a href=\"https://www.wowhead.com/forever/item=3821\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3821\">Goldthorn</a>, <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Arcane Elixir</tt-title><tt-line data-line-type=\"item-effect\"><a href=\"https://www.wowhead.com/forever/spell=11390\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"spell:11390\">Use: Increases spell damage by up to 20 for 30 min.</a></tt-line><tt-line data-line-type=\"required-level\">Requires Level 37</tt-line><tt-line data-line-type=\"stackable\">Max Stack: 20</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">4</span></tt-line></div></div>"
+  },
+  "11466": {
+    "spellId": 11466,
+    "name": "Gift of Arthas",
+    "itemId": 9088,
+    "icon": 134808,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 8836,
+        "name": "Arthas' Tears",
+        "count": 1
+      },
+      {
+        "itemId": 8839,
+        "name": "Blindweed",
+        "count": 1
+      },
+      {
+        "itemId": 8925,
+        "name": "Crystal Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Arthas' Tears, Blindweed, Crystal Vial",
+    "reqSkill": 190,
+    "tooltipHtml": "<tt-title>Gift of Arthas</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=8836\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8836\">Arthas' Tears</a>, <a href=\"https://www.wowhead.com/forever/item=8839\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8839\">Blindweed</a>, <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Gift of Arthas</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Increases resistance to shadow by 10.  If an enemy strikes the imbiber, the attacker has a 30% chance of being inflicted with disease that increases their damage taken by 8 for 3 min.  Lasts for 30 min.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 38</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">2</span><span class=\"price-copper\">50</span></tt-line></div></div>"
   },
   "11467": {
     "spellId": 11467,
@@ -9824,6 +10199,211 @@
     "reqSkill": 205,
     "tooltipHtml": "<tt-title>Superior Mana Potion</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=8838\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8838\">Sungrass</a> (2), <a href=\"https://www.wowhead.com/forever/item=8839\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8839\">Blindweed</a> (2), <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Superior Mana Potion</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Restores 900 to 1,500 mana.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 41</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">4</span></tt-line></div></div>"
   },
+  "17560": {
+    "spellId": 17560,
+    "name": "Transmute: Fire to Earth",
+    "itemId": 7076,
+    "icon": 136102,
+    "quality": 2,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 7078,
+        "name": "Essence of Fire",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Essence of Fire",
+    "reqSkill": 1,
+    "tooltipHtml": "<tt-title>Transmute: Fire to Earth</tt-title><tt-double-line><span>25 sec cast</span><span>23 hrs cooldown</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Philosopher's Stone</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=7078\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7078\">Essence of Fire</a></tt-indented-line>Transmutes Essence of Fire into Essence of Earth.<tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Essence of Earth</tt-title><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#66bbff\" style=\"color:#66bbff\">Crafting Reagent</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">4</span></tt-line></div></div>"
+  },
+  "17571": {
+    "spellId": 17571,
+    "name": "Elixir of the Mongoose",
+    "itemId": 13452,
+    "icon": 134812,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 13465,
+        "name": "Mountain Silversage",
+        "count": 2
+      },
+      {
+        "itemId": 13466,
+        "name": "Plaguebloom",
+        "count": 2
+      },
+      {
+        "itemId": 8925,
+        "name": "Crystal Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Mountain Silversage (2), Plaguebloom (2), Crystal Vial",
+    "reqSkill": 230,
+    "tooltipHtml": "<tt-title>Elixir of the Mongoose</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=13465\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13465\">Mountain Silversage</a> (2), <a href=\"https://www.wowhead.com/forever/item=13466\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13466\">Plaguebloom</a> (2), <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Elixir of the Mongoose</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Increases Agility by 25 and chance to get a critical hit by 2%. Lasts for 30 min.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 46</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">12</span><span class=\"price-copper\">50</span></tt-line></div></div>"
+  },
+  "17573": {
+    "spellId": 17573,
+    "name": "Greater Arcane Elixir",
+    "itemId": 13454,
+    "icon": 134731,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 13463,
+        "name": "Dreamfoil",
+        "count": 3
+      },
+      {
+        "itemId": 13465,
+        "name": "Mountain Silversage",
+        "count": 1
+      },
+      {
+        "itemId": 8925,
+        "name": "Crystal Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Dreamfoil (3), Mountain Silversage, Crystal Vial",
+    "reqSkill": 235,
+    "tooltipHtml": "<tt-title>Greater Arcane Elixir</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=13463\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13463\">Dreamfoil</a> (3), <a href=\"https://www.wowhead.com/forever/item=13465\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13465\">Mountain Silversage</a>, <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Greater Arcane Elixir</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Increases spell damage by up to 35 for 1 |4hour:hrs;.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 47</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">7</span><span class=\"price-copper\">50</span></tt-line></div></div>"
+  },
+  "17574": {
+    "spellId": 17574,
+    "name": "Greater Fire Protection Potion",
+    "itemId": 13457,
+    "icon": 134804,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 7068,
+        "name": "Elemental Fire",
+        "count": 1
+      },
+      {
+        "itemId": 13463,
+        "name": "Dreamfoil",
+        "count": 1
+      },
+      {
+        "itemId": 8925,
+        "name": "Crystal Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Elemental Fire, Dreamfoil, Crystal Vial",
+    "reqSkill": 240,
+    "tooltipHtml": "<tt-title>Greater Fire Protection Potion</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=7068\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7068\">Elemental Fire</a>, <a href=\"https://www.wowhead.com/forever/item=13463\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13463\">Dreamfoil</a>, <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Greater Fire Protection Potion</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Absorbs 1,950 to 3,250 fire damage.  Lasts 2 min.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 48</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">7</span><span class=\"price-copper\">50</span></tt-line></div></div>"
+  },
+  "17575": {
+    "spellId": 17575,
+    "name": "Greater Frost Protection Potion",
+    "itemId": 13456,
+    "icon": 134800,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 7070,
+        "name": "Elemental Water",
+        "count": 1
+      },
+      {
+        "itemId": 13463,
+        "name": "Dreamfoil",
+        "count": 1
+      },
+      {
+        "itemId": 8925,
+        "name": "Crystal Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Elemental Water, Dreamfoil, Crystal Vial",
+    "reqSkill": 240,
+    "tooltipHtml": "<tt-title>Greater Frost Protection Potion</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=7070\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7070\">Elemental Water</a>, <a href=\"https://www.wowhead.com/forever/item=13463\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13463\">Dreamfoil</a>, <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Greater Frost Protection Potion</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Absorbs 1,950 to 3,250 frost damage.  Lasts 2 min.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 48</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">7</span><span class=\"price-copper\">50</span></tt-line></div></div>"
+  },
+  "17578": {
+    "spellId": 17578,
+    "name": "Greater Shadow Protection Potion",
+    "itemId": 13459,
+    "icon": 134803,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 3824,
+        "name": "Shadow Oil",
+        "count": 1
+      },
+      {
+        "itemId": 13463,
+        "name": "Dreamfoil",
+        "count": 1
+      },
+      {
+        "itemId": 8925,
+        "name": "Crystal Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Shadow Oil, Dreamfoil, Crystal Vial",
+    "reqSkill": 240,
+    "tooltipHtml": "<tt-title>Greater Shadow Protection Potion</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=3824\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3824\">Shadow Oil</a>, <a href=\"https://www.wowhead.com/forever/item=13463\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13463\">Dreamfoil</a>, <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Greater Shadow Protection Potion</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Absorbs 1,950 to 3,250 shadow damage.  Lasts 2 min.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 48</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">1</span></tt-line></div></div>"
+  },
+  "17636": {
+    "spellId": 17636,
+    "name": "Flask of Distilled Wisdom",
+    "itemId": 13511,
+    "icon": 134877,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 13463,
+        "name": "Dreamfoil",
+        "count": 30
+      },
+      {
+        "itemId": 13467,
+        "name": "Icecap",
+        "count": 10
+      },
+      {
+        "itemId": 13468,
+        "name": "Black Lotus",
+        "count": 1
+      },
+      {
+        "itemId": 8925,
+        "name": "Crystal Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Dreamfoil (30), Icecap (10), Black Lotus, Crystal Vial",
+    "reqSkill": 250,
+    "tooltipHtml": "<tt-title>Flask of Distilled Wisdom</tt-title><tt-double-line><span>25 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"required-focus\">Requires Alchemy Lab</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=13463\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13463\">Dreamfoil</a> (30), <a href=\"https://www.wowhead.com/forever/item=13467\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13467\">Icecap</a> (10), <a href=\"https://www.wowhead.com/forever/item=13468\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13468\">Black Lotus</a>, <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Flask of Distilled Wisdom</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Increases the player's maximum Mana by 2,000 for 2 |4hour:hrs;. You can only have the effect of one flask at a time. This effect persists through death.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 50</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">50</span></tt-line></div></div>"
+  },
   "18238": {
     "spellId": 18238,
     "name": "Spotted Yellowtail",
@@ -10744,6 +11324,51 @@
     "tooltipHtml": "<tt-title>Enchant Gloves - Greater Strength</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Miscellaneous, Cloth, Leather, Mail, Plate</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Truesilver Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=16203\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16203\">Greater Eternal Essence</a> (4), <a href=\"https://www.wowhead.com/forever/item=16204\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16204\">Illusion Dust</a> (4)</tt-indented-line>Permanently enchant gloves to grant +10 Strength.",
     "reqSkill": 295
   },
+  "20014": {
+    "spellId": 20014,
+    "name": "Enchant Cloak - Greater Resistance",
+    "itemId": null,
+    "icon": 135913,
+    "quality": null,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 16202,
+        "name": "Lesser Eternal Essence",
+        "count": 1
+      },
+      {
+        "itemId": 7077,
+        "name": "Heart of Fire",
+        "count": 1
+      },
+      {
+        "itemId": 7075,
+        "name": "Core of Earth",
+        "count": 1
+      },
+      {
+        "itemId": 7079,
+        "name": "Globe of Water",
+        "count": 1
+      },
+      {
+        "itemId": 7081,
+        "name": "Breath of Wind",
+        "count": 1
+      },
+      {
+        "itemId": 7972,
+        "name": "Ichor of Undeath",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Lesser Eternal Essence, Heart of Fire, Core of Earth, Globe of Water, Breath of Wind, Ichor of Undeath",
+    "reqSkill": 1,
+    "tooltipHtml": "<tt-title>Enchant Cloak - Greater Resistance</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Cloth, Leather, Mail, Plate</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Truesilver Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=16202\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16202\">Lesser Eternal Essence</a>, <a href=\"https://www.wowhead.com/forever/item=7077\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7077\">Heart of Fire</a>, <a href=\"https://www.wowhead.com/forever/item=7075\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7075\">Core of Earth</a>, <a href=\"https://www.wowhead.com/forever/item=7079\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7079\">Globe of Water</a>, <a href=\"https://www.wowhead.com/forever/item=7081\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7081\">Breath of Wind</a>, <a href=\"https://www.wowhead.com/forever/item=7972\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7972\">Ichor of Undeath</a></tt-indented-line>Permanently enchant a cloak to give 5 to all resistances."
+  },
   "20017": {
     "spellId": 20017,
     "name": "Enchant Shield - Greater Stamina",
@@ -11459,6 +12084,41 @@
     "tooltipHtml": "<tt-title>Enchanted Mageweave Pouch</tt-title><tt-double-line><span>45 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Tailoring</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4339\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4339\">Bolt of Mageweave</a> (4), <a href=\"https://www.wowhead.com/forever/item=11137\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:11137\">Vision Dust</a> (4), <a href=\"https://www.wowhead.com/forever/item=8343\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8343\">Heavy Silken Thread</a> (2)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Enchanted Mageweave Pouch</tt-title><tt-line data-line-type=\"captured-item-binding\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Binds when equipped</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">20 Slot Enchanting Bag</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">25</span></tt-line></div></div>",
     "reqSkill": 225
   },
+  "27837": {
+    "spellId": 27837,
+    "name": "Enchant 2H Weapon - Agility",
+    "itemId": null,
+    "icon": 135913,
+    "quality": null,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 14344,
+        "name": "Large Brilliant Shard",
+        "count": 10
+      },
+      {
+        "itemId": 16203,
+        "name": "Greater Eternal Essence",
+        "count": 6
+      },
+      {
+        "itemId": 16204,
+        "name": "Illusion Dust",
+        "count": 14
+      },
+      {
+        "itemId": 7082,
+        "name": "Essence of Air",
+        "count": 4
+      }
+    ],
+    "reagentsText": "Large Brilliant Shard (10), Greater Eternal Essence (6), Illusion Dust (14), Essence of Air (4)",
+    "reqSkill": 1,
+    "tooltipHtml": "<tt-title>Enchant 2H Weapon - Agility</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Two-Handed Axes, Two-Handed Maces, Polearms, Two-Handed Swords, Staves</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Arcanite Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=14344\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:14344\">Large Brilliant Shard</a> (10), <a href=\"https://www.wowhead.com/forever/item=16203\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16203\">Greater Eternal Essence</a> (6), <a href=\"https://www.wowhead.com/forever/item=16204\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16204\">Illusion Dust</a> (14), <a href=\"https://www.wowhead.com/forever/item=7082\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7082\">Essence of Air</a> (4)</tt-indented-line>Permanently enchant a two-handed melee weapon to grant +25 Agility."
+  },
   "435841": {
     "spellId": 435841,
     "name": "Invoker's Cord",
@@ -11493,6 +12153,41 @@
     "reagentsText": "Bolt of Silk Cloth (3), Shadowgem, Fine Thread, Gray Dye",
     "tooltipHtml": "<tt-title>Invoker's Cord</tt-title><tt-double-line><span>25 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Tailoring</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4305\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4305\">Bolt of Silk Cloth</a> (3), <a href=\"https://www.wowhead.com/forever/item=1210\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:1210\">Shadowgem</a>, <a href=\"https://www.wowhead.com/forever/item=2321\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2321\">Fine Thread</a>, <a href=\"https://www.wowhead.com/forever/item=4340\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4340\">Gray Dye</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Invoker's Cord</tt-title><tt-line data-line-type=\"captured-item-binding\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Binds when equipped</tt-inline-color></tt-line><tt-double-line><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Waist</tt-inline-color></span><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Cloth</tt-inline-color></span></tt-double-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">24 Armor</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">+5 Intellect</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Equip: Increases damage and healing done by magical spells and effects by up to 7.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 25</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#88aaff\" style=\"color:#88aaff\">You haven't collected this appearance</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">8</span><span class=\"price-copper\">64</span></tt-line></div></div>",
     "reqSkill": 125
+  },
+  "1219579": {
+    "spellId": 1219579,
+    "name": "Enchant Off-Hand - Wisdom",
+    "itemId": null,
+    "icon": 135913,
+    "quality": null,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 14344,
+        "name": "Large Brilliant Shard",
+        "count": 6
+      },
+      {
+        "itemId": 16204,
+        "name": "Illusion Dust",
+        "count": 18
+      },
+      {
+        "itemId": 7082,
+        "name": "Essence of Air",
+        "count": 1
+      },
+      {
+        "itemId": 7080,
+        "name": "Essence of Water",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Large Brilliant Shard (6), Illusion Dust (18), Essence of Air, Essence of Water",
+    "reqSkill": 1,
+    "tooltipHtml": "<tt-title>Enchant Off-Hand - Wisdom</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Arcanite Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=14344\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:14344\">Large Brilliant Shard</a> (6), <a href=\"https://www.wowhead.com/forever/item=16204\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16204\">Illusion Dust</a> (18), <a href=\"https://www.wowhead.com/forever/item=7082\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7082\">Essence of Air</a>, <a href=\"https://www.wowhead.com/forever/item=7080\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7080\">Essence of Water</a></tt-indented-line>Permanently enchant an Off-Hand to add 6 to intellect and 5 to spirit."
   },
   "1219580": {
     "spellId": 1219580,
@@ -12798,6 +13493,36 @@
     "reagentsText": "Small Egg, Mild Spices (4)",
     "reqSkill": 25,
     "tooltipHtml": "<tt-title>Breakfast Omelette</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Cooking</tt-line><tt-line data-line-type=\"required-focus\">Requires Cooking Fire</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=6889\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:6889\">Small Egg</a>, <a href=\"https://www.wowhead.com/forever/item=2678\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2678\">Mild Spices</a> (4)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Breakfast Omelette</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Restores 234 health over 21 sec.  Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 3 Stamina for 15 min. Additionally, experience gained from kills is increased by 5%. (1 |4Sec:Sec; Cooldown)</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 5</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">6</span></tt-line></div></div>"
+  },
+  "1250779": {
+    "spellId": 1250779,
+    "name": "Minor Cleric's Elixir",
+    "itemId": 250330,
+    "icon": 967524,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 785,
+        "name": "Mageroyal",
+        "count": 2
+      },
+      {
+        "itemId": 2453,
+        "name": "Bruiseweed",
+        "count": 1
+      },
+      {
+        "itemId": 3371,
+        "name": "Empty Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Mageroyal (2), Bruiseweed, Empty Vial",
+    "reqSkill": 25,
+    "tooltipHtml": "<tt-title>Minor Cleric's Elixir</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=785\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:785\">Mageroyal</a> (2), <a href=\"https://www.wowhead.com/forever/item=2453\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2453\">Bruiseweed</a>, <a href=\"https://www.wowhead.com/forever/item=3371\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3371\">Empty Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Minor Cleric's Elixir</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Drink to increase healing done by spells and effects by up to 10. Lasts 30 min.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 5</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">25</span></tt-line></div></div>"
   },
   "1251753": {
     "spellId": 1251753,
@@ -14123,6 +14848,36 @@
     "reagentsText": "Vision Dust (2), Lesser Nether Essence",
     "tooltipHtml": "<tt-double-line><tt-title>Arcane Salvager</tt-title><tt-subtitle>Tier 2</tt-subtitle></tt-double-line><tt-double-line><span>10 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Golden Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=11137\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:11137\">Vision Dust</a> (2), <a href=\"https://www.wowhead.com/forever/item=11174\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:11174\">Lesser Nether Essence</a></tt-indented-line>Craft an Arcane Salvager.<tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Arcane Salvager</tt-title><tt-line data-line-type=\"item-effect\"><a href=\"https://www.wowhead.com/forever/spell=1307223\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"spell:1307223\">Use: Places an Arcane Salvager that enables more efficient disenchanting, and provides all the benefits of an Enchanted Lute. Requires a Campfire nearby. \n\nMay be placed over an Enchanted Lute to replace it.\r\n All camping features share a cooldown of 1 hour.</a></tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting (140)</tt-line><tt-line data-line-type=\"stackable\">Max Stack: 20</tt-line></div></div>",
     "reqSkill": 140
+  },
+  "1263078": {
+    "spellId": 1263078,
+    "name": "Alchemy Laboratory",
+    "itemId": 279990,
+    "icon": 4777830,
+    "quality": 1,
+    "tier": "Tier 3",
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 273125,
+        "name": "Lich's Index Finger",
+        "count": 1
+      },
+      {
+        "itemId": 8925,
+        "name": "Crystal Vial",
+        "count": 1
+      },
+      {
+        "itemId": 13463,
+        "name": "Dreamfoil",
+        "count": 2
+      }
+    ],
+    "reagentsText": "Lich's Index Finger, Crystal Vial, Dreamfoil (2)",
+    "reqSkill": 300,
+    "tooltipHtml": "<tt-double-line><tt-title>Alchemy Laboratory</tt-title><tt-subtitle>Tier 3</tt-subtitle></tt-double-line><tt-double-line><span>10 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=273125\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:273125\">Lich's Index Finger</a>, <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a>, <a href=\"https://www.wowhead.com/forever/item=13463\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13463\">Dreamfoil</a> (2)</tt-indented-line>Craft an Alchemy Laboratory.<tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Alchemy Laboratory</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Places an Alchemy Laboratory usable for recipes that require it, and provides all of the benefits of a Mana Well. Requires a Campfire nearby. \r\n\r\nMay be placed over a Mana Well to replace it.\r\n All camping features share a cooldown of 1 |4hour:hrs;.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Alchemy (300)</tt-inline-color></tt-line></div></div>"
   },
   "1263080": {
     "spellId": 1263080,
