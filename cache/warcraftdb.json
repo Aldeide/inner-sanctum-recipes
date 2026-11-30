@@ -12089,6 +12089,36 @@
     "reqSkill": 1,
     "tooltipHtml": "<tt-title>Enchant 2H Weapon - Mighty Healing Power</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Two-Handed Axes, Two-Handed Maces, Polearms, Two-Handed Swords, Staves</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Arcanite Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=248819\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:248819\">Fel Crystal</a> (4), <a href=\"https://www.wowhead.com/forever/item=16203\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16203\">Greater Eternal Essence</a> (6), <a href=\"https://www.wowhead.com/forever/item=249726\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:249726\">Azerothium Bar</a> (4), <a href=\"https://www.wowhead.com/forever/item=249274\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:249274\">Stranglevine</a> (4), <a href=\"https://www.wowhead.com/forever/item=20725\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:20725\">Nexus Crystal</a> (4), <a href=\"https://www.wowhead.com/forever/item=248820\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:248820\">Torbernite</a> (4)</tt-indented-line>Permanently enchant a two-handed melee weapon to increase healing by up to 100 and damage by up to 34."
   },
+  "1248640": {
+    "spellId": 1248640,
+    "name": "Enchant Gloves - Superior Strength",
+    "itemId": null,
+    "icon": 135913,
+    "quality": null,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 20725,
+        "name": "Nexus Crystal",
+        "count": 4
+      },
+      {
+        "itemId": 16203,
+        "name": "Greater Eternal Essence",
+        "count": 8
+      },
+      {
+        "itemId": 7076,
+        "name": "Essence of Earth",
+        "count": 4
+      }
+    ],
+    "reagentsText": "Nexus Crystal (4), Greater Eternal Essence (8), Essence of Earth (4)",
+    "reqSkill": 1,
+    "tooltipHtml": "<tt-title>Enchant Gloves - Superior Strength</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Miscellaneous, Cloth, Leather, Mail, Plate</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Arcanite Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=20725\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:20725\">Nexus Crystal</a> (4), <a href=\"https://www.wowhead.com/forever/item=16203\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16203\">Greater Eternal Essence</a> (8), <a href=\"https://www.wowhead.com/forever/item=7076\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7076\">Essence of Earth</a> (4)</tt-indented-line>Permanently enchant gloves to increase Strength by 15."
+  },
   "1248757": {
     "spellId": 1248757,
     "name": "Enchant Weapon - Insight",
