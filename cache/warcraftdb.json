@@ -4849,6 +4849,36 @@
     "reqSkill": 115,
     "tooltipHtml": "<tt-title>Fire Protection Potion</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4402\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4402\">Small Flame Sac</a>, <a href=\"https://www.wowhead.com/forever/item=6371\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:6371\">Fire Oil</a>, <a href=\"https://www.wowhead.com/forever/item=3372\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3372\">Leaded Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Fire Protection Potion</tt-title><tt-line data-line-type=\"item-effect\"><a href=\"https://www.wowhead.com/forever/spell=7233\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"spell:7233\">Use: Absorbs 975 to 1625 fire damage.  Lasts 2 min.</a></tt-line><tt-line data-line-type=\"required-level\">Requires Level 23</tt-line><tt-line data-line-type=\"stackable\">Max Stack: 5</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">1</span><span class=\"price-copper\">70</span></tt-line></div></div>"
   },
+  "7258": {
+    "spellId": 7258,
+    "name": "Frost Protection Potion",
+    "itemId": 6050,
+    "icon": 134754,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 3819,
+        "name": "Wintersbite",
+        "count": 1
+      },
+      {
+        "itemId": 3821,
+        "name": "Goldthorn",
+        "count": 1
+      },
+      {
+        "itemId": 3372,
+        "name": "Leaded Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Wintersbite, Goldthorn, Leaded Vial",
+    "reqSkill": 140,
+    "tooltipHtml": "<tt-title>Frost Protection Potion</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=3819\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3819\">Wintersbite</a>, <a href=\"https://www.wowhead.com/forever/item=3821\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3821\">Goldthorn</a>, <a href=\"https://www.wowhead.com/forever/item=3372\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3372\">Leaded Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Frost Protection Potion</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Absorbs 1,350 to 2,250 frost damage.  Lasts 2 min.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 28</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">3</span></tt-line></div></div>"
+  },
   "7259": {
     "spellId": 7259,
     "name": "Nature Protection Potion",
@@ -10539,6 +10569,36 @@
     "reqSkill": 240,
     "tooltipHtml": "<tt-title>Greater Frost Protection Potion</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=7070\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7070\">Elemental Water</a>, <a href=\"https://www.wowhead.com/forever/item=13463\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13463\">Dreamfoil</a>, <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Greater Frost Protection Potion</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Absorbs 1,950 to 3,250 frost damage.  Lasts 2 min.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 48</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">7</span><span class=\"price-copper\">50</span></tt-line></div></div>"
   },
+  "17577": {
+    "spellId": 17577,
+    "name": "Greater Arcane Protection Potion",
+    "itemId": 13461,
+    "icon": 134863,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 11176,
+        "name": "Dream Dust",
+        "count": 1
+      },
+      {
+        "itemId": 13463,
+        "name": "Dreamfoil",
+        "count": 1
+      },
+      {
+        "itemId": 8925,
+        "name": "Crystal Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Dream Dust, Dreamfoil, Crystal Vial",
+    "reqSkill": 240,
+    "tooltipHtml": "<tt-title>Greater Arcane Protection Potion</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=11176\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:11176\">Dream Dust</a>, <a href=\"https://www.wowhead.com/forever/item=13463\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13463\">Dreamfoil</a>, <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Greater Arcane Protection Potion</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Absorbs 1,950 to 3,250 arcane damage.  Lasts 2 min.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 48</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">7</span><span class=\"price-copper\">50</span></tt-line></div></div>"
+  },
   "17578": {
     "spellId": 17578,
     "name": "Greater Shadow Protection Potion",
@@ -15208,6 +15268,26 @@
     "reagentsText": "Crawler Claw, Mild Spices",
     "reqSkill": 25,
     "tooltipHtml": "<tt-title>Pincer Bites</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Cooking</tt-line><tt-line data-line-type=\"required-focus\">Requires Cooking Fire</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2675\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2675\">Crawler Claw</a>, <a href=\"https://www.wowhead.com/forever/item=2678\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2678\">Mild Spices</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Pincer Bites</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Restores 58 health over 18 sec.  Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 1 Intellect for 15 min. Additionally, experience gained from kills is increased by 5%. (1 |4Sec:Sec; Cooldown)</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 5</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">1</span></tt-line></div></div>"
+  },
+  "1291341": {
+    "spellId": 1291341,
+    "name": "Expert Campfire",
+    "itemId": 279974,
+    "icon": 7808148,
+    "quality": 1,
+    "tier": "Tier 3",
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 272941,
+        "name": "Thick Logs",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Thick Logs",
+    "reqSkill": 220,
+    "tooltipHtml": "<tt-double-line><tt-title>Expert Campfire</tt-title><tt-subtitle>Tier 3</tt-subtitle></tt-double-line><tt-double-line><span>10 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Cooking</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4471\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4471\">Flint and Tinder</a></tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=272941\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:272941\">Thick Logs</a></tt-indented-line>Craft an Expert Campfire.<tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Expert Campfire Kit</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Builds an expert campfire that allows cooking and the placement of up to 10 additional camp features. Players sitting or crafting nearby for 1 min will gain benefits from other camp features.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Cooking (220)</tt-inline-color></tt-line></div></div>"
   },
   "1295805": {
     "spellId": 1295805,
