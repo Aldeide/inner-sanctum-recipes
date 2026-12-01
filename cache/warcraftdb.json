@@ -3989,6 +3989,156 @@
     "reqSkill": 140,
     "tooltipHtml": "<tt-title>Big Bronze Bomb</tt-title><tt-double-line><span>8 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer, Arclight Spanner</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4377\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4377\">Heavy Blasting Powder</a> (2), <a href=\"https://www.wowhead.com/forever/item=2841\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2841\">Bronze Bar</a> (3), <a href=\"https://www.wowhead.com/forever/item=4404\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4404\">Silver Contact</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Big Bronze Bomb</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Inflicts 85 to 115 Fire damage and stuns targets in a 5 yard radius for 2 sec. Any damage will break the effect.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Engineering (140)</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">5</span></tt-line></div></div>"
   },
+  "3952": {
+    "spellId": 3952,
+    "name": "Minor Recombobulator",
+    "itemId": 4381,
+    "icon": 133001,
+    "quality": 2,
+    "tier": null,
+    "slot": "Trinket",
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 4371,
+        "name": "Bronze Tube",
+        "count": 1
+      },
+      {
+        "itemId": 4375,
+        "name": "Whirring Bronze Gizmo",
+        "count": 2
+      },
+      {
+        "itemId": 2319,
+        "name": "Medium Leather",
+        "count": 2
+      },
+      {
+        "itemId": 1206,
+        "name": "Moss Agate",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Bronze Tube, Whirring Bronze Gizmo (2), Medium Leather (2), Moss Agate",
+    "reqSkill": 140,
+    "tooltipHtml": "<tt-title>Minor Recombobulator</tt-title><tt-double-line><span>12.5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4371\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4371\">Bronze Tube</a>, <a href=\"https://www.wowhead.com/forever/item=4375\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4375\">Whirring Bronze Gizmo</a> (2), <a href=\"https://www.wowhead.com/forever/item=2319\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2319\">Medium Leather</a> (2), <a href=\"https://www.wowhead.com/forever/item=1206\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:1206\">Moss Agate</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Minor Recombobulator</tt-title><tt-line data-line-type=\"item-level\">Item Level 28</tt-line><tt-line data-line-type=\"unique\">Unique-Equipped</tt-line><tt-line data-line-type=\"slot\">Trinket</tt-line><tt-line data-line-type=\"item-effect\"><a href=\"https://www.wowhead.com/forever/spell=18805\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"spell:18805\">Use: Dispels Polymorph effects on a friendly target.  Also restores 202 to 338 Health and 96 to 160 Mana. (5 Min Cooldown)</a></tt-line><tt-line data-line-type=\"item-effect\">10 Charges</tt-line><tt-line data-line-type=\"required-skill\">Requires Engineering (140)</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">6</span></tt-line></div></div>"
+  },
+  "3953": {
+    "spellId": 3953,
+    "name": "Bronze Framework",
+    "itemId": 4382,
+    "icon": 133006,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 2841,
+        "name": "Bronze Bar",
+        "count": 2
+      },
+      {
+        "itemId": 2319,
+        "name": "Medium Leather",
+        "count": 1
+      },
+      {
+        "itemId": 2592,
+        "name": "Wool Cloth",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Bronze Bar (2), Medium Leather, Wool Cloth",
+    "reqSkill": 75,
+    "tooltipHtml": "<tt-title>Bronze Framework</tt-title><tt-double-line><span>5.125 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2841\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2841\">Bronze Bar</a> (2), <a href=\"https://www.wowhead.com/forever/item=2319\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2319\">Medium Leather</a>, <a href=\"https://www.wowhead.com/forever/item=2592\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2592\">Wool Cloth</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Bronze Framework</tt-title><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#66bbff\" style=\"color:#66bbff\">Crafting Reagent</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">6</span></tt-line></div></div>"
+  },
+  "3955": {
+    "spellId": 3955,
+    "name": "Explosive Sheep",
+    "itemId": 4384,
+    "icon": 136071,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 4382,
+        "name": "Bronze Framework",
+        "count": 1
+      },
+      {
+        "itemId": 4375,
+        "name": "Whirring Bronze Gizmo",
+        "count": 1
+      },
+      {
+        "itemId": 4377,
+        "name": "Heavy Blasting Powder",
+        "count": 2
+      },
+      {
+        "itemId": 2592,
+        "name": "Wool Cloth",
+        "count": 2
+      }
+    ],
+    "reagentsText": "Bronze Framework, Whirring Bronze Gizmo, Heavy Blasting Powder (2), Wool Cloth (2)",
+    "reqSkill": 150,
+    "tooltipHtml": "<tt-title>Explosive Sheep</tt-title><tt-double-line><span>8 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer, Arclight Spanner</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4382\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4382\">Bronze Framework</a>, <a href=\"https://www.wowhead.com/forever/item=4375\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4375\">Whirring Bronze Gizmo</a>, <a href=\"https://www.wowhead.com/forever/item=4377\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4377\">Heavy Blasting Powder</a> (2), <a href=\"https://www.wowhead.com/forever/item=2592\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2592\">Wool Cloth</a> (2)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Explosive Sheep</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Summons an Explosive Sheep which will charge at a nearby enemy and explode for 135 to 165 damage. Lasts for 3 min or until it explodes.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Engineering (150)</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">10</span></tt-line></div></div>"
+  },
+  "3956": {
+    "spellId": 3956,
+    "name": "Green Tinted Goggles",
+    "itemId": 4385,
+    "icon": 133149,
+    "quality": 2,
+    "tier": null,
+    "slot": "Head",
+    "subType": "Cloth",
+    "reagents": [
+      {
+        "itemId": 2319,
+        "name": "Medium Leather",
+        "count": 4
+      },
+      {
+        "itemId": 1206,
+        "name": "Moss Agate",
+        "count": 2
+      },
+      {
+        "itemId": 4368,
+        "name": "Flying Tiger Goggles",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Medium Leather (4), Moss Agate (2), Flying Tiger Goggles",
+    "reqSkill": 150,
+    "tooltipHtml": "<tt-title>Green Tinted Goggles</tt-title><tt-double-line><span>12.5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Arclight Spanner</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2319\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2319\">Medium Leather</a> (4), <a href=\"https://www.wowhead.com/forever/item=1206\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:1206\">Moss Agate</a> (2), <a href=\"https://www.wowhead.com/forever/item=4368\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4368\">Flying Tiger Goggles</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Green Tinted Goggles</tt-title><tt-line data-line-type=\"item-level\">Item Level 30</tt-line><tt-line data-line-type=\"binding\">Binds when equipped</tt-line><tt-double-line><span>Head</span><span>Cloth</span></tt-double-line><tt-line data-line-type=\"armor\">35 Armor</tt-line><tt-line data-line-type=\"item-stat\">+8 Stamina</tt-line><tt-line data-line-type=\"item-stat\">+7 Spirit</tt-line><tt-line data-line-type=\"durability\">Durability 70 / 70</tt-line><tt-line data-line-type=\"required-skill\">Requires Engineering (150)</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">14</span><span class=\"price-copper\">10</span></tt-line></div></div>"
+  },
+  "3958": {
+    "spellId": 3958,
+    "name": "Iron Strut",
+    "itemId": 4387,
+    "icon": 135128,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 3575,
+        "name": "Iron Bar",
+        "count": 2
+      }
+    ],
+    "reagentsText": "Iron Bar (2)",
+    "reqSkill": 125,
+    "tooltipHtml": "<tt-title>Iron Strut</tt-title><tt-double-line><span>8 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=3575\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3575\">Iron Bar</a> (2)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Iron Strut</tt-title><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#66bbff\" style=\"color:#66bbff\">Crafting Reagent</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">4</span></tt-line></div></div>"
+  },
   "3973": {
     "spellId": 3973,
     "name": "Silver Contact",
@@ -6809,6 +6959,36 @@
     "reqSkill": 20,
     "tooltipHtml": "<tt-title>Handstitched Leather Bracers</tt-title><tt-double-line><span>5.125 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Leatherworking</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2318\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2318\">Light Leather</a> (2), <a href=\"https://www.wowhead.com/forever/item=2320\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2320\">Coarse Thread</a> (3)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Handstitched Leather Bracers</tt-title><tt-double-line><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Wrist</tt-inline-color></span><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Leather</tt-inline-color></span></tt-double-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">21 Armor</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 4</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">28</span></tt-line></div></div>"
   },
+  "9271": {
+    "spellId": 9271,
+    "name": "Aquadynamic Fish Attractor",
+    "itemId": 6533,
+    "icon": 133982,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 2841,
+        "name": "Bronze Bar",
+        "count": 2
+      },
+      {
+        "itemId": 6530,
+        "name": "Nightcrawlers",
+        "count": 1
+      },
+      {
+        "itemId": 4364,
+        "name": "Coarse Blasting Powder",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Bronze Bar (2), Nightcrawlers, Coarse Blasting Powder",
+    "reqSkill": 100,
+    "tooltipHtml": "<tt-title>Aquadynamic Fish Attractor</tt-title><tt-double-line><span>8 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2841\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2841\">Bronze Bar</a> (2), <a href=\"https://www.wowhead.com/forever/item=6530\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:6530\">Nightcrawlers</a>, <a href=\"https://www.wowhead.com/forever/item=4364\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4364\">Coarse Blasting Powder</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Aquadynamic Fish Attractor</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: When applied to your fishing pole, increases Fishing by 100 for 5 minutes.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Fishing (100)</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">62</span></tt-line></div></div>"
+  },
   "9918": {
     "spellId": 9918,
     "name": "Solid Sharpening Stone",
@@ -8368,6 +8548,26 @@
     "reagentsText": "Copper Bar (4)",
     "tooltipHtml": "<tt-title>Rough Copper Vest</tt-title><tt-double-line><span>5.125 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Blacksmithing</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2840\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2840\">Copper Bar</a> (4)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Rough Copper Vest</tt-title><tt-line data-line-type=\"captured-item-binding\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Binds when equipped</tt-inline-color></tt-line><tt-double-line><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Chest</tt-inline-color></span><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Mail</tt-inline-color></span></tt-double-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">108 Armor</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">+1 Stamina</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 2</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">32</span></tt-line></div></div>",
     "reqSkill": 1
+  },
+  "12584": {
+    "spellId": 12584,
+    "name": "Gold Power Core",
+    "itemId": 10558,
+    "icon": 132489,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 3577,
+        "name": "Gold Bar",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Gold Bar",
+    "reqSkill": 125,
+    "tooltipHtml": "<tt-title>Gold Power Core</tt-title><tt-double-line><span>25 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer, Arclight Spanner</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=3577\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3577\">Gold Bar</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Gold Power Core</tt-title><tt-line data-line-type=\"item-tag\">Crafting Reagent</tt-line><tt-line data-line-type=\"stackable\">Max Stack: 20</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">2</span><span class=\"price-copper\">50</span></tt-line></div></div>"
   },
   "13378": {
     "spellId": 13378,
@@ -13293,6 +13493,31 @@
     "reagentsText": "Pyrite (2), Empty Vial",
     "reqSkill": 1,
     "tooltipHtml": "<tt-title>Sulfuric Acid</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=249391\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:249391\">Pyrite</a> (2), <a href=\"https://www.wowhead.com/forever/item=3371\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3371\">Empty Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Sulfuric Acid</tt-title><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#66bbff\" style=\"color:#66bbff\">Crafting Reagent</tt-inline-color></tt-line><tt-line data-line-type=\"captured-flavor-text\"><tt-inline-color data-color=\"#ffd200\" style=\"color:#ffd200\">&quot;Crafted by alchemists.&quot;</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">1</span><span class=\"price-copper\">25</span></tt-line></div></div>"
+  },
+  "1249634": {
+    "spellId": 1249634,
+    "name": "Sandpaper",
+    "itemId": 249432,
+    "icon": 237132,
+    "quality": 2,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 249425,
+        "name": "Bauxite",
+        "count": 2
+      },
+      {
+        "itemId": 2996,
+        "name": "Bolt of Linen Cloth",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Bauxite (2), Bolt of Linen Cloth",
+    "reqSkill": 1,
+    "tooltipHtml": "<tt-title>Sandpaper</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=249425\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:249425\">Bauxite</a> (2), <a href=\"https://www.wowhead.com/forever/item=2996\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2996\">Bolt of Linen Cloth</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Sandpaper</tt-title><tt-line data-line-type=\"item-tag\">Crafting Reagent</tt-line><tt-line data-line-type=\"description\">\"Crafted by engineers.\"</tt-line><tt-line data-line-type=\"stackable\">Max Stack: 20</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">2</span><span class=\"price-copper\">50</span></tt-line></div></div>"
   },
   "1249957": {
     "spellId": 1249957,
