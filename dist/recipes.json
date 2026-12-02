@@ -1,12 +1,12 @@
 {
-  "exportedAt": "2026-12-02T16:58:13.121Z",
+  "exportedAt": "2026-12-02T18:04:05.890Z",
   "schema": 1,
   "guilds": [
     {
       "guildKey": "Inner Sanctum-",
       "name": "Inner Sanctum",
       "realm": "",
-      "lastUpdated": 1796227597,
+      "lastUpdated": 1796232921,
       "professions": [
         {
           "id": 171,
@@ -33,10 +33,10 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "recipeCount": 21,
-              "ts": 1796227597
+              "recipeCount": 22,
+              "ts": 1796232921
             }
           ]
         },
@@ -577,17 +577,17 @@
           "shortName": "Maggie",
           "lastName": "Shamoo",
           "realm": "Shamoo",
-          "lastUpdated": 1796227597,
-          "totalRecipes": 25,
+          "lastUpdated": 1796232921,
+          "totalRecipes": 26,
           "professions": [
             {
               "id": 171,
               "name": "Alchemy",
               "isSecondary": false,
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "recipeCount": 21,
-              "ts": 1796227597
+              "recipeCount": 22,
+              "ts": 1796232921
             },
             {
               "id": 185,
@@ -730,9 +730,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -846,9 +846,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -920,9 +920,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -952,9 +952,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -984,9 +984,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -1058,9 +1058,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -1153,9 +1153,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -1227,9 +1227,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -1259,9 +1259,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -1291,9 +1291,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -1323,9 +1323,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -1355,9 +1355,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -1408,9 +1408,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -1429,9 +1429,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -1600,6 +1600,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1796112543
+            },
+            {
+              "char": "Maggie-Shamoo",
+              "fullName": "Maggie Shamoo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Shamoo",
+              "realm": "Shamoo",
+              "skill": 299,
+              "max": 300,
+              "ts": 1796232921
             }
           ]
         },
@@ -1618,9 +1629,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -1881,9 +1892,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -1965,9 +1976,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -1986,9 +1997,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -2049,9 +2060,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -2081,9 +2092,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
@@ -2113,9 +2124,9 @@
               "shortName": "Maggie",
               "lastName": "Shamoo",
               "realm": "Shamoo",
-              "skill": 267,
+              "skill": 299,
               "max": 300,
-              "ts": 1796227597
+              "ts": 1796232921
             }
           ]
         },
