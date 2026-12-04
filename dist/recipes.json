@@ -1,12 +1,12 @@
 {
-  "exportedAt": "2026-12-04T09:34:44.322Z",
+  "exportedAt": "2026-12-04T21:26:23.125Z",
   "schema": 1,
   "guilds": [
     {
       "guildKey": "Inner Sanctum-",
       "name": "Inner Sanctum",
       "realm": "",
-      "lastUpdated": 1796372327,
+      "lastUpdated": 1796404630,
       "professions": [
         {
           "id": 171,
@@ -215,8 +215,8 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "recipeCount": 90,
-              "ts": 1796372327
+              "recipeCount": 91,
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -309,10 +309,10 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "recipeCount": 78,
-              "ts": 1796286786
+              "recipeCount": 79,
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -397,8 +397,8 @@
           "shortName": "Bob",
           "lastName": "One",
           "realm": "One",
-          "lastUpdated": 1796372327,
-          "totalRecipes": 105,
+          "lastUpdated": 1796404630,
+          "totalRecipes": 106,
           "professions": [
             {
               "id": 185,
@@ -415,8 +415,8 @@
               "isSecondary": false,
               "skill": 300,
               "max": 300,
-              "recipeCount": 90,
-              "ts": 1796372327
+              "recipeCount": 91,
+              "ts": 1796404630
             }
           ]
         },
@@ -427,8 +427,8 @@
           "shortName": "Callum",
           "lastName": "Magic",
           "realm": "Magic",
-          "lastUpdated": 1796286786,
-          "totalRecipes": 92,
+          "lastUpdated": 1796391524,
+          "totalRecipes": 93,
           "professions": [
             {
               "id": 185,
@@ -443,10 +443,10 @@
               "id": 197,
               "name": "Tailoring",
               "isSecondary": false,
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "recipeCount": 78,
-              "ts": 1796286786
+              "recipeCount": 79,
+              "ts": 1796391524
             }
           ]
         },
@@ -7079,7 +7079,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             }
           ]
         },
@@ -7100,7 +7100,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -7143,7 +7143,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -7186,7 +7186,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -7229,7 +7229,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -7261,7 +7261,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -7325,7 +7325,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -7357,7 +7357,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -7389,7 +7389,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -7432,7 +7432,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -7464,7 +7464,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             }
           ]
         },
@@ -7485,7 +7485,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -7528,7 +7528,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -7581,7 +7581,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -7624,7 +7624,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -7667,7 +7667,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -7752,7 +7752,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -7816,7 +7816,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -7859,7 +7859,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -7912,7 +7912,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -7965,7 +7965,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -8000,6 +8000,17 @@
           "isCustom": false,
           "crafters": [
             {
+              "char": "Bob-One",
+              "fullName": "Bob One",
+              "firstName": "Bob",
+              "shortName": "Bob",
+              "lastName": "One",
+              "realm": "One",
+              "skill": 300,
+              "max": 300,
+              "ts": 1796404630
+            },
+            {
               "char": "Maggie-Moo",
               "fullName": "Maggie Moo",
               "firstName": "Maggie",
@@ -8029,7 +8040,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -8061,7 +8072,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -8125,7 +8136,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -8189,7 +8200,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -8221,7 +8232,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -8253,7 +8264,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -8327,7 +8338,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             }
           ]
         },
@@ -8348,7 +8359,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -8391,7 +8402,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -8423,7 +8434,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -8466,7 +8477,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -8498,7 +8509,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -8530,7 +8541,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -8562,7 +8573,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -8626,7 +8637,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -8658,7 +8669,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -8701,7 +8712,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -8744,7 +8755,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -8776,7 +8787,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -8819,7 +8830,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -8862,7 +8873,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -8905,7 +8916,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -8937,7 +8948,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -8969,7 +8980,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -9044,7 +9055,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -9076,7 +9087,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -9129,7 +9140,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -9172,7 +9183,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -9204,7 +9215,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -9236,7 +9247,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -9268,7 +9279,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -9385,7 +9396,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -9481,7 +9492,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -9524,7 +9535,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -9556,7 +9567,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             }
           ]
         },
@@ -9577,7 +9588,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -9609,7 +9620,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -9641,7 +9652,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -9673,7 +9684,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -9758,7 +9769,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -9790,7 +9801,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -9822,7 +9833,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -9854,7 +9865,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -9886,7 +9897,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -9918,7 +9929,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -9961,7 +9972,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -10004,7 +10015,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -10057,7 +10068,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -10089,7 +10100,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -10132,7 +10143,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -10175,7 +10186,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -10218,7 +10229,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             }
           ]
         },
@@ -10239,7 +10250,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -10282,7 +10293,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -10325,7 +10336,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -10368,7 +10379,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -10411,7 +10422,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -10443,7 +10454,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -10486,7 +10497,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -10518,7 +10529,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Stara-Sabla",
@@ -10550,7 +10561,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -10593,7 +10604,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -10668,7 +10679,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -11026,7 +11037,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -11069,7 +11080,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -11112,7 +11123,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -11155,7 +11166,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -11198,7 +11209,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             }
           ]
         },
@@ -11219,7 +11230,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796372327
+              "ts": 1796404630
             },
             {
               "char": "Maggie-Moo",
@@ -12236,9 +12247,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -12279,9 +12290,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -12322,9 +12333,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -12354,9 +12365,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -12386,9 +12397,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -12450,9 +12461,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -12482,9 +12493,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -12535,9 +12546,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -12704,9 +12715,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -12747,9 +12758,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -12790,9 +12801,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -12833,9 +12844,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -12876,9 +12887,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -12929,9 +12940,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -12961,9 +12972,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -12993,9 +13004,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -13036,9 +13047,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -13068,9 +13079,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -13100,9 +13111,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             }
           ]
         },
@@ -13184,9 +13195,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -13322,9 +13333,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -13365,9 +13376,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -13597,9 +13608,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -13881,9 +13892,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -13934,9 +13945,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             }
           ]
         },
@@ -13987,9 +13998,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14019,9 +14030,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14135,9 +14146,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14167,9 +14178,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             }
           ]
         },
@@ -14199,9 +14210,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14231,9 +14242,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14263,9 +14274,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14295,9 +14306,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14327,9 +14338,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14380,9 +14391,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14412,9 +14423,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14465,9 +14476,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14508,9 +14519,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14551,9 +14562,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14583,9 +14594,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14626,9 +14637,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14658,9 +14669,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14690,9 +14701,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14754,9 +14765,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14797,9 +14808,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14840,9 +14851,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             }
           ]
         },
@@ -14882,9 +14893,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14935,9 +14946,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -14967,9 +14978,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -15010,9 +15021,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             }
           ]
         },
@@ -15157,9 +15168,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             }
           ]
         },
@@ -15252,9 +15263,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -15305,9 +15316,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -15369,9 +15380,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -15401,9 +15412,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -15433,9 +15444,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             }
           ]
         },
@@ -15528,9 +15539,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -15605,6 +15616,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1795913758
+            },
+            {
+              "char": "Callum-Magic",
+              "fullName": "Callum Magic",
+              "firstName": "Callum",
+              "shortName": "Callum",
+              "lastName": "Magic",
+              "realm": "Magic",
+              "skill": 296,
+              "max": 300,
+              "ts": 1796391524
             }
           ]
         },
@@ -15644,9 +15666,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             }
           ]
         },
@@ -15676,9 +15698,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -15708,9 +15730,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             }
           ]
         },
@@ -15729,9 +15751,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             }
           ]
         },
@@ -15761,9 +15783,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -15835,9 +15857,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             }
           ]
         },
@@ -15867,9 +15889,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             }
           ]
         },
@@ -15899,9 +15921,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             }
           ]
         },
@@ -16099,9 +16121,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -16152,9 +16174,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -16216,9 +16238,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -16259,9 +16281,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -16291,9 +16313,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -16323,9 +16345,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -16439,9 +16461,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -16471,9 +16493,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -16503,9 +16525,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -16577,9 +16599,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -16609,9 +16631,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -16652,9 +16674,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
@@ -16695,9 +16717,9 @@
               "shortName": "Callum",
               "lastName": "Magic",
               "realm": "Magic",
-              "skill": 292,
+              "skill": 296,
               "max": 300,
-              "ts": 1796286786
+              "ts": 1796391524
             },
             {
               "char": "Stara-Sabla",
