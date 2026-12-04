@@ -1,12 +1,12 @@
 {
-  "exportedAt": "2026-12-04T21:26:23.125Z",
+  "exportedAt": "2026-12-04T23:37:58.926Z",
   "schema": 1,
   "guilds": [
     {
       "guildKey": "Inner Sanctum-",
       "name": "Inner Sanctum",
       "realm": "",
-      "lastUpdated": 1796404630,
+      "lastUpdated": 1796424992,
       "professions": [
         {
           "id": 171,
@@ -215,8 +215,8 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "recipeCount": 91,
-              "ts": 1796404630
+              "recipeCount": 93,
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -397,8 +397,8 @@
           "shortName": "Bob",
           "lastName": "One",
           "realm": "One",
-          "lastUpdated": 1796404630,
-          "totalRecipes": 106,
+          "lastUpdated": 1796424992,
+          "totalRecipes": 108,
           "professions": [
             {
               "id": 185,
@@ -415,8 +415,8 @@
               "isSecondary": false,
               "skill": 300,
               "max": 300,
-              "recipeCount": 91,
-              "ts": 1796404630
+              "recipeCount": 93,
+              "ts": 1796424992
             }
           ]
         },
@@ -7079,7 +7079,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             }
           ]
         },
@@ -7100,7 +7100,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -7143,7 +7143,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -7186,7 +7186,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -7229,7 +7229,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -7261,7 +7261,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -7325,7 +7325,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -7357,7 +7357,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -7389,7 +7389,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -7432,7 +7432,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -7464,7 +7464,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             }
           ]
         },
@@ -7485,7 +7485,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -7528,7 +7528,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -7581,7 +7581,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -7624,7 +7624,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -7667,7 +7667,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -7752,7 +7752,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -7787,6 +7787,17 @@
           "isCustom": false,
           "crafters": [
             {
+              "char": "Bob-One",
+              "fullName": "Bob One",
+              "firstName": "Bob",
+              "shortName": "Bob",
+              "lastName": "One",
+              "realm": "One",
+              "skill": 300,
+              "max": 300,
+              "ts": 1796424992
+            },
+            {
               "char": "Maggie-Moo",
               "fullName": "Maggie Moo",
               "firstName": "Maggie",
@@ -7816,7 +7827,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -7859,7 +7870,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -7912,7 +7923,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -7965,7 +7976,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -8008,7 +8019,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -8040,7 +8051,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -8072,7 +8083,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -8136,7 +8147,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -8200,7 +8211,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -8232,7 +8243,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -8264,7 +8275,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -8338,7 +8349,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             }
           ]
         },
@@ -8359,7 +8370,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -8402,7 +8413,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -8434,7 +8445,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -8477,7 +8488,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -8509,7 +8520,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -8541,7 +8552,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -8573,7 +8584,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -8637,7 +8648,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -8669,7 +8680,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -8712,7 +8723,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -8755,7 +8766,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -8787,7 +8798,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -8830,7 +8841,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -8873,7 +8884,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -8916,7 +8927,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -8948,7 +8959,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -8980,7 +8991,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -9055,7 +9066,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -9087,7 +9098,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -9140,7 +9151,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -9183,7 +9194,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -9215,7 +9226,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -9247,7 +9258,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -9279,7 +9290,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -9396,7 +9407,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -9492,7 +9503,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -9535,7 +9546,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -9567,7 +9578,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             }
           ]
         },
@@ -9588,7 +9599,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -9620,7 +9631,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -9652,7 +9663,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -9684,7 +9695,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -9769,7 +9780,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -9801,7 +9812,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -9833,7 +9844,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -9865,7 +9876,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -9897,7 +9908,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -9929,7 +9940,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -9972,7 +9983,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -10015,7 +10026,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -10068,7 +10079,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -10100,7 +10111,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -10143,7 +10154,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -10186,7 +10197,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -10229,7 +10240,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             }
           ]
         },
@@ -10250,7 +10261,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -10293,7 +10304,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -10336,7 +10347,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -10379,7 +10390,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -10422,7 +10433,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -10454,7 +10465,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -10497,7 +10508,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -10529,7 +10540,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Stara-Sabla",
@@ -10561,7 +10572,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -10604,7 +10615,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -10679,7 +10690,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -11008,6 +11019,17 @@
           "isCustom": false,
           "crafters": [
             {
+              "char": "Bob-One",
+              "fullName": "Bob One",
+              "firstName": "Bob",
+              "shortName": "Bob",
+              "lastName": "One",
+              "realm": "One",
+              "skill": 300,
+              "max": 300,
+              "ts": 1796424992
+            },
+            {
               "char": "Maggie-Moo",
               "fullName": "Maggie Moo",
               "firstName": "Maggie",
@@ -11037,7 +11059,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -11080,7 +11102,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -11123,7 +11145,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -11166,7 +11188,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
@@ -11209,7 +11231,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             }
           ]
         },
@@ -11230,7 +11252,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796404630
+              "ts": 1796424992
             },
             {
               "char": "Maggie-Moo",
