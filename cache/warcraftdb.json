@@ -1629,6 +1629,36 @@
     "reqSkill": 80,
     "tooltipHtml": "<tt-title>Elixir of Lesser Defense</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=3355\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3355\">Wild Steelbloom</a>, <a href=\"https://www.wowhead.com/forever/item=3820\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3820\">Stranglekelp</a>, <a href=\"https://www.wowhead.com/forever/item=3372\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3372\">Leaded Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Elixir of Lesser Defense</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Increases armor by 150 for 1 |4hour:hrs;.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 16</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">40</span></tt-line></div></div>"
   },
+  "3188": {
+    "spellId": 3188,
+    "name": "Elixir of Ogre Strength",
+    "itemId": 3391,
+    "icon": 134837,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 2449,
+        "name": "Earthroot",
+        "count": 1
+      },
+      {
+        "itemId": 3356,
+        "name": "Kingsblood",
+        "count": 1
+      },
+      {
+        "itemId": 3372,
+        "name": "Leaded Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Earthroot, Kingsblood, Leaded Vial",
+    "reqSkill": 100,
+    "tooltipHtml": "<tt-title>Elixir of Ogre Strength</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2449\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2449\">Earthroot</a>, <a href=\"https://www.wowhead.com/forever/item=3356\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3356\">Kingsblood</a>, <a href=\"https://www.wowhead.com/forever/item=3372\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3372\">Leaded Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Elixir of Ogre Strength</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Increases Strength by 8 for 1 hour.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 20</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">20</span></tt-line></div></div>"
+  },
   "3230": {
     "spellId": 3230,
     "name": "Elixir of Minor Agility",
@@ -7569,6 +7599,36 @@
     "reqSkill": 1,
     "tooltipHtml": "<tt-title>Goblin Rocket Fuel</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"required-focus\">Requires Fermenter</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4625\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4625\">Firebloom</a>, <a href=\"https://www.wowhead.com/forever/item=9260\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:9260\">Volatile Rum</a>, <a href=\"https://www.wowhead.com/forever/item=3372\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3372\">Leaded Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Goblin Rocket Fuel</tt-title><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#66bbff\" style=\"color:#66bbff\">Crafting Reagent</tt-inline-color></tt-line><tt-line data-line-type=\"captured-flavor-text\"><tt-inline-color data-color=\"#ffd200\" style=\"color:#ffd200\">&quot;Used by Goblin Engineers to power their creations.&quot;</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">2</span><span class=\"price-copper\">50</span></tt-line></div></div>"
   },
+  "11458": {
+    "spellId": 11458,
+    "name": "Wildvine Potion",
+    "itemId": 9144,
+    "icon": 134814,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 8153,
+        "name": "Wildvine",
+        "count": 1
+      },
+      {
+        "itemId": 8831,
+        "name": "Purple Lotus",
+        "count": 1
+      },
+      {
+        "itemId": 8925,
+        "name": "Crystal Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Wildvine, Purple Lotus, Crystal Vial",
+    "reqSkill": 175,
+    "tooltipHtml": "<tt-title>Wildvine Potion</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=8153\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8153\">Wildvine</a>, <a href=\"https://www.wowhead.com/forever/item=8831\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8831\">Purple Lotus</a>, <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Wildvine Potion</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Restores 0 to 1,500 health and 0 to 1,500 mana.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 35</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">2</span><span class=\"price-copper\">50</span></tt-line></div></div>"
+  },
   "11459": {
     "spellId": 11459,
     "name": "Philosopher's Stone",
@@ -10718,6 +10778,36 @@
     "reagentsText": "Elemental Water, Dreamfoil, Crystal Vial",
     "reqSkill": 240,
     "tooltipHtml": "<tt-title>Greater Frost Protection Potion</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=7070\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7070\">Elemental Water</a>, <a href=\"https://www.wowhead.com/forever/item=13463\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13463\">Dreamfoil</a>, <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Greater Frost Protection Potion</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Absorbs 1,950 to 3,250 frost damage.  Lasts 2 min.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 48</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">7</span><span class=\"price-copper\">50</span></tt-line></div></div>"
+  },
+  "17576": {
+    "spellId": 17576,
+    "name": "Greater Nature Protection Potion",
+    "itemId": 13458,
+    "icon": 134802,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 7067,
+        "name": "Elemental Earth",
+        "count": 1
+      },
+      {
+        "itemId": 13463,
+        "name": "Dreamfoil",
+        "count": 1
+      },
+      {
+        "itemId": 8925,
+        "name": "Crystal Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Elemental Earth, Dreamfoil, Crystal Vial",
+    "reqSkill": 240,
+    "tooltipHtml": "<tt-title>Greater Nature Protection Potion</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=7067\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7067\">Elemental Earth</a>, <a href=\"https://www.wowhead.com/forever/item=13463\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13463\">Dreamfoil</a>, <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Greater Nature Protection Potion</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Absorbs 1,950 to 3,250 nature damage.  Lasts 2 min.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 48</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">7</span><span class=\"price-copper\">50</span></tt-line></div></div>"
   },
   "17577": {
     "spellId": 17577,
@@ -13988,6 +14078,91 @@
     "reagentsText": "Mageroyal (2), Bruiseweed, Empty Vial",
     "reqSkill": 25,
     "tooltipHtml": "<tt-title>Minor Cleric's Elixir</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=785\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:785\">Mageroyal</a> (2), <a href=\"https://www.wowhead.com/forever/item=2453\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2453\">Bruiseweed</a>, <a href=\"https://www.wowhead.com/forever/item=3371\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3371\">Empty Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Minor Cleric's Elixir</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Drink to increase healing done by spells and effects by up to 10. Lasts 30 min.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 5</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">25</span></tt-line></div></div>"
+  },
+  "1250782": {
+    "spellId": 1250782,
+    "name": "Greater Cleric's Elixir",
+    "itemId": 250333,
+    "icon": 134777,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 8836,
+        "name": "Arthas' Tears",
+        "count": 3
+      },
+      {
+        "itemId": 8831,
+        "name": "Purple Lotus",
+        "count": 1
+      },
+      {
+        "itemId": 8925,
+        "name": "Crystal Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Arthas' Tears (3), Purple Lotus, Crystal Vial",
+    "reqSkill": 275,
+    "tooltipHtml": "<tt-title>Greater Cleric's Elixir</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=8836\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8836\">Arthas' Tears</a> (3), <a href=\"https://www.wowhead.com/forever/item=8831\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8831\">Purple Lotus</a>, <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Greater Cleric's Elixir</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Drink to increase healing done by spells and effects by up to 40. Lasts 30 min.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 55</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">1</span></tt-line></div></div>"
+  },
+  "1250784": {
+    "spellId": 1250784,
+    "name": "Elixir of Greater Fortitude",
+    "itemId": 250335,
+    "icon": 134825,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 8838,
+        "name": "Sungrass",
+        "count": 4
+      },
+      {
+        "itemId": 8925,
+        "name": "Crystal Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Sungrass (4), Crystal Vial",
+    "reqSkill": 275,
+    "tooltipHtml": "<tt-title>Elixir of Greater Fortitude</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=8838\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8838\">Sungrass</a> (4), <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Elixir of Greater Fortitude</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Drink to increase your maximum health by 400. Lasts for 30 min.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 55</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">1</span></tt-line></div></div>"
+  },
+  "1250790": {
+    "spellId": 1250790,
+    "name": "Greater Mageblood Elixir",
+    "itemId": 250341,
+    "icon": 134796,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 8839,
+        "name": "Blindweed",
+        "count": 3
+      },
+      {
+        "itemId": 8836,
+        "name": "Arthas' Tears",
+        "count": 2
+      },
+      {
+        "itemId": 8925,
+        "name": "Crystal Vial",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Blindweed (3), Arthas' Tears (2), Crystal Vial",
+    "reqSkill": 275,
+    "tooltipHtml": "<tt-title>Greater Mageblood Elixir</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=8839\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8839\">Blindweed</a> (3), <a href=\"https://www.wowhead.com/forever/item=8836\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8836\">Arthas' Tears</a> (2), <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Greater Mageblood Elixir</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Drink to regenerate 20 mana every 5 sec. Lasts for 30 min.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 55</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">1</span></tt-line></div></div>"
   },
   "1251753": {
     "spellId": 1251753,
