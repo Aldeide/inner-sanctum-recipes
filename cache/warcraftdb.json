@@ -4179,6 +4179,31 @@
     "reqSkill": 150,
     "tooltipHtml": "<tt-title>Green Tinted Goggles</tt-title><tt-double-line><span>12.5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Arclight Spanner</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2319\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2319\">Medium Leather</a> (4), <a href=\"https://www.wowhead.com/forever/item=1206\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:1206\">Moss Agate</a> (2), <a href=\"https://www.wowhead.com/forever/item=4368\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4368\">Flying Tiger Goggles</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Green Tinted Goggles</tt-title><tt-line data-line-type=\"item-level\">Item Level 30</tt-line><tt-line data-line-type=\"binding\">Binds when equipped</tt-line><tt-double-line><span>Head</span><span>Cloth</span></tt-double-line><tt-line data-line-type=\"armor\">35 Armor</tt-line><tt-line data-line-type=\"item-stat\">+8 Stamina</tt-line><tt-line data-line-type=\"item-stat\">+7 Spirit</tt-line><tt-line data-line-type=\"durability\">Durability 70 / 70</tt-line><tt-line data-line-type=\"required-skill\">Requires Engineering (150)</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">14</span><span class=\"price-copper\">10</span></tt-line></div></div>"
   },
+  "3957": {
+    "spellId": 3957,
+    "name": "Ice Deflector",
+    "itemId": 4386,
+    "icon": 132995,
+    "quality": 1,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 4375,
+        "name": "Whirring Bronze Gizmo",
+        "count": 1
+      },
+      {
+        "itemId": 3829,
+        "name": "Frost Oil",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Whirring Bronze Gizmo, Frost Oil",
+    "reqSkill": 105,
+    "tooltipHtml": "<tt-title>Ice Deflector</tt-title><tt-double-line><span>12.5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer, Arclight Spanner</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4375\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4375\">Whirring Bronze Gizmo</a>, <a href=\"https://www.wowhead.com/forever/item=3829\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3829\">Frost Oil</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Ice Deflector</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Absorbs 600 frost damage.  Lasts 1 min. (15 Min Cooldown)</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">5 Charges</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 21</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">1</span><span class=\"price-copper\">75</span></tt-line></div></div>"
+  },
   "3958": {
     "spellId": 3958,
     "name": "Iron Strut",
@@ -7108,6 +7133,51 @@
     "reagentsText": "Bronze Bar (2), Nightcrawlers, Coarse Blasting Powder",
     "reqSkill": 100,
     "tooltipHtml": "<tt-title>Aquadynamic Fish Attractor</tt-title><tt-double-line><span>8 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2841\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2841\">Bronze Bar</a> (2), <a href=\"https://www.wowhead.com/forever/item=6530\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:6530\">Nightcrawlers</a>, <a href=\"https://www.wowhead.com/forever/item=4364\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4364\">Coarse Blasting Powder</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Aquadynamic Fish Attractor</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: When applied to your fishing pole, increases Fishing by 100 for 5 minutes.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Fishing (100)</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">62</span></tt-line></div></div>"
+  },
+  "9273": {
+    "spellId": 9273,
+    "name": "Goblin Jumper Cables",
+    "itemId": 7148,
+    "icon": 133868,
+    "quality": 1,
+    "tier": null,
+    "slot": "Trinket",
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 3575,
+        "name": "Iron Bar",
+        "count": 6
+      },
+      {
+        "itemId": 4375,
+        "name": "Whirring Bronze Gizmo",
+        "count": 2
+      },
+      {
+        "itemId": 814,
+        "name": "Flask of Oil",
+        "count": 2
+      },
+      {
+        "itemId": 4306,
+        "name": "Silk Cloth",
+        "count": 2
+      },
+      {
+        "itemId": 1210,
+        "name": "Shadowgem",
+        "count": 2
+      },
+      {
+        "itemId": 7191,
+        "name": "Fused Wiring",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Iron Bar (6), Whirring Bronze Gizmo (2), Flask of Oil (2), Silk Cloth (2), Shadowgem (2), Fused Wiring",
+    "reqSkill": 165,
+    "tooltipHtml": "<tt-title>Goblin Jumper Cables</tt-title><tt-double-line><span>12.5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Engineering</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=3575\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3575\">Iron Bar</a> (6), <a href=\"https://www.wowhead.com/forever/item=4375\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4375\">Whirring Bronze Gizmo</a> (2), <a href=\"https://www.wowhead.com/forever/item=814\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:814\">Flask of Oil</a> (2), <a href=\"https://www.wowhead.com/forever/item=4306\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4306\">Silk Cloth</a> (2), <a href=\"https://www.wowhead.com/forever/item=1210\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:1210\">Shadowgem</a> (2), <a href=\"https://www.wowhead.com/forever/item=7191\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7191\">Fused Wiring</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Goblin Jumper Cables</tt-title><tt-line data-line-type=\"item-level\">Item Level 33</tt-line><tt-line data-line-type=\"unique\">Unique-Equipped</tt-line><tt-line data-line-type=\"slot\">Trinket</tt-line><tt-line data-line-type=\"item-effect\"><a href=\"https://www.wowhead.com/forever/spell=8342\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"spell:8342\">Use: Jumper Cables will sometimes be able to shock a dead player back to life.  Cannot be used when in combat.</a></tt-line><tt-line data-line-type=\"required-skill\">Requires Engineering (165)</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">21</span></tt-line></div></div>"
   },
   "9918": {
     "spellId": 9918,
