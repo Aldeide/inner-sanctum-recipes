@@ -13794,6 +13794,36 @@
     "reqSkill": 250,
     "tooltipHtml": "<tt-title>Enchant Chest - Absorption</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Miscellaneous, Cloth, Leather, Mail, Plate</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Silver Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=11176\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:11176\">Dream Dust</a> (10), <a href=\"https://www.wowhead.com/forever/item=11175\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:11175\">Greater Nether Essence</a> (4), <a href=\"https://www.wowhead.com/forever/item=11178\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:11178\">Large Radiant Shard</a> (2)</tt-indented-line>Enchant a piece of chest armor so it has a 25% chance per hit of giving you 50 points of damage absorption. Cannot occur more often than once every 5 sec."
   },
+  "1249112": {
+    "spellId": 1249112,
+    "name": "Molten Heart of the Mountain",
+    "itemId": 249470,
+    "icon": 134128,
+    "quality": 3,
+    "tier": null,
+    "slot": "Trinket",
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 11382,
+        "name": "Blood of the Mountain",
+        "count": 1
+      },
+      {
+        "itemId": 7076,
+        "name": "Essence of Earth",
+        "count": 1
+      },
+      {
+        "itemId": 14343,
+        "name": "Small Brilliant Shard",
+        "count": 3
+      }
+    ],
+    "reagentsText": "Blood of the Mountain, Essence of Earth, Small Brilliant Shard (3)",
+    "reqSkill": 250,
+    "tooltipHtml": "<tt-title>Molten Heart of the Mountain</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"required-focus\">Requires Black Forge</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=11382\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:11382\">Blood of the Mountain</a>, <a href=\"https://www.wowhead.com/forever/item=7076\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7076\">Essence of Earth</a>, <a href=\"https://www.wowhead.com/forever/item=14343\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:14343\">Small Brilliant Shard</a> (3)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"3\">Molten Heart of the Mountain</tt-title><tt-line data-line-type=\"item-level\">Item Level 55</tt-line><tt-line data-line-type=\"binding\">Binds when picked up</tt-line><tt-line data-line-type=\"unique\">Unique-Equipped</tt-line><tt-line data-line-type=\"slot\">Trinket</tt-line><tt-line data-line-type=\"item-stat-secondary\">Equip: +2 Weapon Damage.</tt-line><tt-line data-line-type=\"item-effect\"><a href=\"https://www.wowhead.com/forever/spell=1249113\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"spell:1249113\">Use: Increases Attack Power by 55 for 15 sec. This effect is doubled in Volcanic areas. (5 Min Cooldown)</a></tt-line><tt-line data-line-type=\"required-level\">Requires Level 50</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">15</span></tt-line></div></div>"
+  },
   "1249114": {
     "spellId": 1249114,
     "name": "Dormant Heart of the Mountain",
