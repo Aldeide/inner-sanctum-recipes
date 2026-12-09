@@ -1,12 +1,12 @@
 {
-  "exportedAt": "2026-12-09T14:57:32.404Z",
+  "exportedAt": "2026-12-09T19:22:32.678Z",
   "schema": 1,
   "guilds": [
     {
       "guildKey": "Inner Sanctum-",
       "name": "Inner Sanctum",
       "realm": "",
-      "lastUpdated": 1796827951,
+      "lastUpdated": 1796840447,
       "professions": [
         {
           "id": 171,
@@ -68,7 +68,7 @@
           "id": 164,
           "name": "Blacksmithing",
           "isSecondary": false,
-          "recipeCount": 69,
+          "recipeCount": 73,
           "crafters": [
             {
               "char": "Maggie-Pala",
@@ -91,8 +91,8 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "recipeCount": 59,
-              "ts": 1795426123
+              "recipeCount": 63,
+              "ts": 1796840447
             }
           ]
         },
@@ -353,8 +353,8 @@
           "shortName": "Aldeide",
           "lastName": "Valesong",
           "realm": "Valesong",
-          "lastUpdated": 1795426123,
-          "totalRecipes": 93,
+          "lastUpdated": 1796840447,
+          "totalRecipes": 97,
           "professions": [
             {
               "id": 164,
@@ -362,8 +362,8 @@
               "isSecondary": false,
               "skill": 182,
               "max": 225,
-              "recipeCount": 59,
-              "ts": 1795426123
+              "recipeCount": 63,
+              "ts": 1796840447
             },
             {
               "id": 185,
@@ -2916,7 +2916,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -2937,7 +2937,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -2958,7 +2958,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -2979,7 +2979,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3000,7 +3000,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3021,7 +3021,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3042,7 +3042,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3074,7 +3074,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3106,7 +3106,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3138,7 +3138,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3170,7 +3170,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3202,7 +3202,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3234,7 +3234,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3266,7 +3266,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3298,7 +3298,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3330,7 +3330,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3362,7 +3362,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3394,7 +3394,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3426,7 +3426,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3458,7 +3458,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3490,7 +3490,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3522,7 +3522,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3554,7 +3554,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3586,7 +3586,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3618,7 +3618,28 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
+            }
+          ]
+        },
+        {
+          "spellId": 3507,
+          "name": "Golden Scale Leggings",
+          "profId": 164,
+          "profName": "Blacksmithing",
+          "itemId": 3843,
+          "isCustom": false,
+          "crafters": [
+            {
+              "char": "Aldeide-Valesong",
+              "fullName": "Aldeide Valesong",
+              "firstName": "Aldeide",
+              "shortName": "Aldeide",
+              "lastName": "Valesong",
+              "realm": "Valesong",
+              "skill": 182,
+              "max": 225,
+              "ts": 1796840447
             }
           ]
         },
@@ -3639,7 +3660,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3671,7 +3692,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3713,7 +3734,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3734,7 +3755,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3755,7 +3776,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3787,7 +3808,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3819,7 +3840,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3851,7 +3872,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3883,7 +3904,28 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
+            }
+          ]
+        },
+        {
+          "spellId": 7221,
+          "name": "Iron Shield Spike",
+          "profId": 164,
+          "profName": "Blacksmithing",
+          "itemId": 6042,
+          "isCustom": false,
+          "crafters": [
+            {
+              "char": "Aldeide-Valesong",
+              "fullName": "Aldeide Valesong",
+              "firstName": "Aldeide",
+              "shortName": "Aldeide",
+              "lastName": "Valesong",
+              "realm": "Valesong",
+              "skill": 182,
+              "max": 225,
+              "ts": 1796840447
             }
           ]
         },
@@ -3915,7 +3957,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -3936,7 +3978,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4146,7 +4188,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4167,7 +4209,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4199,7 +4241,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4220,7 +4262,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4252,7 +4294,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4284,7 +4326,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4316,7 +4358,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4348,7 +4390,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4380,7 +4422,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4401,7 +4443,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4433,7 +4475,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4465,7 +4507,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4497,7 +4539,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4529,7 +4571,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4550,7 +4592,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4571,7 +4613,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4592,7 +4634,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4624,7 +4666,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4645,7 +4687,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4666,7 +4708,28 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
+            }
+          ]
+        },
+        {
+          "spellId": 1252354,
+          "name": "Steel Spear",
+          "profId": 164,
+          "profName": "Blacksmithing",
+          "itemId": 250605,
+          "isCustom": true,
+          "crafters": [
+            {
+              "char": "Aldeide-Valesong",
+              "fullName": "Aldeide Valesong",
+              "firstName": "Aldeide",
+              "shortName": "Aldeide",
+              "lastName": "Valesong",
+              "realm": "Valesong",
+              "skill": 182,
+              "max": 225,
+              "ts": 1796840447
             }
           ]
         },
@@ -4687,7 +4750,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4719,7 +4782,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
             }
           ]
         },
@@ -4740,7 +4803,28 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1795426123
+              "ts": 1796840447
+            }
+          ]
+        },
+        {
+          "spellId": 1252237,
+          "name": "Veteran's Chain Shirt",
+          "profId": 164,
+          "profName": "Blacksmithing",
+          "itemId": 250488,
+          "isCustom": true,
+          "crafters": [
+            {
+              "char": "Aldeide-Valesong",
+              "fullName": "Aldeide Valesong",
+              "firstName": "Aldeide",
+              "shortName": "Aldeide",
+              "lastName": "Valesong",
+              "realm": "Valesong",
+              "skill": 182,
+              "max": 225,
+              "ts": 1796840447
             }
           ]
         },
@@ -32942,6 +33026,36 @@
       "reqSkill": 140,
       "tooltipHtml": "<tt-title>Green Iron Bracers</tt-title><tt-double-line><span>25 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Blacksmithing</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=3575\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3575\">Iron Bar</a> (6), <a href=\"https://www.wowhead.com/forever/item=2605\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2605\">Green Dye</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Green Iron Bracers</tt-title><tt-line data-line-type=\"item-level\">Item Level 33</tt-line><tt-line data-line-type=\"binding\">Binds when equipped</tt-line><tt-double-line><span>Wrist</span><span>Mail</span></tt-double-line><tt-line data-line-type=\"armor\">91 Armor</tt-line><tt-line data-line-type=\"item-stat\">+4 Strength</tt-line><tt-line data-line-type=\"item-stat\">+5 Stamina</tt-line><tt-line data-line-type=\"durability\">Durability 40 / 40</tt-line><tt-line data-line-type=\"required-level\">Requires Level 28</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">11</span><span class=\"price-copper\">6</span></tt-line></div></div>"
     },
+    "3507": {
+      "spellId": 3507,
+      "name": "Golden Scale Leggings",
+      "itemId": 3843,
+      "icon": 134584,
+      "quality": 2,
+      "tier": null,
+      "slot": "Legs",
+      "subType": "Mail",
+      "reagents": [
+        {
+          "itemId": 3575,
+          "name": "Iron Bar",
+          "count": 10
+        },
+        {
+          "itemId": 3577,
+          "name": "Gold Bar",
+          "count": 2
+        },
+        {
+          "itemId": 3486,
+          "name": "Heavy Grinding Stone",
+          "count": 1
+        }
+      ],
+      "reagentsText": "Iron Bar (10), Gold Bar (2), Heavy Grinding Stone",
+      "reqSkill": 145,
+      "tooltipHtml": "<tt-title>Golden Scale Leggings</tt-title><tt-double-line><span>45 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Blacksmithing</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=3575\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3575\">Iron Bar</a> (10), <a href=\"https://www.wowhead.com/forever/item=3577\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3577\">Gold Bar</a> (2), <a href=\"https://www.wowhead.com/forever/item=3486\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3486\">Heavy Grinding Stone</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Golden Scale Leggings</tt-title><tt-line data-line-type=\"item-level\">Item Level 34</tt-line><tt-line data-line-type=\"binding\">Binds when equipped</tt-line><tt-double-line><span>Legs</span><span>Mail</span></tt-double-line><tt-line data-line-type=\"armor\">184 Armor</tt-line><tt-line data-line-type=\"item-stat\">+11 Strength</tt-line><tt-line data-line-type=\"item-stat\">+5 Stamina</tt-line><tt-line data-line-type=\"durability\">Durability 85 / 85</tt-line><tt-line data-line-type=\"required-level\">Requires Level 29</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">38</span><span class=\"price-copper\">82</span></tt-line></div></div>"
+    },
     "3755": {
       "spellId": 3755,
       "name": "Linen Bag",
@@ -35151,6 +35265,31 @@
       "reagentsText": "Silverleaf, Peacebloom, Empty Vial",
       "reqSkill": 1,
       "tooltipHtml": "<tt-title>Elixir of Minor Defense</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=765\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:765\">Silverleaf</a>, <a href=\"https://www.wowhead.com/forever/item=2447\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2447\">Peacebloom</a>, <a href=\"https://www.wowhead.com/forever/item=3371\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3371\">Empty Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Elixir of Minor Defense</tt-title><tt-line data-line-type=\"item-effect\"><a href=\"https://www.wowhead.com/forever/spell=673\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"spell:673\">Use: Increases armor by 50 for 1 hour.</a></tt-line><tt-line data-line-type=\"stackable\">Max Stack: 20</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">5</span></tt-line></div></div>"
+    },
+    "7221": {
+      "spellId": 7221,
+      "name": "Iron Shield Spike",
+      "itemId": 6042,
+      "icon": 133596,
+      "quality": 1,
+      "tier": null,
+      "slot": null,
+      "subType": null,
+      "reagents": [
+        {
+          "itemId": 3575,
+          "name": "Iron Bar",
+          "count": 6
+        },
+        {
+          "itemId": 3478,
+          "name": "Coarse Grinding Stone",
+          "count": 4
+        }
+      ],
+      "reagentsText": "Iron Bar (6), Coarse Grinding Stone (4)",
+      "reqSkill": 150,
+      "tooltipHtml": "<tt-title>Iron Shield Spike</tt-title><tt-double-line><span>25 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Blacksmithing</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=3575\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3575\">Iron Bar</a> (6), <a href=\"https://www.wowhead.com/forever/item=3478\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3478\">Coarse Grinding Stone</a> (4)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Iron Shield Spike</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Attaches an Iron Spike to your shield that deals damage every time you block with it.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Blacksmithing (150)</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">2</span><span class=\"price-copper\">50</span></tt-line></div></div>"
     },
     "7223": {
       "spellId": 7223,
@@ -44592,6 +44731,36 @@
       "tooltipHtml": "<tt-title>Sterling Silver Leggings</tt-title><tt-double-line><span>25 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Blacksmithing</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2842\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2842\">Silver Bar</a> (10), <a href=\"https://www.wowhead.com/forever/item=2840\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2840\">Copper Bar</a> (3), <a href=\"https://www.wowhead.com/forever/item=3478\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3478\">Coarse Grinding Stone</a> (3)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Sterling Silver Leggings</tt-title><tt-line data-line-type=\"item-level\">Item Level 26</tt-line><tt-line data-line-type=\"binding\">Binds when equipped</tt-line><tt-double-line><span>Legs</span><span>Mail</span></tt-double-line><tt-line data-line-type=\"armor\">163 Armor</tt-line><tt-line data-line-type=\"item-stat\">+3 Strength</tt-line><tt-line data-line-type=\"item-stat\">+3 Stamina</tt-line><tt-line data-line-type=\"item-stat-secondary\">Equip: Increases spell power by 4.</tt-line><tt-line data-line-type=\"durability\">Durability 85 / 85</tt-line><tt-line data-line-type=\"required-level\">Requires Level 21</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">19</span><span class=\"price-copper\">8</span></tt-line></div></div>",
       "reqSkill": 105
     },
+    "1252237": {
+      "spellId": 1252237,
+      "name": "Veteran's Chain Shirt",
+      "itemId": 250488,
+      "icon": 132629,
+      "quality": 3,
+      "tier": null,
+      "slot": "Chest",
+      "subType": "Mail",
+      "reagents": [
+        {
+          "itemId": 2841,
+          "name": "Bronze Bar",
+          "count": 4
+        },
+        {
+          "itemId": 3470,
+          "name": "Rough Grinding Stone",
+          "count": 2
+        },
+        {
+          "itemId": 5498,
+          "name": "Small Lustrous Pearl",
+          "count": 2
+        }
+      ],
+      "reagentsText": "Bronze Bar (4), Rough Grinding Stone (2), Small Lustrous Pearl (2)",
+      "reqSkill": 75,
+      "tooltipHtml": "<tt-title>Veteran's Chain Shirt</tt-title><tt-double-line><span>25 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Blacksmithing</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2841\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2841\">Bronze Bar</a> (4), <a href=\"https://www.wowhead.com/forever/item=3470\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3470\">Rough Grinding Stone</a> (2), <a href=\"https://www.wowhead.com/forever/item=5498\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:5498\">Small Lustrous Pearl</a> (2)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"3\">Veteran's Chain Shirt</tt-title><tt-line data-line-type=\"item-level\">Item Level 20</tt-line><tt-line data-line-type=\"binding\">Binds when picked up</tt-line><tt-double-line><span>Chest</span><span>Mail</span></tt-double-line><tt-line data-line-type=\"armor\">184 Armor</tt-line><tt-line data-line-type=\"item-stat\">+7 Strength</tt-line><tt-line data-line-type=\"item-stat\">+4 Agility</tt-line><tt-line data-line-type=\"item-stat\">+5 Stamina</tt-line><tt-line data-line-type=\"durability\">Durability 140 / 140</tt-line><tt-line data-line-type=\"required-level\">Requires Level 15</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">4</span><span class=\"price-copper\">88</span></tt-line></div></div>"
+    },
     "1252352": {
       "spellId": 1252352,
       "name": "Bronze Dory",
@@ -44621,6 +44790,46 @@
       "reagentsText": "Bronze Bar (8), Weak Flux (4), Medium Leather",
       "tooltipHtml": "<tt-title>Bronze Dory</tt-title><tt-double-line><span>25 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Blacksmithing</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2841\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2841\">Bronze Bar</a> (8), <a href=\"https://www.wowhead.com/forever/item=2880\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2880\">Weak Flux</a> (4), <a href=\"https://www.wowhead.com/forever/item=2319\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2319\">Medium Leather</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Bronze Dory</tt-title><tt-line data-line-type=\"captured-item-binding\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Binds when equipped</tt-inline-color></tt-line><tt-double-line><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Two-Hand</tt-inline-color></span><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Polearm</tt-inline-color></span></tt-double-line><tt-double-line><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">45 - 69 Damage</tt-inline-color></span><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Speed 3.40</tt-inline-color></span></tt-double-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">(16.8 damage per second)</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">+8 Agility</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Equip: +6 Attack Power.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 20</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#88aaff\" style=\"color:#88aaff\">You haven't collected this appearance</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">4</span><span class=\"price-copper\">88</span></tt-line></div></div>",
       "reqSkill": 100
+    },
+    "1252354": {
+      "spellId": 1252354,
+      "name": "Steel Spear",
+      "itemId": 250605,
+      "icon": 135131,
+      "quality": 2,
+      "tier": null,
+      "slot": "Two-Hand",
+      "subType": "Polearm",
+      "reagents": [
+        {
+          "itemId": 3859,
+          "name": "Steel Bar",
+          "count": 10
+        },
+        {
+          "itemId": 3466,
+          "name": "Strong Flux",
+          "count": 2
+        },
+        {
+          "itemId": 7069,
+          "name": "Elemental Air",
+          "count": 1
+        },
+        {
+          "itemId": 3486,
+          "name": "Heavy Grinding Stone",
+          "count": 4
+        },
+        {
+          "itemId": 4234,
+          "name": "Heavy Leather",
+          "count": 1
+        }
+      ],
+      "reagentsText": "Steel Bar (10), Strong Flux (2), Elemental Air, Heavy Grinding Stone (4), Heavy Leather",
+      "reqSkill": 160,
+      "tooltipHtml": "<tt-title>Steel Spear</tt-title><tt-double-line><span>25 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Blacksmithing</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=3859\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3859\">Steel Bar</a> (10), <a href=\"https://www.wowhead.com/forever/item=3466\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3466\">Strong Flux</a> (2), <a href=\"https://www.wowhead.com/forever/item=7069\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7069\">Elemental Air</a>, <a href=\"https://www.wowhead.com/forever/item=3486\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3486\">Heavy Grinding Stone</a> (4), <a href=\"https://www.wowhead.com/forever/item=4234\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4234\">Heavy Leather</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Steel Spear</tt-title><tt-line data-line-type=\"captured-item-binding\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Binds when equipped</tt-inline-color></tt-line><tt-double-line><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Two-Hand</tt-inline-color></span><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Polearm</tt-inline-color></span></tt-double-line><tt-double-line><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">67 - 102 Damage</tt-inline-color></span><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Speed 3.30</tt-inline-color></span></tt-double-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">(25.6 damage per second)</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">+13 Agility</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Equip: +10 Attack Power.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 32</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#88aaff\" style=\"color:#88aaff\">You haven't collected this appearance</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">25</span><span class=\"price-copper\">1</span></tt-line></div></div>"
     },
     "1252566": {
       "spellId": 1252566,
