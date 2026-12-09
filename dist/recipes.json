@@ -1,12 +1,12 @@
 {
-  "exportedAt": "2026-12-08T07:35:49.794Z",
+  "exportedAt": "2026-12-09T01:33:16.067Z",
   "schema": 1,
   "guilds": [
     {
       "guildKey": "Inner Sanctum-",
       "name": "Inner Sanctum",
       "realm": "",
-      "lastUpdated": 1796713318,
+      "lastUpdated": 1796779968,
       "professions": [
         {
           "id": 171,
@@ -49,6 +49,18 @@
               "max": 300,
               "recipeCount": 22,
               "ts": 1796253234
+            },
+            {
+              "char": "Aldeide-Vaneweave",
+              "fullName": "Aldeide Vaneweave",
+              "firstName": "Aldeide",
+              "shortName": "Aldeide",
+              "lastName": "Vaneweave",
+              "realm": "Vaneweave",
+              "skill": 130,
+              "max": 150,
+              "recipeCount": 7,
+              "ts": 1796779968
             }
           ]
         },
@@ -216,7 +228,7 @@
           "id": 333,
           "name": "Enchanting",
           "isSecondary": false,
-          "recipeCount": 131,
+          "recipeCount": 134,
           "crafters": [
             {
               "char": "Bob-One",
@@ -239,8 +251,8 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "recipeCount": 86,
-              "ts": 1796056195
+              "recipeCount": 90,
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -273,26 +285,6 @@
               "max": 225,
               "recipeCount": 41,
               "ts": 1796674580
-            }
-          ]
-        },
-        {
-          "id": 165,
-          "name": "Leatherworking",
-          "isSecondary": false,
-          "recipeCount": 7,
-          "crafters": [
-            {
-              "char": "Aldeide-Vaneweave",
-              "fullName": "Aldeide Vaneweave",
-              "firstName": "Aldeide",
-              "shortName": "Aldeide",
-              "lastName": "Vaneweave",
-              "realm": "Vaneweave",
-              "skill": 30,
-              "max": 75,
-              "recipeCount": 7,
-              "ts": 1795811369
             }
           ]
         },
@@ -391,9 +383,18 @@
           "shortName": "Aldeide",
           "lastName": "Vaneweave",
           "realm": "Vaneweave",
-          "lastUpdated": 1795811369,
+          "lastUpdated": 1796779968,
           "totalRecipes": 14,
           "professions": [
+            {
+              "id": 171,
+              "name": "Alchemy",
+              "isSecondary": false,
+              "skill": 130,
+              "max": 150,
+              "recipeCount": 7,
+              "ts": 1796779968
+            },
             {
               "id": 185,
               "name": "Cooking",
@@ -402,15 +403,6 @@
               "max": 75,
               "recipeCount": 7,
               "ts": 1795764933
-            },
-            {
-              "id": 165,
-              "name": "Leatherworking",
-              "isSecondary": false,
-              "skill": 30,
-              "max": 75,
-              "recipeCount": 7,
-              "ts": 1795811369
             }
           ]
         },
@@ -550,8 +542,8 @@
           "shortName": "Maggie",
           "lastName": "Moo",
           "realm": "Moo",
-          "lastUpdated": 1796056195,
-          "totalRecipes": 153,
+          "lastUpdated": 1796775147,
+          "totalRecipes": 157,
           "professions": [
             {
               "id": 185,
@@ -568,8 +560,8 @@
               "isSecondary": false,
               "skill": 300,
               "max": 300,
-              "recipeCount": 86,
-              "ts": 1796056195
+              "recipeCount": 90,
+              "ts": 1796775147
             },
             {
               "id": 197,
@@ -1010,6 +1002,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1796253234
+            },
+            {
+              "char": "Aldeide-Vaneweave",
+              "fullName": "Aldeide Vaneweave",
+              "firstName": "Aldeide",
+              "shortName": "Aldeide",
+              "lastName": "Vaneweave",
+              "realm": "Vaneweave",
+              "skill": 130,
+              "max": 150,
+              "ts": 1796779968
             }
           ]
         },
@@ -1053,6 +1056,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1796253234
+            },
+            {
+              "char": "Aldeide-Vaneweave",
+              "fullName": "Aldeide Vaneweave",
+              "firstName": "Aldeide",
+              "shortName": "Aldeide",
+              "lastName": "Vaneweave",
+              "realm": "Vaneweave",
+              "skill": 130,
+              "max": 150,
+              "ts": 1796779968
             }
           ]
         },
@@ -1085,6 +1099,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1796253234
+            },
+            {
+              "char": "Aldeide-Vaneweave",
+              "fullName": "Aldeide Vaneweave",
+              "firstName": "Aldeide",
+              "shortName": "Aldeide",
+              "lastName": "Vaneweave",
+              "realm": "Vaneweave",
+              "skill": 130,
+              "max": 150,
+              "ts": 1796779968
             }
           ]
         },
@@ -1298,6 +1323,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1796253234
+            },
+            {
+              "char": "Aldeide-Vaneweave",
+              "fullName": "Aldeide Vaneweave",
+              "firstName": "Aldeide",
+              "shortName": "Aldeide",
+              "lastName": "Vaneweave",
+              "realm": "Vaneweave",
+              "skill": 130,
+              "max": 150,
+              "ts": 1796779968
             }
           ]
         },
@@ -1447,6 +1483,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1796253234
+            },
+            {
+              "char": "Aldeide-Vaneweave",
+              "fullName": "Aldeide Vaneweave",
+              "firstName": "Aldeide",
+              "shortName": "Aldeide",
+              "lastName": "Vaneweave",
+              "realm": "Vaneweave",
+              "skill": 130,
+              "max": 150,
+              "ts": 1796779968
             }
           ]
         },
@@ -1479,6 +1526,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1796253234
+            },
+            {
+              "char": "Aldeide-Vaneweave",
+              "fullName": "Aldeide Vaneweave",
+              "firstName": "Aldeide",
+              "shortName": "Aldeide",
+              "lastName": "Vaneweave",
+              "realm": "Vaneweave",
+              "skill": 130,
+              "max": 150,
+              "ts": 1796779968
             }
           ]
         },
@@ -2326,6 +2384,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1796253234
+            },
+            {
+              "char": "Aldeide-Vaneweave",
+              "fullName": "Aldeide Vaneweave",
+              "firstName": "Aldeide",
+              "shortName": "Aldeide",
+              "lastName": "Vaneweave",
+              "realm": "Vaneweave",
+              "skill": 130,
+              "max": 150,
+              "ts": 1796779968
             }
           ]
         },
@@ -7489,7 +7558,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -7553,7 +7622,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -7596,7 +7665,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -7639,7 +7708,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -7735,7 +7804,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -7778,7 +7847,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -7842,7 +7911,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -7885,7 +7954,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -7938,7 +8007,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -8034,7 +8103,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -8077,7 +8146,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -8120,7 +8189,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -8152,7 +8221,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -8173,7 +8242,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -8205,7 +8274,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -8248,7 +8317,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -8280,7 +8349,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -8344,7 +8413,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -8429,7 +8498,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -8472,7 +8541,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -8536,7 +8605,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -8600,7 +8669,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -8749,7 +8818,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -8770,7 +8839,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -8823,7 +8892,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -8898,7 +8967,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -9037,7 +9106,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -9069,7 +9138,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -9133,7 +9202,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -9176,7 +9245,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -9251,7 +9320,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -9294,7 +9363,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -9337,7 +9406,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -9444,7 +9513,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -9476,7 +9545,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -9604,7 +9673,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -9711,7 +9780,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -9743,7 +9812,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -9775,7 +9844,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -9807,7 +9876,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -9860,7 +9929,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -9892,7 +9961,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -9913,7 +9982,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -9956,7 +10025,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -9999,7 +10068,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -10021,6 +10090,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1796713318
+            },
+            {
+              "char": "Maggie-Moo",
+              "fullName": "Maggie Moo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Moo",
+              "realm": "Moo",
+              "skill": 300,
+              "max": 300,
+              "ts": 1796775147
             }
           ]
         },
@@ -10052,7 +10132,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -10084,7 +10164,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -10116,7 +10196,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -10148,7 +10228,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -10180,7 +10260,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -10361,7 +10441,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -10393,7 +10473,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -10436,7 +10516,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -10564,7 +10644,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -10607,7 +10687,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -10650,7 +10730,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -10714,7 +10794,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -10757,7 +10837,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -10800,7 +10880,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -10843,7 +10923,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -10918,7 +10998,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -10961,7 +11041,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -11025,7 +11105,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -11068,7 +11148,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -11100,7 +11180,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -11143,7 +11223,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -11175,7 +11255,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -11196,7 +11276,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -11217,7 +11297,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -11238,7 +11318,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -11259,7 +11339,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -11280,7 +11360,28 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
+            }
+          ]
+        },
+        {
+          "spellId": 1248665,
+          "name": "Recipe #1248665",
+          "profId": 333,
+          "profName": "Enchanting",
+          "itemId": null,
+          "isCustom": true,
+          "crafters": [
+            {
+              "char": "Maggie-Moo",
+              "fullName": "Maggie Moo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Moo",
+              "realm": "Moo",
+              "skill": 300,
+              "max": 300,
+              "ts": 1796775147
             }
           ]
         },
@@ -11322,7 +11423,28 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
+            }
+          ]
+        },
+        {
+          "spellId": 13655,
+          "name": "Recipe #13655",
+          "profId": 333,
+          "profName": "Enchanting",
+          "itemId": null,
+          "isCustom": false,
+          "crafters": [
+            {
+              "char": "Maggie-Moo",
+              "fullName": "Maggie Moo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Moo",
+              "realm": "Moo",
+              "skill": 300,
+              "max": 300,
+              "ts": 1796775147
             }
           ]
         },
@@ -11343,7 +11465,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -11364,7 +11486,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -11385,7 +11507,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -11406,7 +11528,28 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
+            }
+          ]
+        },
+        {
+          "spellId": 20015,
+          "name": "Recipe #20015",
+          "profId": 333,
+          "profName": "Enchanting",
+          "itemId": null,
+          "isCustom": false,
+          "crafters": [
+            {
+              "char": "Maggie-Moo",
+              "fullName": "Maggie Moo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Moo",
+              "realm": "Moo",
+              "skill": 300,
+              "max": 300,
+              "ts": 1796775147
             }
           ]
         },
@@ -11427,7 +11570,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -11448,7 +11591,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -11469,7 +11612,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -11501,7 +11644,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -11533,7 +11676,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -11576,7 +11719,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -11619,7 +11762,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -11662,7 +11805,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             },
             {
               "char": "Stara-Sabla",
@@ -11726,7 +11869,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796056195
+              "ts": 1796775147
             }
           ]
         },
@@ -12588,153 +12731,6 @@
               "skill": 175,
               "max": 225,
               "ts": 1796674580
-            }
-          ]
-        },
-        {
-          "spellId": 1229432,
-          "name": "Camp Tent",
-          "profId": 165,
-          "profName": "Leatherworking",
-          "itemId": 279978,
-          "isCustom": true,
-          "crafters": [
-            {
-              "char": "Aldeide-Vaneweave",
-              "fullName": "Aldeide Vaneweave",
-              "firstName": "Aldeide",
-              "shortName": "Aldeide",
-              "lastName": "Vaneweave",
-              "realm": "Vaneweave",
-              "skill": 30,
-              "max": 75,
-              "ts": 1795811369
-            }
-          ]
-        },
-        {
-          "spellId": 2149,
-          "name": "Handstitched Leather Boots",
-          "profId": 165,
-          "profName": "Leatherworking",
-          "itemId": 2302,
-          "isCustom": false,
-          "crafters": [
-            {
-              "char": "Aldeide-Vaneweave",
-              "fullName": "Aldeide Vaneweave",
-              "firstName": "Aldeide",
-              "shortName": "Aldeide",
-              "lastName": "Vaneweave",
-              "realm": "Vaneweave",
-              "skill": 30,
-              "max": 75,
-              "ts": 1795811369
-            }
-          ]
-        },
-        {
-          "spellId": 9059,
-          "name": "Handstitched Leather Bracers",
-          "profId": 165,
-          "profName": "Leatherworking",
-          "itemId": 7277,
-          "isCustom": false,
-          "crafters": [
-            {
-              "char": "Aldeide-Vaneweave",
-              "fullName": "Aldeide Vaneweave",
-              "firstName": "Aldeide",
-              "shortName": "Aldeide",
-              "lastName": "Vaneweave",
-              "realm": "Vaneweave",
-              "skill": 30,
-              "max": 75,
-              "ts": 1795811369
-            }
-          ]
-        },
-        {
-          "spellId": 9058,
-          "name": "Handstitched Leather Cloak",
-          "profId": 165,
-          "profName": "Leatherworking",
-          "itemId": 7276,
-          "isCustom": false,
-          "crafters": [
-            {
-              "char": "Aldeide-Vaneweave",
-              "fullName": "Aldeide Vaneweave",
-              "firstName": "Aldeide",
-              "shortName": "Aldeide",
-              "lastName": "Vaneweave",
-              "realm": "Vaneweave",
-              "skill": 30,
-              "max": 75,
-              "ts": 1795811369
-            }
-          ]
-        },
-        {
-          "spellId": 7126,
-          "name": "Handstitched Leather Vest",
-          "profId": 165,
-          "profName": "Leatherworking",
-          "itemId": 5957,
-          "isCustom": false,
-          "crafters": [
-            {
-              "char": "Aldeide-Vaneweave",
-              "fullName": "Aldeide Vaneweave",
-              "firstName": "Aldeide",
-              "shortName": "Aldeide",
-              "lastName": "Vaneweave",
-              "realm": "Vaneweave",
-              "skill": 30,
-              "max": 75,
-              "ts": 1795811369
-            }
-          ]
-        },
-        {
-          "spellId": 2152,
-          "name": "Light Armor Kit",
-          "profId": 165,
-          "profName": "Leatherworking",
-          "itemId": 2304,
-          "isCustom": false,
-          "crafters": [
-            {
-              "char": "Aldeide-Vaneweave",
-              "fullName": "Aldeide Vaneweave",
-              "firstName": "Aldeide",
-              "shortName": "Aldeide",
-              "lastName": "Vaneweave",
-              "realm": "Vaneweave",
-              "skill": 30,
-              "max": 75,
-              "ts": 1795811369
-            }
-          ]
-        },
-        {
-          "spellId": 2881,
-          "name": "Light Leather",
-          "profId": 165,
-          "profName": "Leatherworking",
-          "itemId": 2318,
-          "isCustom": false,
-          "crafters": [
-            {
-              "char": "Aldeide-Vaneweave",
-              "fullName": "Aldeide Vaneweave",
-              "firstName": "Aldeide",
-              "shortName": "Aldeide",
-              "lastName": "Vaneweave",
-              "realm": "Vaneweave",
-              "skill": 30,
-              "max": 75,
-              "ts": 1795811369
             }
           ]
         },
@@ -39412,6 +39408,31 @@
       "reqSkill": 125,
       "tooltipHtml": "<tt-title>Enchant Bracer - Stamina</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Cloth, Leather, Mail, Plate</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Golden Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=11083\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:11083\">Soul Dust</a> (3)</tt-indented-line>Permanently enchant bracers to give +5 Stamina."
     },
+    "13655": {
+      "spellId": 13655,
+      "name": "Enchant Weapon - Lesser Elemental Slayer",
+      "itemId": null,
+      "icon": 135913,
+      "quality": null,
+      "tier": null,
+      "slot": null,
+      "subType": null,
+      "reagents": [
+        {
+          "itemId": 7067,
+          "name": "Elemental Earth",
+          "count": 1
+        },
+        {
+          "itemId": 11138,
+          "name": "Small Glowing Shard",
+          "count": 1
+        }
+      ],
+      "reagentsText": "Elemental Earth, Small Glowing Shard",
+      "reqSkill": 1,
+      "tooltipHtml": "<tt-title>Enchant Weapon - Lesser Elemental Slayer</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires One-Handed Axes, Two-Handed Axes, One-Handed Maces, Two-Handed Maces, Polearms, One-Handed Swords, Two-Handed Swords, Staves, Fist Weapons, Miscellaneous, Daggers, Spears</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Golden Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=7067\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7067\">Elemental Earth</a>, <a href=\"https://www.wowhead.com/forever/item=11138\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:11138\">Small Glowing Shard</a></tt-indented-line>Permanently enchant a Melee Weapon to do 6 additional damage against Elementals."
+    },
     "13657": {
       "spellId": 13657,
       "name": "Enchant Cloak - Fire Resistance",
@@ -41992,6 +42013,26 @@
       "reqSkill": 1,
       "tooltipHtml": "<tt-title>Enchant Cloak - Greater Resistance</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Cloth, Leather, Mail, Plate</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Truesilver Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=16202\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16202\">Lesser Eternal Essence</a>, <a href=\"https://www.wowhead.com/forever/item=7077\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7077\">Heart of Fire</a>, <a href=\"https://www.wowhead.com/forever/item=7075\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7075\">Core of Earth</a>, <a href=\"https://www.wowhead.com/forever/item=7079\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7079\">Globe of Water</a>, <a href=\"https://www.wowhead.com/forever/item=7081\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7081\">Breath of Wind</a>, <a href=\"https://www.wowhead.com/forever/item=7972\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7972\">Ichor of Undeath</a></tt-indented-line>Permanently enchant a cloak to give 5 to all resistances."
     },
+    "20015": {
+      "spellId": 20015,
+      "name": "Enchant Cloak - Superior Defense",
+      "itemId": null,
+      "icon": 135913,
+      "quality": null,
+      "tier": null,
+      "slot": null,
+      "subType": null,
+      "reagents": [
+        {
+          "itemId": 16204,
+          "name": "Illusion Dust",
+          "count": 8
+        }
+      ],
+      "reagentsText": "Illusion Dust (8)",
+      "reqSkill": 1,
+      "tooltipHtml": "<tt-title>Enchant Cloak - Superior Defense</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Cloth, Leather, Mail, Plate</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Truesilver Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=16204\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16204\">Illusion Dust</a> (8)</tt-indented-line>Permanently enchant a cloak to give 70 additional armor."
+    },
     "20017": {
       "spellId": 20017,
       "name": "Enchant Shield - Greater Stamina",
@@ -43296,6 +43337,26 @@
       "reagentsText": "Nexus Crystal (4), Greater Eternal Essence (8), Essence of Earth (4)",
       "reqSkill": 1,
       "tooltipHtml": "<tt-title>Enchant Gloves - Superior Strength</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Miscellaneous, Cloth, Leather, Mail, Plate</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Arcanite Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=20725\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:20725\">Nexus Crystal</a> (4), <a href=\"https://www.wowhead.com/forever/item=16203\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16203\">Greater Eternal Essence</a> (8), <a href=\"https://www.wowhead.com/forever/item=7076\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7076\">Essence of Earth</a> (4)</tt-indented-line>Permanently enchant gloves to increase Strength by 15."
+    },
+    "1248665": {
+      "spellId": 1248665,
+      "name": "Enchant Bracer - Superior Deflection",
+      "itemId": null,
+      "icon": 135913,
+      "quality": null,
+      "tier": null,
+      "slot": null,
+      "subType": null,
+      "reagents": [
+        {
+          "itemId": 14344,
+          "name": "Large Brilliant Shard",
+          "count": 3
+        }
+      ],
+      "reagentsText": "Large Brilliant Shard (3)",
+      "reqSkill": 1,
+      "tooltipHtml": "<tt-title>Enchant Bracer - Superior Deflection</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Cloth, Leather, Mail, Plate</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Truesilver Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=14344\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:14344\">Large Brilliant Shard</a> (3)</tt-indented-line>Permanently enchant bracers to give +9 defense skill."
     },
     "1248757": {
       "spellId": 1248757,

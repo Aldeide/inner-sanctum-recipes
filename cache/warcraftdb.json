@@ -9419,6 +9419,31 @@
     "reqSkill": 125,
     "tooltipHtml": "<tt-title>Enchant Bracer - Stamina</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Cloth, Leather, Mail, Plate</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Golden Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=11083\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:11083\">Soul Dust</a> (3)</tt-indented-line>Permanently enchant bracers to give +5 Stamina."
   },
+  "13655": {
+    "spellId": 13655,
+    "name": "Enchant Weapon - Lesser Elemental Slayer",
+    "itemId": null,
+    "icon": 135913,
+    "quality": null,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 7067,
+        "name": "Elemental Earth",
+        "count": 1
+      },
+      {
+        "itemId": 11138,
+        "name": "Small Glowing Shard",
+        "count": 1
+      }
+    ],
+    "reagentsText": "Elemental Earth, Small Glowing Shard",
+    "reqSkill": 1,
+    "tooltipHtml": "<tt-title>Enchant Weapon - Lesser Elemental Slayer</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires One-Handed Axes, Two-Handed Axes, One-Handed Maces, Two-Handed Maces, Polearms, One-Handed Swords, Two-Handed Swords, Staves, Fist Weapons, Miscellaneous, Daggers, Spears</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Golden Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=7067\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7067\">Elemental Earth</a>, <a href=\"https://www.wowhead.com/forever/item=11138\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:11138\">Small Glowing Shard</a></tt-indented-line>Permanently enchant a Melee Weapon to do 6 additional damage against Elementals."
+  },
   "13657": {
     "spellId": 13657,
     "name": "Enchant Cloak - Fire Resistance",
@@ -11999,6 +12024,26 @@
     "reqSkill": 1,
     "tooltipHtml": "<tt-title>Enchant Cloak - Greater Resistance</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Cloth, Leather, Mail, Plate</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Truesilver Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=16202\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16202\">Lesser Eternal Essence</a>, <a href=\"https://www.wowhead.com/forever/item=7077\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7077\">Heart of Fire</a>, <a href=\"https://www.wowhead.com/forever/item=7075\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7075\">Core of Earth</a>, <a href=\"https://www.wowhead.com/forever/item=7079\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7079\">Globe of Water</a>, <a href=\"https://www.wowhead.com/forever/item=7081\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7081\">Breath of Wind</a>, <a href=\"https://www.wowhead.com/forever/item=7972\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7972\">Ichor of Undeath</a></tt-indented-line>Permanently enchant a cloak to give 5 to all resistances."
   },
+  "20015": {
+    "spellId": 20015,
+    "name": "Enchant Cloak - Superior Defense",
+    "itemId": null,
+    "icon": 135913,
+    "quality": null,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 16204,
+        "name": "Illusion Dust",
+        "count": 8
+      }
+    ],
+    "reagentsText": "Illusion Dust (8)",
+    "reqSkill": 1,
+    "tooltipHtml": "<tt-title>Enchant Cloak - Superior Defense</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Cloth, Leather, Mail, Plate</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Truesilver Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=16204\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16204\">Illusion Dust</a> (8)</tt-indented-line>Permanently enchant a cloak to give 70 additional armor."
+  },
   "20017": {
     "spellId": 20017,
     "name": "Enchant Shield - Greater Stamina",
@@ -13443,6 +13488,26 @@
     "reagentsText": "Nexus Crystal (4), Greater Eternal Essence (8), Essence of Earth (4)",
     "reqSkill": 1,
     "tooltipHtml": "<tt-title>Enchant Gloves - Superior Strength</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Miscellaneous, Cloth, Leather, Mail, Plate</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Arcanite Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=20725\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:20725\">Nexus Crystal</a> (4), <a href=\"https://www.wowhead.com/forever/item=16203\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16203\">Greater Eternal Essence</a> (8), <a href=\"https://www.wowhead.com/forever/item=7076\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7076\">Essence of Earth</a> (4)</tt-indented-line>Permanently enchant gloves to increase Strength by 15."
+  },
+  "1248665": {
+    "spellId": 1248665,
+    "name": "Enchant Bracer - Superior Deflection",
+    "itemId": null,
+    "icon": 135913,
+    "quality": null,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 14344,
+        "name": "Large Brilliant Shard",
+        "count": 3
+      }
+    ],
+    "reagentsText": "Large Brilliant Shard (3)",
+    "reqSkill": 1,
+    "tooltipHtml": "<tt-title>Enchant Bracer - Superior Deflection</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Cloth, Leather, Mail, Plate</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Truesilver Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=14344\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:14344\">Large Brilliant Shard</a> (3)</tt-indented-line>Permanently enchant bracers to give +9 defense skill."
   },
   "1248757": {
     "spellId": 1248757,
