@@ -1,12 +1,12 @@
 {
-  "exportedAt": "2026-12-10T05:45:41.246Z",
+  "exportedAt": "2026-12-10T05:56:16.632Z",
   "schema": 1,
   "guilds": [
     {
       "guildKey": "Inner Sanctum-",
       "name": "Inner Sanctum",
       "realm": "",
-      "lastUpdated": 1796881535,
+      "lastUpdated": 1796882308,
       "professions": [
         {
           "id": 171,
@@ -228,7 +228,7 @@
           "id": 333,
           "name": "Enchanting",
           "isSecondary": false,
-          "recipeCount": 134,
+          "recipeCount": 135,
           "crafters": [
             {
               "char": "Bob-One",
@@ -273,10 +273,10 @@
               "shortName": "Aldeide",
               "lastName": "Vaneweave",
               "realm": "Vaneweave",
-              "skill": 130,
+              "skill": 131,
               "max": 150,
-              "recipeCount": 9,
-              "ts": 1796881535
+              "recipeCount": 10,
+              "ts": 1796882308
             }
           ]
         },
@@ -395,8 +395,8 @@
           "shortName": "Aldeide",
           "lastName": "Vaneweave",
           "realm": "Vaneweave",
-          "lastUpdated": 1796881535,
-          "totalRecipes": 44,
+          "lastUpdated": 1796882308,
+          "totalRecipes": 45,
           "professions": [
             {
               "id": 171,
@@ -420,10 +420,10 @@
               "id": 333,
               "name": "Enchanting",
               "isSecondary": false,
-              "skill": 130,
+              "skill": 131,
               "max": 150,
-              "recipeCount": 9,
-              "ts": 1796881535
+              "recipeCount": 10,
+              "ts": 1796882308
             }
           ]
         },
@@ -8019,9 +8019,9 @@
               "shortName": "Aldeide",
               "lastName": "Vaneweave",
               "realm": "Vaneweave",
-              "skill": 130,
+              "skill": 131,
               "max": 150,
-              "ts": 1796881535
+              "ts": 1796882308
             }
           ]
         },
@@ -8904,9 +8904,9 @@
               "shortName": "Aldeide",
               "lastName": "Vaneweave",
               "realm": "Vaneweave",
-              "skill": 130,
+              "skill": 131,
               "max": 150,
-              "ts": 1796881535
+              "ts": 1796882308
             }
           ]
         },
@@ -9171,9 +9171,9 @@
               "shortName": "Aldeide",
               "lastName": "Vaneweave",
               "realm": "Vaneweave",
-              "skill": 130,
+              "skill": 131,
               "max": 150,
-              "ts": 1796881535
+              "ts": 1796882308
             }
           ]
         },
@@ -9246,9 +9246,9 @@
               "shortName": "Aldeide",
               "lastName": "Vaneweave",
               "realm": "Vaneweave",
-              "skill": 130,
+              "skill": 131,
               "max": 150,
-              "ts": 1796881535
+              "ts": 1796882308
             }
           ]
         },
@@ -9576,9 +9576,9 @@
               "shortName": "Aldeide",
               "lastName": "Vaneweave",
               "realm": "Vaneweave",
-              "skill": 130,
+              "skill": 131,
               "max": 150,
-              "ts": 1796881535
+              "ts": 1796882308
             }
           ]
         },
@@ -10335,9 +10335,9 @@
               "shortName": "Aldeide",
               "lastName": "Vaneweave",
               "realm": "Vaneweave",
-              "skill": 130,
+              "skill": 131,
               "max": 150,
-              "ts": 1796881535
+              "ts": 1796882308
             }
           ]
         },
@@ -12064,9 +12064,30 @@
               "shortName": "Aldeide",
               "lastName": "Vaneweave",
               "realm": "Vaneweave",
-              "skill": 130,
+              "skill": 131,
               "max": 150,
-              "ts": 1796881535
+              "ts": 1796882308
+            }
+          ]
+        },
+        {
+          "spellId": 1248755,
+          "name": "Polished Driftwood Icon",
+          "profId": 333,
+          "profName": "Enchanting",
+          "itemId": 249398,
+          "isCustom": true,
+          "crafters": [
+            {
+              "char": "Aldeide-Vaneweave",
+              "fullName": "Aldeide Vaneweave",
+              "firstName": "Aldeide",
+              "shortName": "Aldeide",
+              "lastName": "Vaneweave",
+              "realm": "Vaneweave",
+              "skill": 131,
+              "max": 150,
+              "ts": 1796882308
             }
           ]
         },
@@ -12150,9 +12171,9 @@
               "shortName": "Aldeide",
               "lastName": "Vaneweave",
               "realm": "Vaneweave",
-              "skill": 130,
+              "skill": 131,
               "max": 150,
-              "ts": 1796881535
+              "ts": 1796882308
             }
           ]
         },
@@ -12247,9 +12268,9 @@
               "shortName": "Aldeide",
               "lastName": "Vaneweave",
               "realm": "Vaneweave",
-              "skill": 130,
+              "skill": 131,
               "max": 150,
-              "ts": 1796881535
+              "ts": 1796882308
             }
           ]
         },
@@ -43943,6 +43964,41 @@
       "reagentsText": "Large Brilliant Shard (3)",
       "reqSkill": 1,
       "tooltipHtml": "<tt-title>Enchant Bracer - Superior Deflection</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires Cloth, Leather, Mail, Plate</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Truesilver Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=14344\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:14344\">Large Brilliant Shard</a> (3)</tt-indented-line>Permanently enchant bracers to give +9 defense skill."
+    },
+    "1248755": {
+      "spellId": 1248755,
+      "name": "Polished Driftwood Icon",
+      "itemId": 249398,
+      "icon": 310733,
+      "quality": 3,
+      "tier": null,
+      "slot": "Relic",
+      "subType": "Totem",
+      "reagents": [
+        {
+          "itemId": 11084,
+          "name": "Large Glimmering Shard",
+          "count": 1
+        },
+        {
+          "itemId": 10939,
+          "name": "Greater Magic Essence",
+          "count": 2
+        },
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "count": 3
+        },
+        {
+          "itemId": 4470,
+          "name": "Simple Wood",
+          "count": 1
+        }
+      ],
+      "reagentsText": "Large Glimmering Shard, Greater Magic Essence (2), Strange Dust (3), Simple Wood",
+      "reqSkill": 100,
+      "tooltipHtml": "<tt-title>Polished Driftwood Icon</tt-title><tt-double-line><span>10 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Silver Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=11084\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:11084\">Large Glimmering Shard</a>, <a href=\"https://www.wowhead.com/forever/item=10939\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:10939\">Greater Magic Essence</a> (2), <a href=\"https://www.wowhead.com/forever/item=10940\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:10940\">Strange Dust</a> (3), <a href=\"https://www.wowhead.com/forever/item=4470\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4470\">Simple Wood</a></tt-indented-line>Creates a polished driftwood icon.<tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"3\">Polished Driftwood Icon</tt-title><tt-line data-line-type=\"captured-item-binding\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Binds when picked up</tt-inline-color></tt-line><tt-double-line><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Relic</tt-inline-color></span><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Totem</tt-inline-color></span></tt-double-line><tt-line data-line-type=\"captured-item-spell-trigger-on-equip\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Equip: Allows 8% of your Mana regeneration to continue while casting.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Classes: Shaman</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 20</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">4</span><span class=\"price-copper\">99</span></tt-line></div></div>"
     },
     "1248757": {
       "spellId": 1248757,
