@@ -1,12 +1,12 @@
 {
-  "exportedAt": "2026-12-13T12:02:08.564Z",
+  "exportedAt": "2026-12-13T18:23:37.069Z",
   "schema": 1,
   "guilds": [
     {
       "guildKey": "Inner Sanctum-",
       "name": "Inner Sanctum",
       "realm": "",
-      "lastUpdated": 1797149206,
+      "lastUpdated": 1797185563,
       "professions": [
         {
           "id": 171,
@@ -228,7 +228,7 @@
           "id": 333,
           "name": "Enchanting",
           "isSecondary": false,
-          "recipeCount": 136,
+          "recipeCount": 137,
           "crafters": [
             {
               "char": "Bob-One",
@@ -251,8 +251,8 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "recipeCount": 90,
-              "ts": 1796775147
+              "recipeCount": 91,
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -575,8 +575,8 @@
           "shortName": "Maggie",
           "lastName": "Moo",
           "realm": "Moo",
-          "lastUpdated": 1796775147,
-          "totalRecipes": 157,
+          "lastUpdated": 1797185563,
+          "totalRecipes": 158,
           "professions": [
             {
               "id": 185,
@@ -593,8 +593,8 @@
               "isSecondary": false,
               "skill": 300,
               "max": 300,
-              "recipeCount": 90,
-              "ts": 1796775147
+              "recipeCount": 91,
+              "ts": 1797185563
             },
             {
               "id": 197,
@@ -8119,7 +8119,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -8183,7 +8183,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -8226,7 +8226,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -8258,7 +8258,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -8301,7 +8301,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -8397,7 +8397,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -8429,7 +8429,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -8461,7 +8461,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -8482,7 +8482,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -8535,7 +8535,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -8556,7 +8556,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -8588,7 +8588,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -8631,7 +8631,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -8684,7 +8684,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -8780,7 +8780,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -8823,7 +8823,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -8855,7 +8855,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -8887,7 +8887,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -8919,7 +8919,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -8940,7 +8940,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -8961,7 +8961,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -8993,7 +8993,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -9036,7 +9036,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -9068,7 +9068,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -9143,7 +9143,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -9228,7 +9228,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -9271,7 +9271,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -9335,7 +9335,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -9410,7 +9410,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -9570,7 +9570,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -9591,7 +9591,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -9612,7 +9612,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -9665,7 +9665,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -9740,7 +9740,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -9890,7 +9890,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -9922,7 +9922,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -9986,7 +9986,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -10029,7 +10029,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -10104,7 +10104,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -10147,7 +10147,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -10190,7 +10190,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -10222,7 +10222,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -10318,7 +10318,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -10350,7 +10350,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -10371,7 +10371,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -10499,7 +10499,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -10606,7 +10606,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -10627,7 +10627,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -10659,7 +10659,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -10691,7 +10691,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -10723,7 +10723,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -10755,7 +10755,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -10776,7 +10776,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -10829,7 +10829,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -10861,7 +10861,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -10882,7 +10882,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -10925,7 +10925,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -10957,7 +10957,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -10989,7 +10989,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -11021,7 +11021,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -11053,7 +11053,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -11085,7 +11085,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -11117,7 +11117,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -11138,7 +11138,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -11170,7 +11170,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -11202,7 +11202,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -11383,7 +11383,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -11404,7 +11404,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -11436,7 +11436,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -11479,7 +11479,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -11511,7 +11511,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -11628,7 +11628,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -11671,7 +11671,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -11714,7 +11714,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -11778,7 +11778,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -11821,7 +11821,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -11864,7 +11864,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -11907,7 +11907,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -11982,7 +11982,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -12025,7 +12025,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -12089,7 +12089,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -12132,7 +12132,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -12164,7 +12164,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -12228,7 +12228,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -12297,6 +12297,27 @@
           ]
         },
         {
+          "spellId": 20033,
+          "name": "Recipe #20033",
+          "profId": 333,
+          "profName": "Enchanting",
+          "itemId": null,
+          "isCustom": false,
+          "crafters": [
+            {
+              "char": "Maggie-Moo",
+              "fullName": "Maggie Moo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Moo",
+              "realm": "Moo",
+              "skill": 300,
+              "max": 300,
+              "ts": 1797185563
+            }
+          ]
+        },
+        {
           "spellId": 20051,
           "name": "Runed Arcanite Rod",
           "profId": 333,
@@ -12324,7 +12345,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -12356,7 +12377,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -12410,7 +12431,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -12453,7 +12474,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -12507,7 +12528,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             },
             {
               "char": "Stara-Sabla",
@@ -12571,7 +12592,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1796775147
+              "ts": 1797185563
             }
           ]
         },
@@ -43136,6 +43157,31 @@
       "reagentsText": "Large Brilliant Shard (2), Greater Eternal Essence (10)",
       "reqSkill": 1,
       "tooltipHtml": "<tt-title>Enchant Weapon - Superior Striking</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires One-Handed Axes, Two-Handed Axes, One-Handed Maces, Two-Handed Maces, Polearms, One-Handed Swords, Two-Handed Swords, Staves, Fist Weapons, Miscellaneous, Daggers, Spears</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Arcanite Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=14344\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:14344\">Large Brilliant Shard</a> (2), <a href=\"https://www.wowhead.com/forever/item=16203\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16203\">Greater Eternal Essence</a> (10)</tt-indented-line>Permanently enchant a Melee Weapon to do 5 additional points of damage."
+    },
+    "20033": {
+      "spellId": 20033,
+      "name": "Enchant Weapon - Unholy Weapon",
+      "itemId": null,
+      "icon": 135913,
+      "quality": null,
+      "tier": null,
+      "slot": null,
+      "subType": null,
+      "reagents": [
+        {
+          "itemId": 14344,
+          "name": "Large Brilliant Shard",
+          "count": 4
+        },
+        {
+          "itemId": 12808,
+          "name": "Essence of Undeath",
+          "count": 4
+        }
+      ],
+      "reagentsText": "Large Brilliant Shard (4), Essence of Undeath (4)",
+      "reqSkill": 1,
+      "tooltipHtml": "<tt-title>Enchant Weapon - Unholy Weapon</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires One-Handed Axes, Two-Handed Axes, One-Handed Maces, Two-Handed Maces, Polearms, One-Handed Swords, Two-Handed Swords, Staves, Fist Weapons, Miscellaneous, Daggers, Spears</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Arcanite Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=14344\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:14344\">Large Brilliant Shard</a> (4), <a href=\"https://www.wowhead.com/forever/item=12808\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:12808\">Essence of Undeath</a> (4)</tt-indented-line>Permanently enchant a melee weapon to often inflict a curse on the target reducing their melee damage."
     },
     "20035": {
       "spellId": 20035,

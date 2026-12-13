@@ -12314,6 +12314,31 @@
     "reqSkill": 1,
     "tooltipHtml": "<tt-title>Enchant Weapon - Superior Striking</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires One-Handed Axes, Two-Handed Axes, One-Handed Maces, Two-Handed Maces, Polearms, One-Handed Swords, Two-Handed Swords, Staves, Fist Weapons, Miscellaneous, Daggers, Spears</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Arcanite Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=14344\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:14344\">Large Brilliant Shard</a> (2), <a href=\"https://www.wowhead.com/forever/item=16203\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16203\">Greater Eternal Essence</a> (10)</tt-indented-line>Permanently enchant a Melee Weapon to do 5 additional points of damage."
   },
+  "20033": {
+    "spellId": 20033,
+    "name": "Enchant Weapon - Unholy Weapon",
+    "itemId": null,
+    "icon": 135913,
+    "quality": null,
+    "tier": null,
+    "slot": null,
+    "subType": null,
+    "reagents": [
+      {
+        "itemId": 14344,
+        "name": "Large Brilliant Shard",
+        "count": 4
+      },
+      {
+        "itemId": 12808,
+        "name": "Essence of Undeath",
+        "count": 4
+      }
+    ],
+    "reagentsText": "Large Brilliant Shard (4), Essence of Undeath (4)",
+    "reqSkill": 1,
+    "tooltipHtml": "<tt-title>Enchant Weapon - Unholy Weapon</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-equip\">Requires One-Handed Axes, Two-Handed Axes, One-Handed Maces, Two-Handed Maces, Polearms, One-Handed Swords, Two-Handed Swords, Staves, Fist Weapons, Miscellaneous, Daggers, Spears</tt-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Arcanite Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=14344\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:14344\">Large Brilliant Shard</a> (4), <a href=\"https://www.wowhead.com/forever/item=12808\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:12808\">Essence of Undeath</a> (4)</tt-indented-line>Permanently enchant a melee weapon to often inflict a curse on the target reducing their melee damage."
+  },
   "20035": {
     "spellId": 20035,
     "name": "Enchant 2H Weapon - Major Spirit",
