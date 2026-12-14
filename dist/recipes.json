@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-13T18:23:37.069Z",
+  "exportedAt": "2026-12-14T13:17:36.263Z",
   "schema": 1,
   "guilds": [
     {
@@ -31150,6 +31150,15 @@
           ]
         }
       ]
+    },
+    {
+      "guildKey": "Illumination-",
+      "name": "Illumination",
+      "realm": "",
+      "lastUpdated": 0,
+      "professions": [],
+      "crafters": [],
+      "recipes": []
     }
   ],
   "meta": {
