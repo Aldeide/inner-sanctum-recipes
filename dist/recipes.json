@@ -1,18 +1,18 @@
 {
-  "exportedAt": "2026-12-16T19:05:07.723Z",
+  "exportedAt": "2026-12-18T12:12:17.048Z",
   "schema": 1,
   "guilds": [
     {
       "guildKey": "Inner Sanctum-",
       "name": "Inner Sanctum",
       "realm": "",
-      "lastUpdated": 1797438785,
+      "lastUpdated": 1797593600,
       "professions": [
         {
           "id": 171,
           "name": "Alchemy",
           "isSecondary": false,
-          "recipeCount": 75,
+          "recipeCount": 78,
           "crafters": [
             {
               "char": "Aldeide-Vaneweave",
@@ -35,8 +35,8 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "recipeCount": 22,
-              "ts": 1796587669
+              "recipeCount": 24,
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -61,6 +61,18 @@
               "max": 300,
               "recipeCount": 23,
               "ts": 1797241738
+            },
+            {
+              "char": "Maggie-Shadoo",
+              "fullName": "Maggie Shadoo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Shadoo",
+              "realm": "Shadoo",
+              "skill": 194,
+              "max": 225,
+              "recipeCount": 12,
+              "ts": 1797593600
             }
           ]
         },
@@ -228,7 +240,7 @@
           "id": 333,
           "name": "Enchanting",
           "isSecondary": false,
-          "recipeCount": 137,
+          "recipeCount": 138,
           "crafters": [
             {
               "char": "Bob-One",
@@ -251,8 +263,8 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "recipeCount": 91,
-              "ts": 1797185563
+              "recipeCount": 92,
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -361,10 +373,10 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 77,
+              "skill": 112,
               "max": 150,
-              "recipeCount": 8,
-              "ts": 1797438785
+              "recipeCount": 11,
+              "ts": 1797593567
             },
             {
               "char": "Maggie-Too",
@@ -458,8 +470,8 @@
           "shortName": "Bob",
           "lastName": "One",
           "realm": "One",
-          "lastUpdated": 1797149206,
-          "totalRecipes": 132,
+          "lastUpdated": 1797494340,
+          "totalRecipes": 134,
           "professions": [
             {
               "id": 171,
@@ -467,8 +479,8 @@
               "isSecondary": false,
               "skill": 300,
               "max": 300,
-              "recipeCount": 22,
-              "ts": 1796587669
+              "recipeCount": 24,
+              "ts": 1797494340
             },
             {
               "id": 185,
@@ -587,8 +599,8 @@
           "shortName": "Maggie",
           "lastName": "Moo",
           "realm": "Moo",
-          "lastUpdated": 1797185563,
-          "totalRecipes": 158,
+          "lastUpdated": 1797554161,
+          "totalRecipes": 159,
           "professions": [
             {
               "id": 185,
@@ -605,8 +617,8 @@
               "isSecondary": false,
               "skill": 300,
               "max": 300,
-              "recipeCount": 91,
-              "ts": 1797185563
+              "recipeCount": 92,
+              "ts": 1797554161
             },
             {
               "id": 197,
@@ -647,17 +659,26 @@
           "shortName": "Maggie",
           "lastName": "Shadoo",
           "realm": "Shadoo",
-          "lastUpdated": 1797438785,
-          "totalRecipes": 8,
+          "lastUpdated": 1797593600,
+          "totalRecipes": 23,
           "professions": [
+            {
+              "id": 171,
+              "name": "Alchemy",
+              "isSecondary": false,
+              "skill": 194,
+              "max": 225,
+              "recipeCount": 12,
+              "ts": 1797593600
+            },
             {
               "id": 197,
               "name": "Tailoring",
               "isSecondary": false,
-              "skill": 77,
+              "skill": 112,
               "max": 150,
-              "recipeCount": 8,
-              "ts": 1797438785
+              "recipeCount": 11,
+              "ts": 1797593567
             }
           ]
         },
@@ -874,7 +895,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -1056,6 +1077,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1797241738
+            },
+            {
+              "char": "Maggie-Shadoo",
+              "fullName": "Maggie Shadoo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Shadoo",
+              "realm": "Shadoo",
+              "skill": 194,
+              "max": 225,
+              "ts": 1797593600
             }
           ]
         },
@@ -1193,7 +1225,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -1299,7 +1331,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -1342,7 +1374,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -1365,6 +1397,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1797241738
+            },
+            {
+              "char": "Maggie-Shadoo",
+              "fullName": "Maggie Shadoo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Shadoo",
+              "realm": "Shadoo",
+              "skill": 194,
+              "max": 225,
+              "ts": 1797593600
             }
           ]
         },
@@ -1396,7 +1439,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -1419,6 +1462,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1797241738
+            },
+            {
+              "char": "Maggie-Shadoo",
+              "fullName": "Maggie Shadoo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Shadoo",
+              "realm": "Shadoo",
+              "skill": 194,
+              "max": 225,
+              "ts": 1797593600
             }
           ]
         },
@@ -1462,6 +1516,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1797241738
+            },
+            {
+              "char": "Maggie-Shadoo",
+              "fullName": "Maggie Shadoo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Shadoo",
+              "realm": "Shadoo",
+              "skill": 194,
+              "max": 225,
+              "ts": 1797593600
             }
           ]
         },
@@ -1482,7 +1547,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -1514,7 +1579,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             }
           ]
         },
@@ -1535,7 +1600,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -1578,7 +1643,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -1601,6 +1666,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1797241738
+            },
+            {
+              "char": "Maggie-Shadoo",
+              "fullName": "Maggie Shadoo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Shadoo",
+              "realm": "Shadoo",
+              "skill": 194,
+              "max": 225,
+              "ts": 1797593600
             }
           ]
         },
@@ -1653,7 +1729,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -1676,6 +1752,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1797241738
+            },
+            {
+              "char": "Maggie-Shadoo",
+              "fullName": "Maggie Shadoo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Shadoo",
+              "realm": "Shadoo",
+              "skill": 194,
+              "max": 225,
+              "ts": 1797593600
             }
           ]
         },
@@ -1749,7 +1836,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -1802,7 +1889,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -1855,7 +1942,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -1992,7 +2079,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -2066,7 +2153,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -2098,7 +2185,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -2141,7 +2228,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             }
           ]
         },
@@ -2194,7 +2281,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -2217,6 +2304,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1797241738
+            },
+            {
+              "char": "Maggie-Shadoo",
+              "fullName": "Maggie Shadoo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Shadoo",
+              "realm": "Shadoo",
+              "skill": 194,
+              "max": 225,
+              "ts": 1797593600
             }
           ]
         },
@@ -2343,7 +2441,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -2409,6 +2507,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1797241738
+            },
+            {
+              "char": "Maggie-Shadoo",
+              "fullName": "Maggie Shadoo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Shadoo",
+              "realm": "Shadoo",
+              "skill": 194,
+              "max": 225,
+              "ts": 1797593600
             }
           ]
         },
@@ -2441,6 +2550,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1797241738
+            },
+            {
+              "char": "Maggie-Shadoo",
+              "fullName": "Maggie Shadoo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Shadoo",
+              "realm": "Shadoo",
+              "skill": 194,
+              "max": 225,
+              "ts": 1797593600
             }
           ]
         },
@@ -2472,7 +2592,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -2495,6 +2615,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1797241738
+            },
+            {
+              "char": "Maggie-Shadoo",
+              "fullName": "Maggie Shadoo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Shadoo",
+              "realm": "Shadoo",
+              "skill": 194,
+              "max": 225,
+              "ts": 1797593600
             }
           ]
         },
@@ -2559,6 +2690,17 @@
               "skill": 300,
               "max": 300,
               "ts": 1797241738
+            },
+            {
+              "char": "Maggie-Shadoo",
+              "fullName": "Maggie Shadoo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Shadoo",
+              "realm": "Shadoo",
+              "skill": 194,
+              "max": 225,
+              "ts": 1797593600
             }
           ]
         },
@@ -2632,7 +2774,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -2751,6 +2893,69 @@
               "skill": 300,
               "max": 300,
               "ts": 1796558832
+            }
+          ]
+        },
+        {
+          "spellId": 17552,
+          "name": "Recipe #17552",
+          "profId": 171,
+          "profName": "Alchemy",
+          "itemId": 13442,
+          "isCustom": false,
+          "crafters": [
+            {
+              "char": "Bob-One",
+              "fullName": "Bob One",
+              "firstName": "Bob",
+              "shortName": "Bob",
+              "lastName": "One",
+              "realm": "One",
+              "skill": 300,
+              "max": 300,
+              "ts": 1797494340
+            }
+          ]
+        },
+        {
+          "spellId": 17637,
+          "name": "Recipe #17637",
+          "profId": 171,
+          "profName": "Alchemy",
+          "itemId": 13512,
+          "isCustom": false,
+          "crafters": [
+            {
+              "char": "Bob-One",
+              "fullName": "Bob One",
+              "firstName": "Bob",
+              "shortName": "Bob",
+              "lastName": "One",
+              "realm": "One",
+              "skill": 300,
+              "max": 300,
+              "ts": 1797494340
+            }
+          ]
+        },
+        {
+          "spellId": 7255,
+          "name": "Recipe #7255",
+          "profId": 171,
+          "profName": "Alchemy",
+          "itemId": 6051,
+          "isCustom": false,
+          "crafters": [
+            {
+              "char": "Maggie-Shadoo",
+              "fullName": "Maggie Shadoo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Shadoo",
+              "realm": "Shadoo",
+              "skill": 194,
+              "max": 225,
+              "ts": 1797593600
             }
           ]
         },
@@ -2888,7 +3093,7 @@
               "realm": "One",
               "skill": 300,
               "max": 300,
-              "ts": 1796587669
+              "ts": 1797494340
             },
             {
               "char": "Elyin-Healz",
@@ -8163,7 +8368,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -8227,7 +8432,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -8270,7 +8475,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -8302,7 +8507,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -8345,7 +8550,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -8441,7 +8646,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -8473,7 +8678,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -8505,7 +8710,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -8526,7 +8731,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -8579,7 +8784,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -8600,7 +8805,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -8632,7 +8837,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -8675,7 +8880,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -8728,7 +8933,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -8824,7 +9029,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -8867,7 +9072,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -8899,7 +9104,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -8931,7 +9136,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -8963,7 +9168,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -8984,7 +9189,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -9005,7 +9210,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -9037,7 +9242,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -9080,7 +9285,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -9112,7 +9317,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -9187,7 +9392,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -9272,7 +9477,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -9315,7 +9520,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -9379,7 +9584,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -9454,7 +9659,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -9614,7 +9819,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -9635,7 +9840,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -9656,7 +9861,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -9709,7 +9914,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -9784,7 +9989,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -9934,7 +10139,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -9966,7 +10171,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -10030,7 +10235,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -10073,7 +10278,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -10148,7 +10353,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -10191,7 +10396,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -10234,7 +10439,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -10266,7 +10471,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -10362,7 +10567,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -10394,7 +10599,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -10415,7 +10620,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -10543,7 +10748,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -10650,7 +10855,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -10671,7 +10876,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -10703,7 +10908,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -10735,7 +10940,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -10767,7 +10972,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -10799,7 +11004,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -10820,7 +11025,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -10873,7 +11078,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -10905,7 +11110,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -10926,7 +11131,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -10969,7 +11174,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -11001,7 +11206,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -11033,7 +11238,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -11065,7 +11270,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -11097,7 +11302,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -11129,7 +11334,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -11161,7 +11366,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -11182,7 +11387,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -11214,7 +11419,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -11246,7 +11451,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -11427,7 +11632,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -11448,7 +11653,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -11480,7 +11685,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -11523,7 +11728,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -11555,7 +11760,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -11672,7 +11877,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -11715,7 +11920,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -11758,7 +11963,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -11822,7 +12027,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -11865,7 +12070,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -11908,7 +12113,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -11951,7 +12156,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -12026,7 +12231,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -12069,7 +12274,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -12133,7 +12338,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -12176,7 +12381,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -12208,7 +12413,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -12272,7 +12477,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -12320,6 +12525,27 @@
           ]
         },
         {
+          "spellId": 1219577,
+          "name": "Recipe #1219577",
+          "profId": 333,
+          "profName": "Enchanting",
+          "itemId": null,
+          "isCustom": true,
+          "crafters": [
+            {
+              "char": "Maggie-Moo",
+              "fullName": "Maggie Moo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Moo",
+              "realm": "Moo",
+              "skill": 300,
+              "max": 300,
+              "ts": 1797554161
+            }
+          ]
+        },
+        {
           "spellId": 1248661,
           "name": "Recipe #1248661",
           "profId": 333,
@@ -12357,7 +12583,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -12389,7 +12615,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -12421,7 +12647,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -12475,7 +12701,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -12518,7 +12744,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -12572,7 +12798,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             },
             {
               "char": "Stara-Sabla",
@@ -12636,7 +12862,7 @@
               "realm": "Moo",
               "skill": 300,
               "max": 300,
-              "ts": 1797185563
+              "ts": 1797554161
             }
           ]
         },
@@ -14222,9 +14448,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 77,
+              "skill": 112,
               "max": 150,
-              "ts": 1797438785
+              "ts": 1797593567
             },
             {
               "char": "Maggie-Too",
@@ -14365,6 +14591,17 @@
               "skill": 233,
               "max": 300,
               "ts": 1796664599
+            },
+            {
+              "char": "Maggie-Shadoo",
+              "fullName": "Maggie Shadoo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Shadoo",
+              "realm": "Shadoo",
+              "skill": 112,
+              "max": 150,
+              "ts": 1797593567
             }
           ]
         },
@@ -14416,9 +14653,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 77,
+              "skill": 112,
               "max": 150,
-              "ts": 1797438785
+              "ts": 1797593567
             }
           ]
         },
@@ -14608,9 +14845,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 77,
+              "skill": 112,
               "max": 150,
-              "ts": 1797438785
+              "ts": 1797593567
             },
             {
               "char": "Maggie-Too",
@@ -14972,6 +15209,17 @@
               "skill": 233,
               "max": 300,
               "ts": 1796664599
+            },
+            {
+              "char": "Maggie-Shadoo",
+              "fullName": "Maggie Shadoo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Shadoo",
+              "realm": "Shadoo",
+              "skill": 112,
+              "max": 150,
+              "ts": 1797593567
             }
           ]
         },
@@ -15454,9 +15702,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 77,
+              "skill": 112,
               "max": 150,
-              "ts": 1797438785
+              "ts": 1797593567
             }
           ]
         },
@@ -16187,9 +16435,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 77,
+              "skill": 112,
               "max": 150,
-              "ts": 1797438785
+              "ts": 1797593567
             },
             {
               "char": "Maggie-Too",
@@ -16252,9 +16500,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 77,
+              "skill": 112,
               "max": 150,
-              "ts": 1797438785
+              "ts": 1797593567
             }
           ]
         },
@@ -16338,9 +16586,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 77,
+              "skill": 112,
               "max": 150,
-              "ts": 1797438785
+              "ts": 1797593567
             },
             {
               "char": "Maggie-Too",
@@ -17814,9 +18062,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 77,
+              "skill": 112,
               "max": 150,
-              "ts": 1797438785
+              "ts": 1797593567
             },
             {
               "char": "Maggie-Too",
@@ -18275,6 +18523,17 @@
               "skill": 233,
               "max": 300,
               "ts": 1796664599
+            },
+            {
+              "char": "Maggie-Shadoo",
+              "fullName": "Maggie Shadoo",
+              "firstName": "Maggie",
+              "shortName": "Maggie",
+              "lastName": "Shadoo",
+              "realm": "Shadoo",
+              "skill": 112,
+              "max": 150,
+              "ts": 1797593567
             }
           ]
         },
@@ -36054,6 +36313,36 @@
       "reqSkill": 160,
       "tooltipHtml": "<tt-title>Golden Scale Bracers</tt-title><tt-double-line><span>25 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Blacksmithing</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=3859\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3859\">Steel Bar</a> (5), <a href=\"https://www.wowhead.com/forever/item=3486\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3486\">Heavy Grinding Stone</a> (2)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Golden Scale Bracers</tt-title><tt-line data-line-type=\"item-level\">Item Level 37</tt-line><tt-line data-line-type=\"binding\">Binds when equipped</tt-line><tt-double-line><span>Wrist</span><span>Mail</span></tt-double-line><tt-line data-line-type=\"armor\">96 Armor</tt-line><tt-line data-line-type=\"item-stat\">+6 Strength</tt-line><tt-line data-line-type=\"item-stat\">+5 Stamina</tt-line><tt-line data-line-type=\"durability\">Durability 40 / 40</tt-line><tt-line data-line-type=\"required-level\">Requires Level 32</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">13</span><span class=\"price-copper\">15</span></tt-line></div></div>"
     },
+    "7255": {
+      "spellId": 7255,
+      "name": "Holy Protection Potion",
+      "itemId": 6051,
+      "icon": 134720,
+      "quality": 1,
+      "tier": null,
+      "slot": null,
+      "subType": null,
+      "reagents": [
+        {
+          "itemId": 2453,
+          "name": "Bruiseweed",
+          "count": 1
+        },
+        {
+          "itemId": 2452,
+          "name": "Swiftthistle",
+          "count": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "count": 1
+        }
+      ],
+      "reagentsText": "Bruiseweed, Swiftthistle, Empty Vial",
+      "reqSkill": 50,
+      "tooltipHtml": "<tt-title>Holy Protection Potion</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2453\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2453\">Bruiseweed</a>, <a href=\"https://www.wowhead.com/forever/item=2452\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2452\">Swiftthistle</a>, <a href=\"https://www.wowhead.com/forever/item=3371\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3371\">Empty Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Holy Protection Potion</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Absorbs 300 to 500 holy damage.  Lasts 2 min.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 10</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-copper\">62</span></tt-line></div></div>"
+    },
     "7256": {
       "spellId": 7256,
       "name": "Shadow Protection Potion",
@@ -41794,6 +42083,31 @@
       "reqSkill": 1,
       "tooltipHtml": "<tt-title>Stonescale Oil</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=13422\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13422\">Stonescale Eel</a>, <a href=\"https://www.wowhead.com/forever/item=3372\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3372\">Leaded Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Stonescale Oil</tt-title><tt-line data-line-type=\"item-tag\">Crafting Reagent</tt-line><tt-line data-line-type=\"stackable\">Max Stack: 20</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">1</span><span class=\"price-copper\">25</span></tt-line></div></div>"
     },
+    "17552": {
+      "spellId": 17552,
+      "name": "Mighty Rage Potion",
+      "itemId": 13442,
+      "icon": 134821,
+      "quality": 1,
+      "tier": null,
+      "slot": null,
+      "subType": null,
+      "reagents": [
+        {
+          "itemId": 8846,
+          "name": "Gromsblood",
+          "count": 2
+        },
+        {
+          "itemId": 8925,
+          "name": "Crystal Vial",
+          "count": 1
+        }
+      ],
+      "reagentsText": "Gromsblood (2), Crystal Vial",
+      "reqSkill": 230,
+      "tooltipHtml": "<tt-title>Mighty Rage Potion</tt-title><tt-double-line><span>3 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=8846\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8846\">Gromsblood</a> (2), <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Mighty Rage Potion</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Increases Rage by 45 to 75 and increases Strength by 60 for 20 sec.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Classes: Warrior, Druid</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 46</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">5</span></tt-line></div></div>"
+    },
     "17553": {
       "spellId": 17553,
       "name": "Superior Mana Potion",
@@ -42178,6 +42492,41 @@
       "reagentsText": "Dreamfoil (30), Icecap (10), Black Lotus, Crystal Vial",
       "reqSkill": 250,
       "tooltipHtml": "<tt-title>Flask of Distilled Wisdom</tt-title><tt-double-line><span>25 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"required-focus\">Requires Alchemy Lab</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=13463\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13463\">Dreamfoil</a> (30), <a href=\"https://www.wowhead.com/forever/item=13467\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13467\">Icecap</a> (10), <a href=\"https://www.wowhead.com/forever/item=13468\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13468\">Black Lotus</a>, <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Flask of Distilled Wisdom</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Increases the player's maximum Mana by 2,000 for 2 |4hour:hrs;. You can only have the effect of one flask at a time. This effect persists through death.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 50</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">50</span></tt-line></div></div>"
+    },
+    "17637": {
+      "spellId": 17637,
+      "name": "Flask of Supreme Power",
+      "itemId": 13512,
+      "icon": 134821,
+      "quality": 1,
+      "tier": null,
+      "slot": null,
+      "subType": null,
+      "reagents": [
+        {
+          "itemId": 13463,
+          "name": "Dreamfoil",
+          "count": 20
+        },
+        {
+          "itemId": 13465,
+          "name": "Mountain Silversage",
+          "count": 6
+        },
+        {
+          "itemId": 13468,
+          "name": "Black Lotus",
+          "count": 1
+        },
+        {
+          "itemId": 8925,
+          "name": "Crystal Vial",
+          "count": 1
+        }
+      ],
+      "reagentsText": "Dreamfoil (20), Mountain Silversage (6), Black Lotus, Crystal Vial",
+      "reqSkill": 250,
+      "tooltipHtml": "<tt-title>Flask of Supreme Power</tt-title><tt-double-line><span>25 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Alchemy</tt-line><tt-line data-line-type=\"required-focus\">Requires Alchemy Lab</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=13463\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13463\">Dreamfoil</a> (20), <a href=\"https://www.wowhead.com/forever/item=13465\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13465\">Mountain Silversage</a> (6), <a href=\"https://www.wowhead.com/forever/item=13468\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:13468\">Black Lotus</a>, <a href=\"https://www.wowhead.com/forever/item=8925\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:8925\">Crystal Vial</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"1\">Flask of Supreme Power</tt-title><tt-line data-line-type=\"captured-item-spell-trigger-on-use\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Use: Increases damage done by magical spells and effects by up to 150 for 2 hrs. You can only have the effect of one flask at a time. This effect persists through death.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 50</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">50</span></tt-line></div></div>"
     },
     "18238": {
       "spellId": 18238,
@@ -43973,6 +44322,36 @@
       "reagentsText": "Bolt of Silk Cloth (3), Shadowgem, Fine Thread, Gray Dye",
       "tooltipHtml": "<tt-title>Invoker's Cord</tt-title><tt-double-line><span>25 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Tailoring</tt-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=4305\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4305\">Bolt of Silk Cloth</a> (3), <a href=\"https://www.wowhead.com/forever/item=1210\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:1210\">Shadowgem</a>, <a href=\"https://www.wowhead.com/forever/item=2321\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2321\">Fine Thread</a>, <a href=\"https://www.wowhead.com/forever/item=4340\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:4340\">Gray Dye</a></tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Invoker's Cord</tt-title><tt-line data-line-type=\"captured-item-binding\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Binds when equipped</tt-inline-color></tt-line><tt-double-line><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Waist</tt-inline-color></span><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Cloth</tt-inline-color></span></tt-double-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">24 Armor</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">+5 Intellect</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#00ff00\" style=\"color:#00ff00\">Equip: Increases damage and healing done by magical spells and effects by up to 7.</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 25</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#88aaff\" style=\"color:#88aaff\">You haven't collected this appearance</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">8</span><span class=\"price-copper\">64</span></tt-line></div></div>",
       "reqSkill": 125
+    },
+    "1219577": {
+      "spellId": 1219577,
+      "name": "Enchant Off-Hand - Superior Intellect",
+      "itemId": null,
+      "icon": 135913,
+      "quality": null,
+      "tier": null,
+      "slot": null,
+      "subType": null,
+      "reagents": [
+        {
+          "itemId": 20725,
+          "name": "Nexus Crystal",
+          "count": 2
+        },
+        {
+          "itemId": 16204,
+          "name": "Illusion Dust",
+          "count": 18
+        },
+        {
+          "itemId": 7082,
+          "name": "Essence of Air",
+          "count": 2
+        }
+      ],
+      "reagentsText": "Nexus Crystal (2), Illusion Dust (18), Essence of Air (2)",
+      "reqSkill": 1,
+      "tooltipHtml": "<tt-title>Enchant Off-Hand - Superior Intellect</tt-title><tt-double-line><span>5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Enchanting</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Runed Arcanite Rod</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=20725\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:20725\">Nexus Crystal</a> (2), <a href=\"https://www.wowhead.com/forever/item=16204\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:16204\">Illusion Dust</a> (18), <a href=\"https://www.wowhead.com/forever/item=7082\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:7082\">Essence of Air</a> (2)</tt-indented-line>Permanently enchant an Off-Hand to add 9 to intellect."
     },
     "1219579": {
       "spellId": 1219579,
