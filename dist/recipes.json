@@ -1,12 +1,12 @@
 {
-  "exportedAt": "2026-12-18T20:45:43.286Z",
+  "exportedAt": "2026-12-19T10:52:09.198Z",
   "schema": 1,
   "guilds": [
     {
       "guildKey": "Inner Sanctum-",
       "name": "Inner Sanctum",
       "realm": "",
-      "lastUpdated": 1797605253,
+      "lastUpdated": 1797642845,
       "professions": [
         {
           "id": 171,
@@ -373,10 +373,10 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 112,
+              "skill": 116,
               "max": 150,
               "recipeCount": 11,
-              "ts": 1797593567
+              "ts": 1797642845
             },
             {
               "char": "Maggie-Too",
@@ -659,7 +659,7 @@
           "shortName": "Maggie",
           "lastName": "Shadoo",
           "realm": "Shadoo",
-          "lastUpdated": 1797593600,
+          "lastUpdated": 1797642845,
           "totalRecipes": 23,
           "professions": [
             {
@@ -675,10 +675,10 @@
               "id": 197,
               "name": "Tailoring",
               "isSecondary": false,
-              "skill": 112,
+              "skill": 116,
               "max": 150,
               "recipeCount": 11,
-              "ts": 1797593567
+              "ts": 1797642845
             }
           ]
         },
@@ -14502,9 +14502,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 112,
+              "skill": 116,
               "max": 150,
-              "ts": 1797593567
+              "ts": 1797642845
             },
             {
               "char": "Maggie-Too",
@@ -14653,9 +14653,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 112,
+              "skill": 116,
               "max": 150,
-              "ts": 1797593567
+              "ts": 1797642845
             }
           ]
         },
@@ -14707,9 +14707,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 112,
+              "skill": 116,
               "max": 150,
-              "ts": 1797593567
+              "ts": 1797642845
             }
           ]
         },
@@ -14899,9 +14899,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 112,
+              "skill": 116,
               "max": 150,
-              "ts": 1797593567
+              "ts": 1797642845
             },
             {
               "char": "Maggie-Too",
@@ -15271,9 +15271,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 112,
+              "skill": 116,
               "max": 150,
-              "ts": 1797593567
+              "ts": 1797642845
             }
           ]
         },
@@ -15756,9 +15756,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 112,
+              "skill": 116,
               "max": 150,
-              "ts": 1797593567
+              "ts": 1797642845
             }
           ]
         },
@@ -16489,9 +16489,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 112,
+              "skill": 116,
               "max": 150,
-              "ts": 1797593567
+              "ts": 1797642845
             },
             {
               "char": "Maggie-Too",
@@ -16554,9 +16554,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 112,
+              "skill": 116,
               "max": 150,
-              "ts": 1797593567
+              "ts": 1797642845
             }
           ]
         },
@@ -16640,9 +16640,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 112,
+              "skill": 116,
               "max": 150,
-              "ts": 1797593567
+              "ts": 1797642845
             },
             {
               "char": "Maggie-Too",
@@ -18116,9 +18116,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 112,
+              "skill": 116,
               "max": 150,
-              "ts": 1797593567
+              "ts": 1797642845
             },
             {
               "char": "Maggie-Too",
@@ -18585,9 +18585,9 @@
               "shortName": "Maggie",
               "lastName": "Shadoo",
               "realm": "Shadoo",
-              "skill": 112,
+              "skill": 116,
               "max": 150,
-              "ts": 1797593567
+              "ts": 1797642845
             }
           ]
         },
