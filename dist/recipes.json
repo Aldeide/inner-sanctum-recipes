@@ -1,12 +1,12 @@
 {
-  "exportedAt": "2026-12-19T10:52:09.198Z",
+  "exportedAt": "2026-12-19T15:25:03.737Z",
   "schema": 1,
   "guilds": [
     {
       "guildKey": "Inner Sanctum-",
       "name": "Inner Sanctum",
       "realm": "",
-      "lastUpdated": 1797642845,
+      "lastUpdated": 1797692532,
       "professions": [
         {
           "id": 171,
@@ -80,7 +80,7 @@
           "id": 164,
           "name": "Blacksmithing",
           "isSecondary": false,
-          "recipeCount": 73,
+          "recipeCount": 74,
           "crafters": [
             {
               "char": "Maggie-Pala",
@@ -103,8 +103,8 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "recipeCount": 63,
-              "ts": 1796840447
+              "recipeCount": 64,
+              "ts": 1797692532
             }
           ]
         },
@@ -401,8 +401,8 @@
           "shortName": "Aldeide",
           "lastName": "Valesong",
           "realm": "Valesong",
-          "lastUpdated": 1796903343,
-          "totalRecipes": 103,
+          "lastUpdated": 1797692532,
+          "totalRecipes": 104,
           "professions": [
             {
               "id": 164,
@@ -410,8 +410,8 @@
               "isSecondary": false,
               "skill": 182,
               "max": 225,
-              "recipeCount": 63,
-              "ts": 1796840447
+              "recipeCount": 64,
+              "ts": 1797692532
             },
             {
               "id": 185,
@@ -3338,7 +3338,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3359,7 +3359,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3380,7 +3380,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3401,7 +3401,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3422,7 +3422,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3443,7 +3443,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3464,7 +3464,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3496,7 +3496,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3528,7 +3528,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3560,7 +3560,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3592,7 +3592,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3624,7 +3624,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3656,7 +3656,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3688,7 +3688,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3720,7 +3720,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3752,7 +3752,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3784,7 +3784,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3816,7 +3816,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3848,7 +3848,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3880,7 +3880,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3912,7 +3912,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -3944,7 +3944,28 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
+            }
+          ]
+        },
+        {
+          "spellId": 3295,
+          "name": "Deadly Bronze Poniard",
+          "profId": 164,
+          "profName": "Blacksmithing",
+          "itemId": 3490,
+          "isCustom": false,
+          "crafters": [
+            {
+              "char": "Aldeide-Valesong",
+              "fullName": "Aldeide Valesong",
+              "firstName": "Aldeide",
+              "shortName": "Aldeide",
+              "lastName": "Valesong",
+              "realm": "Valesong",
+              "skill": 182,
+              "max": 225,
+              "ts": 1797692532
             }
           ]
         },
@@ -4039,7 +4060,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4071,7 +4092,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4103,7 +4124,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4145,7 +4166,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4166,7 +4187,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4198,7 +4219,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4240,7 +4261,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4261,7 +4282,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4282,7 +4303,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4314,7 +4335,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4346,7 +4367,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4378,7 +4399,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4410,7 +4431,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4431,7 +4452,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4505,7 +4526,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4526,7 +4547,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4547,7 +4568,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4568,7 +4589,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4600,7 +4621,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4621,7 +4642,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4653,7 +4674,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4685,7 +4706,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4717,7 +4738,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4749,7 +4770,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4781,7 +4802,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4802,7 +4823,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4834,7 +4855,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4866,7 +4887,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4898,7 +4919,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4930,7 +4951,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4951,7 +4972,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4972,7 +4993,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -4993,7 +5014,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -5025,7 +5046,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -5046,7 +5067,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -5067,7 +5088,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -5109,7 +5130,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -5130,7 +5151,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -5162,7 +5183,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -5183,7 +5204,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -5225,7 +5246,7 @@
               "realm": "Valesong",
               "skill": 182,
               "max": 225,
-              "ts": 1796840447
+              "ts": 1797692532
             }
           ]
         },
@@ -33346,6 +33367,51 @@
       "reagentsText": "Copper Bar (10), Weak Flux (2), Silver Bar (2), Rough Grinding Stone (2), Light Leather (2)",
       "tooltipHtml": "<tt-title>Thick War Axe</tt-title><tt-double-line><span>12.5 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Blacksmithing</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2840\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2840\">Copper Bar</a> (10), <a href=\"https://www.wowhead.com/forever/item=2880\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2880\">Weak Flux</a> (2), <a href=\"https://www.wowhead.com/forever/item=2842\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2842\">Silver Bar</a> (2), <a href=\"https://www.wowhead.com/forever/item=3470\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3470\">Rough Grinding Stone</a> (2), <a href=\"https://www.wowhead.com/forever/item=2318\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2318\">Light Leather</a> (2)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Thick War Axe</tt-title><tt-line data-line-type=\"captured-item-binding\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Binds when equipped</tt-inline-color></tt-line><tt-double-line><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">One-Hand</tt-inline-color></span><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Axe</tt-inline-color></span></tt-double-line><tt-double-line><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">15 - 28 Damage</tt-inline-color></span><span><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Speed 2.50</tt-inline-color></span></tt-double-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">(8.6 damage per second)</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">+1 Strength</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">+1 Stamina</tt-inline-color></tt-line><tt-line data-line-type=\"captured-usage-requirement\"><tt-inline-color data-color=\"#ffffff\" style=\"color:#ffffff\">Requires Level 12</tt-inline-color></tt-line><tt-line data-line-type=\"captured-none\"><tt-inline-color data-color=\"#88aaff\" style=\"color:#88aaff\">You haven't collected this appearance</tt-inline-color></tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">7</span><span class=\"price-copper\">15</span></tt-line></div></div>",
       "reqSkill": 70
+    },
+    "3295": {
+      "spellId": 3295,
+      "name": "Deadly Bronze Poniard",
+      "itemId": 3490,
+      "icon": 135641,
+      "quality": 2,
+      "tier": null,
+      "slot": "One-Hand",
+      "subType": "Dagger",
+      "reagents": [
+        {
+          "itemId": 2841,
+          "name": "Bronze Bar",
+          "count": 4
+        },
+        {
+          "itemId": 3466,
+          "name": "Strong Flux",
+          "count": 1
+        },
+        {
+          "itemId": 2459,
+          "name": "Swiftness Potion",
+          "count": 1
+        },
+        {
+          "itemId": 1210,
+          "name": "Shadowgem",
+          "count": 2
+        },
+        {
+          "itemId": 3478,
+          "name": "Coarse Grinding Stone",
+          "count": 2
+        },
+        {
+          "itemId": 2319,
+          "name": "Medium Leather",
+          "count": 2
+        }
+      ],
+      "reagentsText": "Bronze Bar (4), Strong Flux, Swiftness Potion, Shadowgem (2), Coarse Grinding Stone (2), Medium Leather (2)",
+      "reqSkill": 100,
+      "tooltipHtml": "<tt-title>Deadly Bronze Poniard</tt-title><tt-double-line><span>25 sec cast</span></tt-double-line><tt-line data-line-type=\"required-skill\">Requires Blacksmithing</tt-line><tt-line data-line-type=\"required-focus\">Requires Anvil</tt-line><tt-line data-line-type=\"spell-tools\">Tools:</tt-line><tt-indented-line>Blacksmith Hammer</tt-indented-line><tt-line data-line-type=\"spell-reagents\">Reagents:</tt-line><tt-indented-line><a href=\"https://www.wowhead.com/forever/item=2841\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2841\">Bronze Bar</a> (4), <a href=\"https://www.wowhead.com/forever/item=3466\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3466\">Strong Flux</a>, <a href=\"https://www.wowhead.com/forever/item=2459\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2459\">Swiftness Potion</a>, <a href=\"https://www.wowhead.com/forever/item=1210\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:1210\">Shadowgem</a> (2), <a href=\"https://www.wowhead.com/forever/item=3478\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:3478\">Coarse Grinding Stone</a> (2), <a href=\"https://www.wowhead.com/forever/item=2319\" target=\"_blank\" rel=\"noopener\" data-tooltip=\"item:2319\">Medium Leather</a> (2)</tt-indented-line><tt-spacer></tt-spacer><div class=\"wcdb-tooltip-embedded\"><div class=\"wcdb-tooltip\"><tt-title data-quality=\"2\">Deadly Bronze Poniard</tt-title><tt-line data-line-type=\"item-level\">Item Level 25</tt-line><tt-line data-line-type=\"binding\">Binds when equipped</tt-line><tt-double-line><span>One-Hand</span><span>Dagger</span></tt-double-line><tt-double-line><span>16 - 30 Damage</span><span>Speed 1.80</span></tt-double-line><tt-line data-line-type=\"dps\">(12.8 damage per second)</tt-line><tt-line data-line-type=\"item-stat\">+4 Agility</tt-line><tt-line data-line-type=\"durability\">Durability 55 / 55</tt-line><tt-line data-line-type=\"required-level\">Requires Level 20</tt-line><tt-line data-line-type=\"item-price\">Sell Price: <span class=\"price-silver\">20</span><span class=\"price-copper\">44</span></tt-line></div></div>"
     },
     "3296": {
       "spellId": 3296,
